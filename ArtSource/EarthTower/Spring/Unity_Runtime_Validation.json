@@ -1,0 +1,30 @@
+{
+  "highRefresh": true,
+  "highLoaded": [
+    {
+      "i": 2,
+      "loaded": true
+    },
+    {
+      "i": 3,
+      "loaded": true
+    },
+    {
+      "i": 4,
+      "loaded": true
+    },
+    {
+      "i": 5,
+      "loaded": true
+    }
+  ],
+  "zeroUnloaded": true,
+  "restoreRefresh": true,
+  "reusedInitialInstances": 1,
+  "seamGap": 0.0,
+  "platformRayHits": 24,
+  "platformCount": 24,
+  "loadedInitial": true,
+  "grounded": true,
+  "playerY": 7.475609
+}

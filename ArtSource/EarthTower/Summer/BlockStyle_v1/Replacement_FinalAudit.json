@@ -1,0 +1,34 @@
+{
+  "editMode": true,
+  "path": "Assets/_Project/_Scenes/_GameScene.unity",
+  "isDirty": false,
+  "preservation": [
+    {
+      "p": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Easy_A.prefab",
+      "enemySettingsPreserved": true,
+      "layoutPreserved": true,
+      "guidPreserved": true
+    },
+    {
+      "p": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Easy_B.prefab",
+      "enemySettingsPreserved": true,
+      "layoutPreserved": true,
+      "guidPreserved": true
+    },
+    {
+      "p": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Normal_A.prefab",
+      "enemySettingsPreserved": true,
+      "layoutPreserved": true,
+      "guidPreserved": true
+    },
+    {
+      "p": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Normal_B.prefab",
+      "enemySettingsPreserved": true,
+      "layoutPreserved": true,
+      "guidPreserved": true
+    }
+  ],
+  "models": 23,
+  "propPrefabs": 23,
+  "sandbarExcluded": true
+}

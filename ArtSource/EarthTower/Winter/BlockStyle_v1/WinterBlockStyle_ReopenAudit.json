@@ -1,0 +1,14 @@
+{
+  "elements": 103,
+  "materials": 1,
+  "tree_triangles": {
+    "A": 440,
+    "B": 352,
+    "C": 528
+  },
+  "environment_triangles": 18052,
+  "plate_overlaps": 0,
+  "headroom_overlaps": 0,
+  "shared_uv_valid": true,
+  "packed_atlases": 2
+}

@@ -1,0 +1,13 @@
+{
+  "tree_meshes": 3,
+  "variant_counts": {
+    "A": 4,
+    "B": 3,
+    "C": 3
+  },
+  "shared_materials": 1,
+  "all_uv": true,
+  "atlases_packed": true,
+  "comparison_scene_present": true,
+  "unity_imported": false
+}

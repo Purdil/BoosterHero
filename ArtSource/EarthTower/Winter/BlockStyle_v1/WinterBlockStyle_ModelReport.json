@@ -1,0 +1,46 @@
+{
+  "status": "Blender approval only; no FBX export and no Unity changes",
+  "source_height": 30,
+  "elements": 103,
+  "unique_meshes": 11,
+  "environment_triangles": 18052,
+  "shared_materials": 1,
+  "atlas_resolution": [
+    1024,
+    1024
+  ],
+  "bare_dirt_top": true,
+  "no_wide_floor_asset": true,
+  "prop_variants": {
+    "A": 220,
+    "B": 400,
+    "C": 308
+  },
+  "tree_platform_overlaps": 0,
+  "tree_headroom_overlaps": 0,
+  "reserved_headroom_meters": 1.8,
+  "snow_tiers_per_tree": {
+    "A": 3,
+    "B": 2,
+    "C": 4
+  },
+  "prop_themes": {
+    "A": "Ice crystals only",
+    "B": "Red berry shrubs only",
+    "C": "Pinecones and snowdrift"
+  },
+  "tree_variants": {
+    "A": {
+      "triangles": 440,
+      "instances": 4
+    },
+    "B": {
+      "triangles": 352,
+      "instances": 3
+    },
+    "C": {
+      "triangles": 528,
+      "instances": 3
+    }
+  }
+}

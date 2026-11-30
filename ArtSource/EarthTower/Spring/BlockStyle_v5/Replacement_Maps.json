@@ -1,0 +1,38 @@
+[
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Easy_A.prefab",
+    "landingLayoutPreserved": true,
+    "platforms": 40,
+    "trees": 10,
+    "enemies": 1,
+    "triangles": 24904,
+    "guid": "31931c2df67fe0a4aba1faaa12e92d3e"
+  },
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Easy_B.prefab",
+    "landingLayoutPreserved": true,
+    "platforms": 40,
+    "trees": 10,
+    "enemies": 1,
+    "triangles": 24904,
+    "guid": "5b5e76db7a78d5241a621726a14d778b"
+  },
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Normal_A.prefab",
+    "landingLayoutPreserved": true,
+    "platforms": 36,
+    "trees": 10,
+    "enemies": 1,
+    "triangles": 23464,
+    "guid": "88ddc7a80c59da2459cfea74f2204f76"
+  },
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Normal_B.prefab",
+    "landingLayoutPreserved": true,
+    "platforms": 36,
+    "trees": 10,
+    "enemies": 1,
+    "triangles": 23464,
+    "guid": "d2a568e728b9d07409394ec9e35882ba"
+  }
+]

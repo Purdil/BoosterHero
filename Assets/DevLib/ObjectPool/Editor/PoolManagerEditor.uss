@@ -1,6 +1,5 @@
-.top-bar {
-    flex-basis: 60px;
-    justify-content: center;
-    padding-right: 30px;
-    padding-left: 30px;
+.custom-label {
+    font-size: 20px;
+    -unity-font-style: bold;
+    color: rgb(68, 138, 255);
 }

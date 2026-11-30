@@ -1,0 +1,38 @@
+{
+  "maps": [
+    {
+      "name": "Winter_50m_Easy_A",
+      "trees": 14,
+      "wallSnow": 16,
+      "platforms": 40,
+      "triangles": 17460,
+      "materials": 1
+    },
+    {
+      "name": "Winter_50m_Easy_B",
+      "trees": 14,
+      "wallSnow": 16,
+      "platforms": 40,
+      "triangles": 17460,
+      "materials": 1
+    },
+    {
+      "name": "Winter_50m_Normal_A",
+      "trees": 14,
+      "wallSnow": 16,
+      "platforms": 36,
+      "triangles": 16340,
+      "materials": 1
+    },
+    {
+      "name": "Winter_50m_Normal_B",
+      "trees": 14,
+      "wallSnow": 16,
+      "platforms": 36,
+      "triangles": 16340,
+      "materials": 1
+    }
+  ],
+  "sceneDirty": false,
+  "playing": true
+}

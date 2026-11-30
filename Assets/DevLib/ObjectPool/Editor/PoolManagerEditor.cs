@@ -11,61 +11,63 @@ namespace DevLib.ObjectPool.Editor
 {
     public class PoolManagerEditor : EditorWindow
     {
-        [SerializeField] private VisualTreeAsset editorView = default;
-        [SerializeField] private PoolManagerSO poolManager = default;
+        [SerializeField] private VisualTreeAsset visualAsset = default;
+        [SerializeField] private PoolManagerSO poolManagerAsset = default;
         [SerializeField] private VisualTreeAsset itemAsset = default;
 
-        private string _rootFolder = "Assets/ObjectPool";
+        private string _rootFolder;
 
-        private Button _createBtn;
+        private Button _createButton;
         private ScrollView _itemView;
 
-        private List<PoolItemView> _itemList;
-        private PoolItemView _selectedItem; //현재 선택된 아이템
+        private List<PoolItemView> _itemUIList;
+        private PoolItemView _selectedItemUI;
 
-        private UnityEditor.Editor _cachedEditor; //재활용할 캐싱 에디터
+        private UnityEditor.Editor _cachedEditor;
         private VisualElement _inspector;
-        
 
         [MenuItem("Tools/PoolManager")]
-        public static void OpenWindow()
+        public static void ShowWindow()
         {
             PoolManagerEditor wnd = GetWindow<PoolManagerEditor>();
-            wnd.titleContent = new GUIContent("PoolManagerEditor");
+            wnd.titleContent = new GUIContent("ObjectPoolEditor");
         }
+
+        #region Utility section
 
         private string GetCurrentDirectory()
         {
             string scriptPath = AssetDatabase.GetAssetPath(MonoScript.FromScriptableObject(this));
-            return System.IO.Path.GetDirectoryName(scriptPath);
+            return Path.GetDirectoryName(scriptPath);
         }
 
         private void InitializeRootFolder()
         {
             string dirName = GetCurrentDirectory();
-            DirectoryInfo parentDirectory = Directory.GetParent(dirName); //현재 디렉토리의 부모를 가져오고
-            Debug.Assert(parentDirectory != null, $"Parent directory is null! Check path : {dirName}");
+            DirectoryInfo parentDir = Directory.GetParent(dirName);
+            Debug.Assert(parentDir != null, $"부모디렉토리가 없습니다. {dirName}");
 
             string dataPath = Application.dataPath;
-            _rootFolder = parentDirectory.FullName.Replace('\\', '/'); //역슬래시를 슬래시로 변경해준다.
+            _rootFolder = parentDir.FullName.Replace('\\', '/');
             if (_rootFolder.StartsWith(dataPath))
             {
-                _rootFolder = "Assets" + _rootFolder.Substring(dataPath.Length); //앞쪽에서 절대경로 제거한다.
+                _rootFolder = $"Assets{_rootFolder.Substring(dataPath.Length)}";
             }
         }
-        
+
+        #endregion
+
         public void CreateGUI()
         {
             InitializeRootFolder();
-            
             VisualElement root = rootVisualElement;
 
-            if (editorView == null)
+            if (visualAsset == null)
             {
                 string dirName = GetCurrentDirectory();
-                editorView = AssetDatabase.LoadAssetAtPath<VisualTreeAsset>($"{dirName}/PoolManagerEditor.uxml");
+                visualAsset = AssetDatabase.LoadAssetAtPath<VisualTreeAsset>($"{dirName}/PoolManagerEditor.uxml");
             }
-            editorView.CloneTree(root);
+            visualAsset.CloneTree(root);
 
             InitializeItems(root);
             GeneratePoolingItemUI();
@@ -73,29 +75,30 @@ namespace DevLib.ObjectPool.Editor
 
         private void InitializeItems(VisualElement root)
         {
-            _createBtn = root.Q<Button>("CreateBtn");
-            _createBtn.clicked += HandleCreateItem;
+            _createButton = root.Q<Button>("CreateBtn");
+            _createButton.clicked += HandleCreateItem;
             _itemView = root.Q<ScrollView>("ItemView");
-            
-            _itemList = new List<PoolItemView>();
+
+            _itemView.Clear();
+            _itemUIList = new List<PoolItemView>();
             _inspector = root.Q<VisualElement>("InspectorView");
         }
 
         private void GeneratePoolingItemUI()
         {
             _itemView.Clear();
-            _itemList.Clear();
+            _itemUIList.Clear();
             _inspector.Clear();
 
-            if (poolManager == null) //풀매니저가 없다면 만들어서 넣어준다.
+            if (poolManagerAsset == null)
             {
-                string poolManagerFilePath = $"{_rootFolder}/PoolManager.asset";
-                poolManager = AssetDatabase.LoadAssetAtPath<PoolManagerSO>(poolManagerFilePath);
-                if (poolManager == null)
+                string filePath = $"{_rootFolder}/PoolManager.asset";
+                poolManagerAsset = AssetDatabase.LoadAssetAtPath<PoolManagerSO>(filePath);
+                if (poolManagerAsset == null)
                 {
-                    Debug.LogWarning("풀매니저 데이터가 존재하지 않습니다. 새것을 만듭니다.");
-                    poolManager = ScriptableObject.CreateInstance<PoolManagerSO>(); //새것으로 마들어서 할당.
-                    AssetDatabase.CreateAsset(poolManager, poolManagerFilePath); //새로만든 SO를 파일로 저장.
+                    Debug.LogWarning("풀매니저 에셋이 없어서 새로 만들어집니다.");
+                    poolManagerAsset = ScriptableObject.CreateInstance<PoolManagerSO>();
+                    AssetDatabase.CreateAsset(poolManagerAsset, filePath);
                 }
             }
 
@@ -105,85 +108,83 @@ namespace DevLib.ObjectPool.Editor
                 itemAsset = AssetDatabase.LoadAssetAtPath<VisualTreeAsset>($"{dirName}/PoolItemView.uxml");
             }
 
-            foreach (PoolItemSO item in poolManager.itemList)
+            foreach (PoolItemSO item in poolManagerAsset.itemList)
             {
-                TemplateContainer itemUI = itemAsset.Instantiate(); //이걸해야 스타일까지 같이 들어간다.
-                PoolItemView itemView = new PoolItemView(itemUI, item);
-                
-                _itemView.Add(itemUI); //스크롤뷰에 추가한다.
-                _itemList.Add(itemView); //리스트에도 넣어서 차후 관리할 수 있도록 만들어준다.
+                TemplateContainer container = itemAsset.Instantiate();
+                PoolItemView itemView = new PoolItemView(container, item);
+                _itemUIList.Add(itemView);
+                _itemView.Add(container);
 
-                itemView.Name = item.name; //우리가 설정했던 프로퍼티 셋터를 이용해서 UI를 깔끔하게 셋팅할 수 있다.
-                itemView.IsEmpty = item.prefab == null; //아이템의 프리팹을 설정하지 않았다면 워닝 라벨이 뜰 수 있도록
+                itemView.Name = item.poolingName;
+                itemView.IsEmpty = item.prefab == null;
                 itemView.IsActive = false;
 
-                itemView.OnSelectEvent += HandleSelectEvent;
+                itemView.OnSelectEvent += HandleSelectionEvent;
                 itemView.OnDeleteEvent += HandleDeleteEvent;
             }
         }
 
-        private void HandleSelectEvent(PoolItemView targetView)
-        {
-            if (_selectedItem != null)
-                _selectedItem.IsActive = false;
-            _selectedItem = targetView;
-            _selectedItem.IsActive = true;
-            
-            _inspector.Clear();
-            //_cachedEditor에 이미 에디터가 생성되어 있다면 그것을 재활용하고, 없다면 새로 만들어준다.
-            UnityEditor.Editor.CreateCachedEditor(_selectedItem.TargetItem, null, ref _cachedEditor);
-            VisualElement inspectorElement = _cachedEditor.CreateInspectorGUI(); 
-            //해당 아이템을 클릭했을 때 나오는 인스펙터를 자동으로 만들어준다.
+        #region Event Handling
 
-            SerializedObject serializedObject = new SerializedObject(_selectedItem.TargetItem); //선택된 SO를 직렬화하고
-            inspectorElement.Bind(serializedObject);
-            
-            //여기에 추가적으로 변경시 추적할 수 있는 방법이 필요하다. (요거는 다음에 한다)
-            
-            inspectorElement.TrackSerializedObjectValue(serializedObject, so =>
+        private void HandleSelectionEvent(PoolItemView targetUI)
+        {
+            if (_selectedItemUI != null)
             {
-                _selectedItem.Name = so.FindProperty("poolingName").stringValue;
-                _selectedItem.IsEmpty = so.FindProperty("prefab").objectReferenceValue == null;
+                _selectedItemUI.IsActive = false;
+            }
+            _selectedItemUI = targetUI;
+            _selectedItemUI.IsActive = true;
+
+            _inspector.Clear();
+            UnityEditor.Editor.CreateCachedEditor(_selectedItemUI.ItemSO, null, ref _cachedEditor);
+            VisualElement inspectorElement = _cachedEditor.CreateInspectorGUI();
+
+            SerializedObject so = new SerializedObject(_selectedItemUI.ItemSO);
+            inspectorElement.Bind(so);
+            inspectorElement.TrackSerializedObjectValue(so, serializedObject =>
+            {
+                _selectedItemUI.Name = serializedObject.FindProperty("poolingName").stringValue;
+                _selectedItemUI.IsEmpty = serializedObject.FindProperty("prefab").objectReferenceValue == null;
             });
-            
+
             _inspector.Add(inspectorElement);
         }
 
-        private void HandleDeleteEvent(PoolItemView targetView)
+        private void HandleDeleteEvent(PoolItemView targetUI)
         {
-            poolManager.itemList.Remove(targetView.TargetItem);
-            AssetDatabase.DeleteAsset(AssetDatabase.GetAssetPath(targetView.TargetItem));
-            EditorUtility.SetDirty(poolManager);
-            
+            poolManagerAsset.itemList.Remove(targetUI.ItemSO);
+            AssetDatabase.DeleteAsset(AssetDatabase.GetAssetPath(targetUI.ItemSO));
+            EditorUtility.SetDirty(poolManagerAsset);
             AssetDatabase.SaveAssets();
 
-            if (targetView == _selectedItem)
+            if (targetUI == _selectedItemUI)
             {
-                _selectedItem = null;
-                //인스펙터도 클리어해야하지만 아직 인스펙터를 만들지 않았기 때문에 여기는 비워둔다.
+                _selectedItemUI = null;
             }
-            GeneratePoolingItemUI(); //지워졌으니 갱신.
+
+            GeneratePoolingItemUI();
         }
 
         private void HandleCreateItem()
         {
-            Guid itemGuid = Guid.NewGuid(); //새로운 인스턴스 아이디를 가져온다. 
-            PoolItemSO newItem = ScriptableObject.CreateInstance<PoolItemSO>();
-            newItem.poolingName = itemGuid.ToString();
+            Guid itemGuid = Guid.NewGuid();
+            PoolItemSO item = ScriptableObject.CreateInstance<PoolItemSO>();
+            item.poolingName = itemGuid.ToString();
 
-            //아이템들을 저장하는 폴더가 없다면 만들어서 넣어준다.
-            if (Directory.Exists($"{_rootFolder}/Items") == false)
+            if (Directory.Exists($"Assets/_Project/_Data/_SO/PoolItem") == false)
             {
-                Directory.CreateDirectory($"{_rootFolder}/Items");
+                Directory.CreateDirectory($"Assets/_Project/_Data/_SO/PoolItem");
             }
-            
-            AssetDatabase.CreateAsset(newItem, $"{_rootFolder}/Items/{newItem.poolingName}.asset"); //SO파일 만들어준다.
-            poolManager.itemList.Add(newItem);
-            
-            EditorUtility.SetDirty(poolManager);
+
+            AssetDatabase.CreateAsset(item, $"Assets/_Project/_Data/_SO/PoolItem/{item.poolingName}.asset");
+            poolManagerAsset.itemList.Add(item);
+
+            EditorUtility.SetDirty(poolManagerAsset);
             AssetDatabase.SaveAssets();
-            
-            GeneratePoolingItemUI(); //추가된 것에 따라 UI새로 생성
+
+            GeneratePoolingItemUI();
         }
+
+        #endregion
     }
 }

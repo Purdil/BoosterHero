@@ -1,20 +1,103 @@
-.score-container {
+.in-game__score-container {
+    position: absolute;
     justify-content: flex-start;
     align-self: center;
-    width: 1000px;
+    width: 500px;
     -unity-text-align: upper-center;
-    margin-top: 100px;
+    margin-top: 0;
 }
 
-.score_cur {
-    font-size: 200px;
-    -unity-font-definition: url("project://database/Assets/_Project/_Graphics/Font/DoHyeon-Regular.ttf?fileID=12800000&guid=770a0cffee8351444b7810d51fa7230a&type=3#DoHyeon-Regular");
-    -unity-text-align: upper-center;
+.in-game__new-record {
+    position: absolute;
+    top: -16px;
+    right: -20px;
+    width: 120px;
+    height: 60px;
+    background-image: url("../../../_Graphics/UI/InGame_NewBadge.png");
+    -unity-background-scale-mode: scale-to-fit;
+    display: none;
 }
 
-.score_max {
+.in-game__score-current {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-size: 92px;
+    -unity-font-definition: url("../../../_Graphics/Font/Bungee-Regular.ttf");
+    -unity-text-align: middle-center;
+    color: rgb(255, 241, 213);
+    background-image: url("../../../_Graphics/UI/InGame_ScorePlate.png");
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.in-game__score-best {
+    display: none;
     -unity-font-definition: url("project://database/Assets/_Project/_Graphics/Font/DoHyeon-Regular.ttf?fileID=12800000&guid=770a0cffee8351444b7810d51fa7230a&type=3#DoHyeon-Regular");
     font-size: 100px;
     -unity-text-align: upper-center;
     color: rgb(189, 166, 34);
+}
+
+.in-game {
+    flex-grow: 1;
+}
+
+.in-game__fuel-container {
+    position: absolute;
+    align-items: center;
+}
+
+.in-game__fuel-gauge {
+    flex-shrink: 0;
+    background-color: rgba(28, 31, 37, 0.94);
+    border-color: rgb(168, 125, 75);
+    border-radius: 6px;
+}
+
+.in-game__fuel-track {
+    position: absolute;
+}
+
+.in-game__fuel-fill {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(230, 179, 107);
+}
+
+.in-game__fuel-text {
+    -unity-font-definition: url("project://database/Assets/_Project/_Graphics/Font/DoHyeon-Regular.ttf?fileID=12800000&guid=770a0cffee8351444b7810d51fa7230a&type=3#DoHyeon-Regular");
+    -unity-text-align: upper-center;
+    color: rgb(255, 238, 206);
+    -unity-text-outline-color: rgba(34, 24, 19, 0.94);
+    -unity-text-outline-width: 2px;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.in-game__settings-button {
+    position: absolute;
+    display: none;
+}
+
+.in-game__settings-icon {
+    width: 59%;
+    height: 57%;
+    margin-bottom: 6%;
+}
+
+.in-game__return-confirmation {
+    display: none;
+}
+
+.game-over .in-game__return-warning {
+    margin-bottom: 4px;
+    font-size: 39px;
+    -unity-text-align: middle-left;
+    white-space: normal;
 }

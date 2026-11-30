@@ -1,0 +1,18 @@
+{
+  "environment_triangles": 16652,
+  "materials": 1,
+  "prop_counts": {
+    "A": 8,
+    "B": 8,
+    "C": 8
+  },
+  "prop_triangles": {
+    "A": 312,
+    "B": 120,
+    "C": 184
+  },
+  "shared_uv_valid": true,
+  "tree_plate_overlaps": 0,
+  "tree_headroom_overlaps": 0,
+  "packed_atlases": 2
+}

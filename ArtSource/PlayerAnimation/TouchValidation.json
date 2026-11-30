@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "device": "InputSystem virtual Touchscreen",
+  "beganActivatesBoost": true,
+  "endedClearsHeldAndBoost": true,
+  "physicalDeviceTested": false
+}

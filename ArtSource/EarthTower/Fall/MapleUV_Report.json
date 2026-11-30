@@ -1,0 +1,10 @@
+{
+  "canopy_pixels_per_unit": 77,
+  "uv_edge_ratio": 1.0,
+  "canopy_islands": 336,
+  "leaf_tile_pixels": 160,
+  "island_padding": 4,
+  "method": "Spring-style layered geometry albedo and tangent normal bake",
+  "baked_source_leaves": 168,
+  "runtime_extra_triangles_from_bake": 0
+}

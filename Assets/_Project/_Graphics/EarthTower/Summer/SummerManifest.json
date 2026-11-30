@@ -1,0 +1,758 @@
+{
+  "approved_source": "ArtSource/EarthTower/Summer/BlockStyle_v2/Summer_EarthTower_BlockStyle_v2.blend",
+  "style_revision": "BlockStyle v2",
+  "assembly": "Models/SummerBlock_AssemblyReference.fbx",
+  "unique_props": [
+    "SummerBlock_BG_Cloud_0",
+    "SummerBlock_BG_Cloud_1",
+    "SummerBlock_BG_Cloud_2",
+    "SummerBlock_BG_Cloud_3",
+    "SummerBlock_BG_CoralBlock_0",
+    "SummerBlock_BG_CoralBlock_1",
+    "SummerBlock_BG_CoralBlock_2",
+    "SummerBlock_BG_CoralBlock_3",
+    "SummerBlock_BG_SandCliff_0",
+    "SummerBlock_BG_SandCliff_1",
+    "SummerBlock_BG_SandCliff_2",
+    "SummerBlock_BG_SandCliff_3",
+    "SummerBlock_BG_SandCliff_4",
+    "SummerBlock_BeachProps_A",
+    "SummerBlock_BeachProps_B",
+    "SummerBlock_BeachProps_C",
+    "SummerBlock_EarthBody",
+    "SummerBlock_ShrubsStones",
+    "SummerBlock_PalmTree_A",
+    "SummerBlock_PalmTree_B",
+    "SummerBlock_PalmTree_C",
+    "SummerBlock_Platform",
+    "SummerBlock_SeaGrass",
+    "SummerBlock_SoilStrata"
+  ],
+  "instances": [
+    {
+      "name": "BG_Cloud_0",
+      "prop": "SummerBlock_BG_Cloud_0",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_Cloud_1",
+      "prop": "SummerBlock_BG_Cloud_1",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_Cloud_2",
+      "prop": "SummerBlock_BG_Cloud_2",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_Cloud_3",
+      "prop": "SummerBlock_BG_Cloud_3",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_CoralBlock_0",
+      "prop": "SummerBlock_BG_CoralBlock_0",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_CoralBlock_1",
+      "prop": "SummerBlock_BG_CoralBlock_1",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_CoralBlock_2",
+      "prop": "SummerBlock_BG_CoralBlock_2",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_CoralBlock_3",
+      "prop": "SummerBlock_BG_CoralBlock_3",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_SandCliff_0",
+      "prop": "SummerBlock_BG_SandCliff_0",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_SandCliff_1",
+      "prop": "SummerBlock_BG_SandCliff_1",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_SandCliff_2",
+      "prop": "SummerBlock_BG_SandCliff_2",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_SandCliff_3",
+      "prop": "SummerBlock_BG_SandCliff_3",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_SandCliff_4",
+      "prop": "SummerBlock_BG_SandCliff_4",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F0_01",
+      "prop": "SummerBlock_BeachProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F0_02",
+      "prop": "SummerBlock_BeachProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F0_03",
+      "prop": "SummerBlock_BeachProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F0_04",
+      "prop": "SummerBlock_BeachProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F0_05",
+      "prop": "SummerBlock_BeachProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F0_06",
+      "prop": "SummerBlock_BeachProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F1_01",
+      "prop": "SummerBlock_BeachProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F1_02",
+      "prop": "SummerBlock_BeachProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F1_03",
+      "prop": "SummerBlock_BeachProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F1_04",
+      "prop": "SummerBlock_BeachProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F1_05",
+      "prop": "SummerBlock_BeachProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F1_06",
+      "prop": "SummerBlock_BeachProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F2_01",
+      "prop": "SummerBlock_BeachProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F2_02",
+      "prop": "SummerBlock_BeachProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F2_03",
+      "prop": "SummerBlock_BeachProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F2_04",
+      "prop": "SummerBlock_BeachProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F2_05",
+      "prop": "SummerBlock_BeachProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F2_06",
+      "prop": "SummerBlock_BeachProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F3_01",
+      "prop": "SummerBlock_BeachProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F3_02",
+      "prop": "SummerBlock_BeachProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F3_03",
+      "prop": "SummerBlock_BeachProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F3_04",
+      "prop": "SummerBlock_BeachProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F3_05",
+      "prop": "SummerBlock_BeachProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BeachProps_F3_06",
+      "prop": "SummerBlock_BeachProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "EarthBody_8x8x30",
+      "prop": "SummerBlock_EarthBody",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F0_01",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F0_02",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F0_03",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F0_04",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F0_05",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F0_06",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F1_01",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F1_02",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F1_03",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F1_04",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F1_05",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F1_06",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F2_01",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F2_02",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F2_03",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F2_04",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F2_05",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F2_06",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F3_01",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F3_02",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F3_03",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F3_04",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F3_05",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F3_06",
+      "prop": "SummerBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Palm_Ledge_F0",
+      "prop": "SummerBlock_PalmTree_A",
+      "category": "map",
+      "tree_variant": "A"
+    },
+    {
+      "name": "Palm_Ledge_F1",
+      "prop": "SummerBlock_PalmTree_B",
+      "category": "map",
+      "tree_variant": "B"
+    },
+    {
+      "name": "Palm_Ledge_F2",
+      "prop": "SummerBlock_PalmTree_C",
+      "category": "map",
+      "tree_variant": "C"
+    },
+    {
+      "name": "Palm_Ledge_F3",
+      "prop": "SummerBlock_PalmTree_A",
+      "category": "map",
+      "tree_variant": "A"
+    },
+    {
+      "name": "Palm_Wall_Back_Lower",
+      "prop": "SummerBlock_PalmTree_B",
+      "category": "map",
+      "tree_variant": "B"
+    },
+    {
+      "name": "Palm_Wall_Back_Upper",
+      "prop": "SummerBlock_PalmTree_C",
+      "category": "map",
+      "tree_variant": "C"
+    },
+    {
+      "name": "Palm_Wall_Front_Lower",
+      "prop": "SummerBlock_PalmTree_A",
+      "category": "map",
+      "tree_variant": "A"
+    },
+    {
+      "name": "Palm_Wall_Front_Upper",
+      "prop": "SummerBlock_PalmTree_B",
+      "category": "map",
+      "tree_variant": "B"
+    },
+    {
+      "name": "Palm_Wall_Left_Middle",
+      "prop": "SummerBlock_PalmTree_C",
+      "category": "map",
+      "tree_variant": "C"
+    },
+    {
+      "name": "Palm_Wall_Right_Middle",
+      "prop": "SummerBlock_PalmTree_A",
+      "category": "map",
+      "tree_variant": "A"
+    },
+    {
+      "name": "Platform_F0_01",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F0_02",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F0_03",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F0_04",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F0_05",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F0_06",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F1_01",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F1_02",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F1_03",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F1_04",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F1_05",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F1_06",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F2_01",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F2_02",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F2_03",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F2_04",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F2_05",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F2_06",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F3_01",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F3_02",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F3_03",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F3_04",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F3_05",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F3_06",
+      "prop": "SummerBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SeaGrass_Platform_F0_01",
+      "prop": "SummerBlock_SeaGrass",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SeaGrass_Platform_F0_03",
+      "prop": "SummerBlock_SeaGrass",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SeaGrass_Platform_F0_05",
+      "prop": "SummerBlock_SeaGrass",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SeaGrass_Platform_F1_01",
+      "prop": "SummerBlock_SeaGrass",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SeaGrass_Platform_F1_03",
+      "prop": "SummerBlock_SeaGrass",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SeaGrass_Platform_F1_05",
+      "prop": "SummerBlock_SeaGrass",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SeaGrass_Platform_F2_01",
+      "prop": "SummerBlock_SeaGrass",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SeaGrass_Platform_F2_03",
+      "prop": "SummerBlock_SeaGrass",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SeaGrass_Platform_F2_05",
+      "prop": "SummerBlock_SeaGrass",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SeaGrass_Platform_F3_01",
+      "prop": "SummerBlock_SeaGrass",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SeaGrass_Platform_F3_03",
+      "prop": "SummerBlock_SeaGrass",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SeaGrass_Platform_F3_05",
+      "prop": "SummerBlock_SeaGrass",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F0_0",
+      "prop": "SummerBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F0_1",
+      "prop": "SummerBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F0_2",
+      "prop": "SummerBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F1_0",
+      "prop": "SummerBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F1_1",
+      "prop": "SummerBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F1_2",
+      "prop": "SummerBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F2_0",
+      "prop": "SummerBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F2_1",
+      "prop": "SummerBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F2_2",
+      "prop": "SummerBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F3_0",
+      "prop": "SummerBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F3_1",
+      "prop": "SummerBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F3_2",
+      "prop": "SummerBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    }
+  ],
+  "height": 30,
+  "width": 8,
+  "shared_materials": 1,
+  "bare_top": true,
+  "landing_headroom": 1.8
+}

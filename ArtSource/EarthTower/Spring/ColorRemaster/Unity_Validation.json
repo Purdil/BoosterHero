@@ -1,0 +1,14 @@
+{
+  "maps": 4,
+  "sharedMaterial": true,
+  "atlas": "Assets/_Project/_Graphics/EarthTower/Spring/Textures/SpringBlockKit_Albedo_1024.png",
+  "width": 1024,
+  "height": 1024,
+  "isReadable": false,
+  "mipmapEnabled": true,
+  "android": "ASTC_6x6",
+  "ios": "ASTC_6x6",
+  "editMode": true,
+  "path": "Assets/_Project/_Scenes/_GameScene.unity",
+  "isDirty": false
+}

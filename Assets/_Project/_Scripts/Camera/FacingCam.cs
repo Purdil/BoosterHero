@@ -31,6 +31,18 @@ namespace _Project._Scripts.Camera
 
         private void LateUpdate()
         {
+            UpdatePose(false);
+        }
+
+        public void ResetToTarget()
+        {
+            _heightInitialized = false;
+            _verticalVelocity = 0f;
+            UpdatePose(true);
+        }
+
+        private void UpdatePose(bool reset)
+        {
             if (target == null)
                 ResolveTarget();
 
@@ -59,6 +71,11 @@ namespace _Project._Scripts.Camera
             Vector3 focus = new Vector3(surface.Center.x, _focusHeight, surface.Center.z);
             Vector3 position = focus - rotation * Vector3.forward * cameraDistance;
             transform.SetPositionAndRotation(position, rotation);
+            if (reset && _cinemachineCamera != null)
+            {
+                _cinemachineCamera.PreviousStateIsValid = false;
+                _cinemachineCamera.ForceCameraPosition(position, rotation);
+            }
         }
 
         private void ResolveTarget()

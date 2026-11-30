@@ -1,0 +1,30 @@
+{
+  "status": "Blender approval only; no FBX export and no Unity changes",
+  "source_height": 30,
+  "elements": 107,
+  "unique_meshes": 9,
+  "environment_triangles": 16812,
+  "shared_materials": 1,
+  "atlas_resolution": [
+    1024,
+    1024
+  ],
+  "bare_dirt_top": true,
+  "tree_platform_overlaps": 0,
+  "tree_headroom_overlaps": 0,
+  "reserved_headroom_meters": 1.8,
+  "tree_variants": {
+    "A": {
+      "triangles": 640,
+      "instances": 4
+    },
+    "B": {
+      "triangles": 728,
+      "instances": 3
+    },
+    "C": {
+      "triangles": 640,
+      "instances": 3
+    }
+  }
+}

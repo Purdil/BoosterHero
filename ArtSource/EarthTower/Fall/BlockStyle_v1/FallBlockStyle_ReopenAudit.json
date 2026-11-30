@@ -1,0 +1,14 @@
+{
+  "environment_triangles": 15864,
+  "tree_triangles": {
+    "A": 508,
+    "B": 552,
+    "C": 508
+  },
+  "materials": 1,
+  "plate_overlaps": 0,
+  "headroom_overlaps": 0,
+  "shared_uv_valid": true,
+  "leaf_lobes": 5,
+  "leaf_triangles": 39
+}

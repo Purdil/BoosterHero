@@ -9,82 +9,72 @@ namespace DevLib.ObjectPool.Editor
     [CustomEditor(typeof(PoolItemSO))]
     public class PoolItemSOEditor : UnityEditor.Editor
     {
-        [SerializeField] private VisualTreeAsset editorView = default;
+        [SerializeField] private VisualTreeAsset viewAsset = default;
         
         private TextField _nameField;
-        private Button _changeButton;
+        private Button _changeBtn;
         private ObjectField _prefabField;
         
         public override VisualElement CreateInspectorGUI()
         {
             VisualElement root = new VisualElement();
-            editorView.CloneTree(root); //클론을 먼저하고 그다음에 기본을 채워야. 이름 필드가 가장위에 올라온다.
-            // InspectorElement.FillDefaultInspector(root, serializedObject, this);
+            viewAsset.CloneTree(root);
             
             _nameField = root.Q<TextField>("PoolingName");
-            _changeButton = root.Q<Button>("ChangeBtn");
+            _changeBtn = root.Q<Button>("ChangeBtn");
             _prefabField = root.Q<ObjectField>("PrefabField");
 
-            _changeButton.clicked += HandleChangeButtonClick;
-            _nameField.RegisterCallback<KeyDownEvent>(HandleKeydownEvent);
-            _prefabField.RegisterValueChangedCallback(HandlePrefabChangeEvent);
+            _changeBtn.clicked += HandleChangeButtonClick;
+            _nameField.RegisterCallback<KeyDownEvent>(HandleKeyDownEvent);
+            _prefabField.RegisterValueChangedCallback(HandlePrefabChange);
             
             return root;
         }
 
-        private void HandlePrefabChangeEvent(ChangeEvent<Object> evt)
+        private void HandlePrefabChange(ChangeEvent<Object> evt)
         {
             if (evt.newValue == null) return;
-            
-            GameObject newObject = evt.newValue as GameObject; 
-            Debug.Assert(newObject != null, "새롭게 할당된 프리팹은 게임오브젝트가 아닙니다.");
 
-            PoolItemSO item = target as PoolItemSO;
+            GameObject go = evt.newValue as GameObject;
+            PoolItemSO poolItem = target as PoolItemSO;
 
-            if (!newObject.TryGetComponent(out IPoolable poolable))
+            if (!go.TryGetComponent(out IPoolable poolable))
             {
-                item.prefab = null;
-                EditorUtility.SetDirty(item);
-                AssetDatabase.SaveAssets();
-                EditorUtility.DisplayDialog("Error", "Poolable 콤포넌트를 찾을 수 없습니다.", "OK");
+                poolItem.prefab = null;
+                EditorUtility.SetDirty(poolItem);
+                AssetDatabase.SaveAssetIfDirty(poolItem);
+                EditorUtility.DisplayDialog("Error", "Pool Prefab Not Found", "Ok");
                 return;
             }
 
-            poolable.PoolItem = item; //이거 셋터 넣어야 한다.
-            EditorUtility.SetDirty(newObject);
-            AssetDatabase.SaveAssetIfDirty(newObject);
-
+            poolable.PoolItem = poolItem;
+            EditorUtility.SetDirty(go);
+            AssetDatabase.SaveAssetIfDirty(go);
         }
 
         private void HandleChangeButtonClick()
         {
-            string newName = _nameField.text;
+            string newName = _nameField.value;
             if (string.IsNullOrEmpty(newName))
             {
-                EditorUtility.DisplayDialog("Error", "Name is empty", "OK");
+                EditorUtility.DisplayDialog("Error", "Please enter a valid Pool name", "Ok");
                 return;
             }
-            
+
             string assetPath = AssetDatabase.GetAssetPath(target);
-            
-            //이 함수는 성공적으로 변환시에는 null을 리턴하고, 그렇지 않으면 에러내용을 리턴한다.
-            string message = AssetDatabase.RenameAsset(assetPath, newName);
-            if (string.IsNullOrEmpty(message))
-            {
+            string changeMsg = AssetDatabase.RenameAsset(assetPath, newName);
+            if (string.IsNullOrEmpty(changeMsg))
                 target.name = newName;
-            }
             else
             {
-                EditorUtility.DisplayDialog("Error", message, "OK");
+                EditorUtility.DisplayDialog("Error", changeMsg, "Ok");
             }
         }
 
-        private void HandleKeydownEvent(KeyDownEvent evt)
+        private void HandleKeyDownEvent(KeyDownEvent evt)
         {
-            if (evt.keyCode == KeyCode.Return)
-            {
+            if(evt.keyCode == KeyCode.Return)
                 HandleChangeButtonClick();
-            }
         }
     }
 }

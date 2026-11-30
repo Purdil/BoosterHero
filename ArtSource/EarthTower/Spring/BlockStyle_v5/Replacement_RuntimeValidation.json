@@ -1,0 +1,41 @@
+{
+  "playMode": true,
+  "nonRepeat": true,
+  "cacheStable": true,
+  "platforms": 76,
+  "hits": 76,
+  "maxTopError": 3.81469727E-06,
+  "boundaries": 8,
+  "entries": [
+    {
+      "index": 0,
+      "name": "Spring_50m_Easy_B",
+      "platformVariants": 3,
+      "propVariants": 3
+    },
+    {
+      "index": 1,
+      "name": "Spring_50m_Normal_A",
+      "platformVariants": 3,
+      "propVariants": 3
+    },
+    {
+      "index": 8,
+      "name": "Spring_50m_Easy_A",
+      "platformVariants": 3,
+      "propVariants": 3
+    },
+    {
+      "index": 9,
+      "name": "Spring_50m_Normal_B",
+      "platformVariants": 3,
+      "propVariants": 3
+    },
+    {
+      "index": 0,
+      "name": "Spring_50m_Easy_B",
+      "platformVariants": 3,
+      "propVariants": 3
+    }
+  ]
+}

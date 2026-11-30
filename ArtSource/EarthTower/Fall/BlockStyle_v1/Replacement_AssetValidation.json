@@ -1,0 +1,50 @@
+[
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Fall/Stages50m/Fall_50m_Easy_A.prefab",
+    "layoutPreserved": true,
+    "enemySettingsPreserved": true,
+    "enemyPositionsPreserved": true,
+    "guidPreserved": true,
+    "missingScripts": 0,
+    "wideFloorPanels": 0,
+    "materials": 1,
+    "triangles": 22960,
+    "colliders": 41
+  },
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Fall/Stages50m/Fall_50m_Easy_B.prefab",
+    "layoutPreserved": true,
+    "enemySettingsPreserved": true,
+    "enemyPositionsPreserved": true,
+    "guidPreserved": true,
+    "missingScripts": 0,
+    "wideFloorPanels": 0,
+    "materials": 1,
+    "triangles": 22960,
+    "colliders": 41
+  },
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Fall/Stages50m/Fall_50m_Normal_A.prefab",
+    "layoutPreserved": true,
+    "enemySettingsPreserved": true,
+    "enemyPositionsPreserved": true,
+    "guidPreserved": true,
+    "missingScripts": 0,
+    "wideFloorPanels": 0,
+    "materials": 1,
+    "triangles": 21320,
+    "colliders": 37
+  },
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Fall/Stages50m/Fall_50m_Normal_B.prefab",
+    "layoutPreserved": true,
+    "enemySettingsPreserved": true,
+    "enemyPositionsPreserved": true,
+    "guidPreserved": true,
+    "missingScripts": 0,
+    "wideFloorPanels": 0,
+    "materials": 1,
+    "triangles": 21320,
+    "colliders": 37
+  }
+]

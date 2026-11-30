@@ -1,0 +1,658 @@
+{
+  "maps": 72,
+  "tiers": 6,
+  "variants": 3,
+  "difficultyStepHeight": 200,
+  "maximumDifficultyHeight": 1000,
+  "themeStepHeight": 100,
+  "profiles": [
+    {
+      "name": "Spring_50m_Easy_A",
+      "difficulty": 0,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.1,
+      "enemies": 1,
+      "pattern": 0
+    },
+    {
+      "name": "Spring_50m_Easy_B",
+      "difficulty": 0,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.1,
+      "enemies": 1,
+      "pattern": 1
+    },
+    {
+      "name": "Spring_50m_Easy_C",
+      "difficulty": 0,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.1,
+      "enemies": 1,
+      "pattern": 2
+    },
+    {
+      "name": "Spring_50m_Normal_A",
+      "difficulty": 1,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.0,
+      "enemies": 2,
+      "pattern": 0
+    },
+    {
+      "name": "Spring_50m_Normal_B",
+      "difficulty": 1,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.0,
+      "enemies": 2,
+      "pattern": 1
+    },
+    {
+      "name": "Spring_50m_Normal_C",
+      "difficulty": 1,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.0,
+      "enemies": 2,
+      "pattern": 2
+    },
+    {
+      "name": "Spring_50m_Advanced_A",
+      "difficulty": 2,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.9,
+      "enemies": 3,
+      "pattern": 0
+    },
+    {
+      "name": "Spring_50m_Advanced_B",
+      "difficulty": 2,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.9,
+      "enemies": 3,
+      "pattern": 1
+    },
+    {
+      "name": "Spring_50m_Advanced_C",
+      "difficulty": 2,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.9,
+      "enemies": 3,
+      "pattern": 2
+    },
+    {
+      "name": "Spring_50m_Hard_A",
+      "difficulty": 3,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.82,
+      "enemies": 4,
+      "pattern": 0
+    },
+    {
+      "name": "Spring_50m_Hard_B",
+      "difficulty": 3,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.82,
+      "enemies": 4,
+      "pattern": 1
+    },
+    {
+      "name": "Spring_50m_Hard_C",
+      "difficulty": 3,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.82,
+      "enemies": 4,
+      "pattern": 2
+    },
+    {
+      "name": "Spring_50m_Expert_A",
+      "difficulty": 4,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.74,
+      "enemies": 5,
+      "pattern": 0
+    },
+    {
+      "name": "Spring_50m_Expert_B",
+      "difficulty": 4,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.74,
+      "enemies": 5,
+      "pattern": 1
+    },
+    {
+      "name": "Spring_50m_Expert_C",
+      "difficulty": 4,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.74,
+      "enemies": 5,
+      "pattern": 2
+    },
+    {
+      "name": "Spring_50m_Master_A",
+      "difficulty": 5,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.66,
+      "enemies": 6,
+      "pattern": 0
+    },
+    {
+      "name": "Spring_50m_Master_B",
+      "difficulty": 5,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.66,
+      "enemies": 6,
+      "pattern": 1
+    },
+    {
+      "name": "Spring_50m_Master_C",
+      "difficulty": 5,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.66,
+      "enemies": 6,
+      "pattern": 2
+    },
+    {
+      "name": "Summer_50m_Easy_A",
+      "difficulty": 0,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.1,
+      "enemies": 1,
+      "pattern": 0
+    },
+    {
+      "name": "Summer_50m_Easy_B",
+      "difficulty": 0,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.1,
+      "enemies": 1,
+      "pattern": 1
+    },
+    {
+      "name": "Summer_50m_Easy_C",
+      "difficulty": 0,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.1,
+      "enemies": 1,
+      "pattern": 2
+    },
+    {
+      "name": "Summer_50m_Normal_A",
+      "difficulty": 1,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.0,
+      "enemies": 2,
+      "pattern": 0
+    },
+    {
+      "name": "Summer_50m_Normal_B",
+      "difficulty": 1,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.0,
+      "enemies": 2,
+      "pattern": 1
+    },
+    {
+      "name": "Summer_50m_Normal_C",
+      "difficulty": 1,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.0,
+      "enemies": 2,
+      "pattern": 2
+    },
+    {
+      "name": "Summer_50m_Advanced_A",
+      "difficulty": 2,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.9,
+      "enemies": 3,
+      "pattern": 0
+    },
+    {
+      "name": "Summer_50m_Advanced_B",
+      "difficulty": 2,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.9,
+      "enemies": 3,
+      "pattern": 1
+    },
+    {
+      "name": "Summer_50m_Advanced_C",
+      "difficulty": 2,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.9,
+      "enemies": 3,
+      "pattern": 2
+    },
+    {
+      "name": "Summer_50m_Hard_A",
+      "difficulty": 3,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.82,
+      "enemies": 4,
+      "pattern": 0
+    },
+    {
+      "name": "Summer_50m_Hard_B",
+      "difficulty": 3,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.82,
+      "enemies": 4,
+      "pattern": 1
+    },
+    {
+      "name": "Summer_50m_Hard_C",
+      "difficulty": 3,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.82,
+      "enemies": 4,
+      "pattern": 2
+    },
+    {
+      "name": "Summer_50m_Expert_A",
+      "difficulty": 4,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.74,
+      "enemies": 5,
+      "pattern": 0
+    },
+    {
+      "name": "Summer_50m_Expert_B",
+      "difficulty": 4,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.74,
+      "enemies": 5,
+      "pattern": 1
+    },
+    {
+      "name": "Summer_50m_Expert_C",
+      "difficulty": 4,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.74,
+      "enemies": 5,
+      "pattern": 2
+    },
+    {
+      "name": "Summer_50m_Master_A",
+      "difficulty": 5,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.66,
+      "enemies": 6,
+      "pattern": 0
+    },
+    {
+      "name": "Summer_50m_Master_B",
+      "difficulty": 5,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.66,
+      "enemies": 6,
+      "pattern": 1
+    },
+    {
+      "name": "Summer_50m_Master_C",
+      "difficulty": 5,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.66,
+      "enemies": 6,
+      "pattern": 2
+    },
+    {
+      "name": "Fall_50m_Easy_A",
+      "difficulty": 0,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.1,
+      "enemies": 1,
+      "pattern": 0
+    },
+    {
+      "name": "Fall_50m_Easy_B",
+      "difficulty": 0,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.1,
+      "enemies": 1,
+      "pattern": 1
+    },
+    {
+      "name": "Fall_50m_Easy_C",
+      "difficulty": 0,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.1,
+      "enemies": 1,
+      "pattern": 2
+    },
+    {
+      "name": "Fall_50m_Normal_A",
+      "difficulty": 1,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.0,
+      "enemies": 2,
+      "pattern": 0
+    },
+    {
+      "name": "Fall_50m_Normal_B",
+      "difficulty": 1,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.0,
+      "enemies": 2,
+      "pattern": 1
+    },
+    {
+      "name": "Fall_50m_Normal_C",
+      "difficulty": 1,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.0,
+      "enemies": 2,
+      "pattern": 2
+    },
+    {
+      "name": "Fall_50m_Advanced_A",
+      "difficulty": 2,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.9,
+      "enemies": 3,
+      "pattern": 0
+    },
+    {
+      "name": "Fall_50m_Advanced_B",
+      "difficulty": 2,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.9,
+      "enemies": 3,
+      "pattern": 1
+    },
+    {
+      "name": "Fall_50m_Advanced_C",
+      "difficulty": 2,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.9,
+      "enemies": 3,
+      "pattern": 2
+    },
+    {
+      "name": "Fall_50m_Hard_A",
+      "difficulty": 3,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.82,
+      "enemies": 4,
+      "pattern": 0
+    },
+    {
+      "name": "Fall_50m_Hard_B",
+      "difficulty": 3,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.82,
+      "enemies": 4,
+      "pattern": 1
+    },
+    {
+      "name": "Fall_50m_Hard_C",
+      "difficulty": 3,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.82,
+      "enemies": 4,
+      "pattern": 2
+    },
+    {
+      "name": "Fall_50m_Expert_A",
+      "difficulty": 4,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.74,
+      "enemies": 5,
+      "pattern": 0
+    },
+    {
+      "name": "Fall_50m_Expert_B",
+      "difficulty": 4,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.74,
+      "enemies": 5,
+      "pattern": 1
+    },
+    {
+      "name": "Fall_50m_Expert_C",
+      "difficulty": 4,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.74,
+      "enemies": 5,
+      "pattern": 2
+    },
+    {
+      "name": "Fall_50m_Master_A",
+      "difficulty": 5,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.66,
+      "enemies": 6,
+      "pattern": 0
+    },
+    {
+      "name": "Fall_50m_Master_B",
+      "difficulty": 5,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.66,
+      "enemies": 6,
+      "pattern": 1
+    },
+    {
+      "name": "Fall_50m_Master_C",
+      "difficulty": 5,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.66,
+      "enemies": 6,
+      "pattern": 2
+    },
+    {
+      "name": "Winter_50m_Easy_A",
+      "difficulty": 0,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.1,
+      "enemies": 1,
+      "pattern": 0
+    },
+    {
+      "name": "Winter_50m_Easy_B",
+      "difficulty": 0,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.1,
+      "enemies": 1,
+      "pattern": 1
+    },
+    {
+      "name": "Winter_50m_Easy_C",
+      "difficulty": 0,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.1,
+      "enemies": 1,
+      "pattern": 2
+    },
+    {
+      "name": "Winter_50m_Normal_A",
+      "difficulty": 1,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.0,
+      "enemies": 2,
+      "pattern": 0
+    },
+    {
+      "name": "Winter_50m_Normal_B",
+      "difficulty": 1,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.0,
+      "enemies": 2,
+      "pattern": 1
+    },
+    {
+      "name": "Winter_50m_Normal_C",
+      "difficulty": 1,
+      "rows": 10,
+      "platforms": 40,
+      "widthScale": 1.0,
+      "enemies": 2,
+      "pattern": 2
+    },
+    {
+      "name": "Winter_50m_Advanced_A",
+      "difficulty": 2,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.9,
+      "enemies": 3,
+      "pattern": 0
+    },
+    {
+      "name": "Winter_50m_Advanced_B",
+      "difficulty": 2,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.9,
+      "enemies": 3,
+      "pattern": 1
+    },
+    {
+      "name": "Winter_50m_Advanced_C",
+      "difficulty": 2,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.9,
+      "enemies": 3,
+      "pattern": 2
+    },
+    {
+      "name": "Winter_50m_Hard_A",
+      "difficulty": 3,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.82,
+      "enemies": 4,
+      "pattern": 0
+    },
+    {
+      "name": "Winter_50m_Hard_B",
+      "difficulty": 3,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.82,
+      "enemies": 4,
+      "pattern": 1
+    },
+    {
+      "name": "Winter_50m_Hard_C",
+      "difficulty": 3,
+      "rows": 9,
+      "platforms": 36,
+      "widthScale": 0.82,
+      "enemies": 4,
+      "pattern": 2
+    },
+    {
+      "name": "Winter_50m_Expert_A",
+      "difficulty": 4,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.74,
+      "enemies": 5,
+      "pattern": 0
+    },
+    {
+      "name": "Winter_50m_Expert_B",
+      "difficulty": 4,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.74,
+      "enemies": 5,
+      "pattern": 1
+    },
+    {
+      "name": "Winter_50m_Expert_C",
+      "difficulty": 4,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.74,
+      "enemies": 5,
+      "pattern": 2
+    },
+    {
+      "name": "Winter_50m_Master_A",
+      "difficulty": 5,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.66,
+      "enemies": 6,
+      "pattern": 0
+    },
+    {
+      "name": "Winter_50m_Master_B",
+      "difficulty": 5,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.66,
+      "enemies": 6,
+      "pattern": 1
+    },
+    {
+      "name": "Winter_50m_Master_C",
+      "difficulty": 5,
+      "rows": 8,
+      "platforms": 32,
+      "widthScale": 0.66,
+      "enemies": 6,
+      "pattern": 2
+    }
+  ]
+}

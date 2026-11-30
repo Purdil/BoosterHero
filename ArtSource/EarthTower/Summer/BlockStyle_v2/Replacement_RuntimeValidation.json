@@ -1,0 +1,102 @@
+{
+  "playMode": true,
+  "nonRepeat": true,
+  "cacheStable": true,
+  "propVariants": 3,
+  "sharedMaterial": true,
+  "platformHits": 76,
+  "platforms": 76,
+  "boundaries": 12,
+  "entries": [
+    {
+      "index": 2,
+      "map": "Summer_50m_Easy_B",
+      "props": [
+        {
+          "mesh": "SummerBlock_BeachProps_A",
+          "count": 14
+        },
+        {
+          "mesh": "SummerBlock_BeachProps_B",
+          "count": 13
+        },
+        {
+          "mesh": "SummerBlock_BeachProps_C",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "map": "Summer_50m_Normal_B",
+      "props": [
+        {
+          "mesh": "SummerBlock_BeachProps_A",
+          "count": 12
+        },
+        {
+          "mesh": "SummerBlock_BeachProps_B",
+          "count": 12
+        },
+        {
+          "mesh": "SummerBlock_BeachProps_C",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "map": "Summer_50m_Easy_A",
+      "props": [
+        {
+          "mesh": "SummerBlock_BeachProps_A",
+          "count": 14
+        },
+        {
+          "mesh": "SummerBlock_BeachProps_B",
+          "count": 13
+        },
+        {
+          "mesh": "SummerBlock_BeachProps_C",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "map": "Summer_50m_Normal_A",
+      "props": [
+        {
+          "mesh": "SummerBlock_BeachProps_A",
+          "count": 12
+        },
+        {
+          "mesh": "SummerBlock_BeachProps_B",
+          "count": 12
+        },
+        {
+          "mesh": "SummerBlock_BeachProps_C",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "map": "Summer_50m_Easy_B",
+      "props": [
+        {
+          "mesh": "SummerBlock_BeachProps_A",
+          "count": 14
+        },
+        {
+          "mesh": "SummerBlock_BeachProps_B",
+          "count": 13
+        },
+        {
+          "mesh": "SummerBlock_BeachProps_C",
+          "count": 13
+        }
+      ]
+    }
+  ]
+}

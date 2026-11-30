@@ -1,0 +1,685 @@
+{
+  "approved_source": "ArtSource/EarthTower/Fall/BlockStyle_v1/Fall_EarthTower_BlockStyle_v1.blend",
+  "style_revision": "BlockStyle v1",
+  "assembly": "Models/FallBlock_AssemblyReference.fbx",
+  "unique_props": [
+    "FallBlock_AutumnProps_A",
+    "FallBlock_AutumnProps_B",
+    "FallBlock_AutumnProps_C",
+    "FallBlock_BG_AutumnHill_0",
+    "FallBlock_BG_AutumnHill_1",
+    "FallBlock_BG_AutumnHill_2",
+    "FallBlock_BG_AutumnHill_3",
+    "FallBlock_BG_AutumnHill_4",
+    "FallBlock_BG_AutumnShrub_0",
+    "FallBlock_BG_AutumnShrub_1",
+    "FallBlock_BG_AutumnShrub_2",
+    "FallBlock_BG_AutumnShrub_3",
+    "FallBlock_BG_Cloud_0",
+    "FallBlock_BG_Cloud_1",
+    "FallBlock_BG_Cloud_2",
+    "FallBlock_BG_Cloud_3",
+    "FallBlock_EarthBody",
+    "FallBlock_ShrubsStones",
+    "FallBlock_MapleTree_A",
+    "FallBlock_MapleTree_B",
+    "FallBlock_MapleTree_C",
+    "FallBlock_Platform",
+    "FallBlock_SoilStrata"
+  ],
+  "instances": [
+    {
+      "name": "AutumnProps_F0_01",
+      "prop": "FallBlock_AutumnProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F0_02",
+      "prop": "FallBlock_AutumnProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F0_03",
+      "prop": "FallBlock_AutumnProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F0_04",
+      "prop": "FallBlock_AutumnProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F0_05",
+      "prop": "FallBlock_AutumnProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F0_06",
+      "prop": "FallBlock_AutumnProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F1_01",
+      "prop": "FallBlock_AutumnProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F1_02",
+      "prop": "FallBlock_AutumnProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F1_03",
+      "prop": "FallBlock_AutumnProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F1_04",
+      "prop": "FallBlock_AutumnProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F1_05",
+      "prop": "FallBlock_AutumnProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F1_06",
+      "prop": "FallBlock_AutumnProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F2_01",
+      "prop": "FallBlock_AutumnProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F2_02",
+      "prop": "FallBlock_AutumnProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F2_03",
+      "prop": "FallBlock_AutumnProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F2_04",
+      "prop": "FallBlock_AutumnProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F2_05",
+      "prop": "FallBlock_AutumnProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F2_06",
+      "prop": "FallBlock_AutumnProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F3_01",
+      "prop": "FallBlock_AutumnProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F3_02",
+      "prop": "FallBlock_AutumnProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F3_03",
+      "prop": "FallBlock_AutumnProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F3_04",
+      "prop": "FallBlock_AutumnProps_A",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F3_05",
+      "prop": "FallBlock_AutumnProps_B",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "AutumnProps_F3_06",
+      "prop": "FallBlock_AutumnProps_C",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_AutumnHill_0",
+      "prop": "FallBlock_BG_AutumnHill_0",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_AutumnHill_1",
+      "prop": "FallBlock_BG_AutumnHill_1",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_AutumnHill_2",
+      "prop": "FallBlock_BG_AutumnHill_2",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_AutumnHill_3",
+      "prop": "FallBlock_BG_AutumnHill_3",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_AutumnHill_4",
+      "prop": "FallBlock_BG_AutumnHill_4",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_AutumnShrub_0",
+      "prop": "FallBlock_BG_AutumnShrub_0",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_AutumnShrub_1",
+      "prop": "FallBlock_BG_AutumnShrub_1",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_AutumnShrub_2",
+      "prop": "FallBlock_BG_AutumnShrub_2",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_AutumnShrub_3",
+      "prop": "FallBlock_BG_AutumnShrub_3",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_Cloud_0",
+      "prop": "FallBlock_BG_Cloud_0",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_Cloud_1",
+      "prop": "FallBlock_BG_Cloud_1",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_Cloud_2",
+      "prop": "FallBlock_BG_Cloud_2",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "BG_Cloud_3",
+      "prop": "FallBlock_BG_Cloud_3",
+      "category": "background",
+      "tree_variant": null
+    },
+    {
+      "name": "EarthBody_8x8x30",
+      "prop": "FallBlock_EarthBody",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F0_01",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F0_02",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F0_03",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F0_04",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F0_05",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F0_06",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F1_01",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F1_02",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F1_03",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F1_04",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F1_05",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F1_06",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F2_01",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F2_02",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F2_03",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F2_04",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F2_05",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F2_06",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F3_01",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F3_02",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F3_03",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F3_04",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F3_05",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "GrassStones_F3_06",
+      "prop": "FallBlock_ShrubsStones",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Maple_Ledge_F0",
+      "prop": "FallBlock_MapleTree_A",
+      "category": "map",
+      "tree_variant": "A"
+    },
+    {
+      "name": "Maple_Ledge_F1",
+      "prop": "FallBlock_MapleTree_B",
+      "category": "map",
+      "tree_variant": "B"
+    },
+    {
+      "name": "Maple_Ledge_F2",
+      "prop": "FallBlock_MapleTree_C",
+      "category": "map",
+      "tree_variant": "C"
+    },
+    {
+      "name": "Maple_Ledge_F3",
+      "prop": "FallBlock_MapleTree_A",
+      "category": "map",
+      "tree_variant": "A"
+    },
+    {
+      "name": "Maple_Wall_Back_Lower",
+      "prop": "FallBlock_MapleTree_B",
+      "category": "map",
+      "tree_variant": "B"
+    },
+    {
+      "name": "Maple_Wall_Back_Upper",
+      "prop": "FallBlock_MapleTree_C",
+      "category": "map",
+      "tree_variant": "C"
+    },
+    {
+      "name": "Maple_Wall_Front_Lower",
+      "prop": "FallBlock_MapleTree_A",
+      "category": "map",
+      "tree_variant": "A"
+    },
+    {
+      "name": "Maple_Wall_Front_Upper",
+      "prop": "FallBlock_MapleTree_B",
+      "category": "map",
+      "tree_variant": "B"
+    },
+    {
+      "name": "Maple_Wall_Left_Middle",
+      "prop": "FallBlock_MapleTree_C",
+      "category": "map",
+      "tree_variant": "C"
+    },
+    {
+      "name": "Maple_Wall_Right_Middle",
+      "prop": "FallBlock_MapleTree_A",
+      "category": "map",
+      "tree_variant": "A"
+    },
+    {
+      "name": "Platform_F0_01",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F0_02",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F0_03",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F0_04",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F0_05",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F0_06",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F1_01",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F1_02",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F1_03",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F1_04",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F1_05",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F1_06",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F2_01",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F2_02",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F2_03",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F2_04",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F2_05",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F2_06",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F3_01",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F3_02",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F3_03",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F3_04",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F3_05",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "Platform_F3_06",
+      "prop": "FallBlock_Platform",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F0_0",
+      "prop": "FallBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F0_1",
+      "prop": "FallBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F0_2",
+      "prop": "FallBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F1_0",
+      "prop": "FallBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F1_1",
+      "prop": "FallBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F1_2",
+      "prop": "FallBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F2_0",
+      "prop": "FallBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F2_1",
+      "prop": "FallBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F2_2",
+      "prop": "FallBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F3_0",
+      "prop": "FallBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F3_1",
+      "prop": "FallBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    },
+    {
+      "name": "SoilStrata_F3_2",
+      "prop": "FallBlock_SoilStrata",
+      "category": "map",
+      "tree_variant": null
+    }
+  ],
+  "height": 30,
+  "width": 8,
+  "shared_materials": 1,
+  "bare_top": true,
+  "landing_headroom": 1.8
+}

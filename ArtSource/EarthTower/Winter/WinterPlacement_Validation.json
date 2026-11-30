@@ -1,0 +1,321 @@
+[
+  {
+    "prefab": "Assets/_Project/_Prefabs/EarthTower/Winter/Winter_EarthTower_Stage.prefab",
+    "trees": 10,
+    "platforms": 24,
+    "treePlatformBoundsIntersections": 0,
+    "projectedCrownOverlaps": 0,
+    "snowDecorations": 0,
+    "snowPlatformOverlaps": 0,
+    "changes": [
+      {
+        "tree": "SnowPine_Ledge_F0",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F1",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F2",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F3",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Back_Lower",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Back_Upper",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Front_Lower",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Front_Upper",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Left_Middle",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Right_Middle",
+        "offset": "(0.000, 0.000, 0.000)"
+      }
+    ]
+  },
+  {
+    "prefab": "Assets/_Project/_Prefabs/EarthTower/Winter/Stages50m/Winter_50m_Easy_A.prefab",
+    "trees": 14,
+    "platforms": 40,
+    "treePlatformBoundsIntersections": 0,
+    "projectedCrownOverlaps": 0,
+    "snowDecorations": 16,
+    "snowPlatformOverlaps": 0,
+    "changes": [
+      {
+        "tree": "SnowPine_Ledge_F0",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F1",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F2",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F3",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Back_Lower",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Back_Upper",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Front_Lower",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Front_Upper",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Left_Middle",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Right_Middle",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Front_Fill",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Back_Fill",
+        "offset": "(0.000, -0.050, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Left_LowerFill",
+        "offset": "(0.000, -0.050, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Right_UpperFill",
+        "offset": "(0.000, 0.000, 0.000)"
+      }
+    ]
+  },
+  {
+    "prefab": "Assets/_Project/_Prefabs/EarthTower/Winter/Stages50m/Winter_50m_Easy_B.prefab",
+    "trees": 14,
+    "platforms": 40,
+    "treePlatformBoundsIntersections": 0,
+    "projectedCrownOverlaps": 0,
+    "snowDecorations": 16,
+    "snowPlatformOverlaps": 0,
+    "changes": [
+      {
+        "tree": "SnowPine_Ledge_F0",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F1",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F2",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F3",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Back_Lower",
+        "offset": "(0.000, -0.050, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Back_Upper",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Front_Lower",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Front_Upper",
+        "offset": "(0.000, -0.050, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Left_Middle",
+        "offset": "(0.000, -0.050, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Right_Middle",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Front_Fill",
+        "offset": "(0.000, -0.050, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Back_Fill",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Left_LowerFill",
+        "offset": "(0.000, -0.050, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Right_UpperFill",
+        "offset": "(0.000, 0.000, 0.000)"
+      }
+    ]
+  },
+  {
+    "prefab": "Assets/_Project/_Prefabs/EarthTower/Winter/Stages50m/Winter_50m_Normal_A.prefab",
+    "trees": 14,
+    "platforms": 36,
+    "treePlatformBoundsIntersections": 0,
+    "projectedCrownOverlaps": 0,
+    "snowDecorations": 16,
+    "snowPlatformOverlaps": 0,
+    "changes": [
+      {
+        "tree": "SnowPine_Ledge_F0",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F1",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F2",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F3",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Back_Lower",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Back_Upper",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Front_Lower",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Front_Upper",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Left_Middle",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Right_Middle",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Front_Fill",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Back_Fill",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Left_LowerFill",
+        "offset": "(0.000, -0.050, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Right_UpperFill",
+        "offset": "(0.000, 0.000, 0.000)"
+      }
+    ]
+  },
+  {
+    "prefab": "Assets/_Project/_Prefabs/EarthTower/Winter/Stages50m/Winter_50m_Normal_B.prefab",
+    "trees": 14,
+    "platforms": 36,
+    "treePlatformBoundsIntersections": 0,
+    "projectedCrownOverlaps": 0,
+    "snowDecorations": 16,
+    "snowPlatformOverlaps": 0,
+    "changes": [
+      {
+        "tree": "SnowPine_Ledge_F0",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F1",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F2",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Ledge_F3",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Back_Lower",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Back_Upper",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Front_Lower",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Front_Upper",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Left_Middle",
+        "offset": "(0.000, -0.050, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Right_Middle",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Front_Fill",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Back_Fill",
+        "offset": "(0.000, 0.000, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Left_LowerFill",
+        "offset": "(0.000, -0.850, 0.000)"
+      },
+      {
+        "tree": "SnowPine_Wall_Right_UpperFill",
+        "offset": "(0.000, -0.050, 0.000)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f68e4dc607ee5cc45a0b019370c06d56, type: 3}
+  m_Name: GameOverLocalization
+  m_EditorClassIdentifier: Assembly-CSharp::_Project._Scripts.GameManager.GameOverLocalization
+  translations:
+  - language: 10
+    font: {fileID: 11400000, guid: d77bb3c73187f51448c267048c30527b, type: 2}
+    title: REVIVE
+    scoreCaption: HEIGHT REACHED
+    description: Watch an ad to continue your climb.
+    seconds: SECONDS
+    returnButton: Return
+    adButton: 'Watch ad
+
+      & revive'
+    adUnavailable: Rewarded ads are currently unavailable.
+    adPlaying: "Waiting for your ad reward\u2026"
+    adFailed: No reward received. Please try again.
+    returnFailed: Unable to return. Please try again.
+    scoreFormat: '{0:N0} m'
+  - language: 23
+    font: {fileID: 11400000, guid: 88b68cea0e78bdf4f8d24ccb4bcab031, type: 2}
+    title: "\uBD80\uD65C"
+    scoreCaption: "\uB3C4\uB2EC \uB192\uC774"
+    description: "\uAD11\uACE0\uB97C \uBCF4\uACE0 \uB3C4\uC804\uC744 \uC774\uC5B4\uAC00\uC138\uC694"
+    seconds: "\uCD08"
+    returnButton: "\uB3CC\uC544\uAC00\uAE30"
+    adButton: "\uAD11\uACE0 \uBCF4\uACE0\n\uBD80\uD65C"
+    adUnavailable: "\uD604\uC7AC \uC2DC\uCCAD \uAC00\uB2A5\uD55C \uAD11\uACE0\uAC00
+      \uC5C6\uC2B5\uB2C8\uB2E4."
+    adPlaying: "\uAD11\uACE0 \uBCF4\uC0C1\uC744 \uAE30\uB2E4\uB9AC\uACE0 \uC788\uC5B4\uC694\u2026"
+    adFailed: "\uBCF4\uC0C1\uC744 \uBC1B\uC9C0 \uBABB\uD588\uC5B4\uC694. \uB2E4\uC2DC
+      \uC2DC\uB3C4\uD574 \uC8FC\uC138\uC694."
+    returnFailed: "\uB3CC\uC544\uAC08 \uC218 \uC5C6\uC5B4\uC694. \uB2E4\uC2DC \uC2DC\uB3C4\uD574
+      \uC8FC\uC138\uC694."
+    scoreFormat: '{0:N0} m'
+  - language: 22
+    font: {fileID: 11400000, guid: 2d14d6450e6d23f4983e5f248f4d4d69, type: 2}
+    title: "\u5FA9\u6D3B"
+    scoreCaption: "\u5230\u9054\u9AD8\u5EA6"
+    description: "\u5E83\u544A\u3092\u898B\u3066\u6311\u6226\u3092\u7D9A\u3051\u307E\u3057\u3087\u3046"
+    seconds: "\u79D2"
+    returnButton: "\u623B\u308B"
+    adButton: "\u5E83\u544A\u3092\u898B\u3066\n\u5FA9\u6D3B"
+    adUnavailable: "\u73FE\u5728\u3001\u8996\u8074\u3067\u304D\u308B\u5E83\u544A\u306F\u3042\u308A\u307E\u305B\u3093\u3002"
+    adPlaying: "\u5E83\u544A\u306E\u5831\u916C\u3092\u5F85\u3063\u3066\u3044\u307E\u3059\u2026"
+    adFailed: "\u5831\u916C\u3092\u53D7\u3051\u53D6\u308C\u307E\u305B\u3093\u3067\u3057\u305F\u3002\u518D\u5EA6\u304A\u8A66\u3057\u304F\u3060\u3055\u3044\u3002"
+    returnFailed: "\u623B\u308C\u307E\u305B\u3093\u3067\u3057\u305F\u3002\u518D\u5EA6\u304A\u8A66\u3057\u304F\u3060\u3055\u3044\u3002"
+    scoreFormat: '{0:N0} m'
+  - language: 40
+    font: {fileID: 11400000, guid: 90ee799bcb8f6934ca632f404620eb76, type: 2}
+    title: "\u590D\u6D3B"
+    scoreCaption: "\u5230\u8FBE\u9AD8\u5EA6"
+    description: "\u89C2\u770B\u5E7F\u544A\uFF0C\u7EE7\u7EED\u5411\u4E0A\u6311\u6218"
+    seconds: "\u79D2"
+    returnButton: "\u8FD4\u56DE"
+    adButton: "\u770B\u5E7F\u544A\n\u590D\u6D3B"
+    adUnavailable: "\u5F53\u524D\u6CA1\u6709\u53EF\u89C2\u770B\u7684\u5E7F\u544A\u3002"
+    adPlaying: "\u6B63\u5728\u7B49\u5F85\u5E7F\u544A\u5956\u52B1\u2026"
+    adFailed: "\u672A\u83B7\u5F97\u5956\u52B1\uFF0C\u8BF7\u91CD\u8BD5\u3002"
+    returnFailed: "\u6682\u65F6\u65E0\u6CD5\u8FD4\u56DE\uFF0C\u8BF7\u91CD\u8BD5\u3002"
+    scoreFormat: "{0:N0} \u7C73"
+  - language: 41
+    font: {fileID: 11400000, guid: 8d31fc5d4d5bad54eb43ea501c0bb400, type: 2}
+    title: "\u5FA9\u6D3B"
+    scoreCaption: "\u5230\u9054\u9AD8\u5EA6"
+    description: "\u89C0\u770B\u5EE3\u544A\uFF0C\u7E7C\u7E8C\u5411\u4E0A\u6311\u6230"
+    seconds: "\u79D2"
+    returnButton: "\u8FD4\u56DE"
+    adButton: "\u770B\u5EE3\u544A\n\u5FA9\u6D3B"
+    adUnavailable: "\u76EE\u524D\u6C92\u6709\u53EF\u89C0\u770B\u7684\u5EE3\u544A\u3002"
+    adPlaying: "\u6B63\u5728\u7B49\u5F85\u5EE3\u544A\u734E\u52F5\u2026"
+    adFailed: "\u672A\u7372\u5F97\u734E\u52F5\uFF0C\u8ACB\u91CD\u8A66\u3002"
+    returnFailed: "\u66AB\u6642\u7121\u6CD5\u8FD4\u56DE\uFF0C\u8ACB\u91CD\u8A66\u3002"
+    scoreFormat: "{0:N0} \u516C\u5C3A"

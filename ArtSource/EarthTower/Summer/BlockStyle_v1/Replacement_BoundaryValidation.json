@@ -1,0 +1,109 @@
+{
+  "playMode": true,
+  "towerCenter": "(0.00, 0.00, -3.81)",
+  "streaming": [
+    {
+      "height": 95.0,
+      "stage": "Spring_50m_Normal_A"
+    },
+    {
+      "height": 125.0,
+      "stage": "Summer_50m_Easy_A"
+    },
+    {
+      "height": 149.0,
+      "stage": "Summer_50m_Easy_A"
+    },
+    {
+      "height": 151.0,
+      "stage": "Summer_50m_Normal_B"
+    },
+    {
+      "height": 175.0,
+      "stage": "Summer_50m_Normal_B"
+    },
+    {
+      "height": 199.0,
+      "stage": "Summer_50m_Normal_B"
+    },
+    {
+      "height": 201.0,
+      "stage": "Fall_50m_Easy_A"
+    }
+  ],
+  "boundaries": [
+    {
+      "seam": 100.0,
+      "side": "(0.00, 0.00, 1.00)",
+      "blocked": false,
+      "collider": null
+    },
+    {
+      "seam": 100.0,
+      "side": "(0.00, 0.00, -1.00)",
+      "blocked": false,
+      "collider": null
+    },
+    {
+      "seam": 100.0,
+      "side": "(-1.00, 0.00, 0.00)",
+      "blocked": false,
+      "collider": null
+    },
+    {
+      "seam": 100.0,
+      "side": "(1.00, 0.00, 0.00)",
+      "blocked": false,
+      "collider": null
+    },
+    {
+      "seam": 150.0,
+      "side": "(0.00, 0.00, 1.00)",
+      "blocked": false,
+      "collider": null
+    },
+    {
+      "seam": 150.0,
+      "side": "(0.00, 0.00, -1.00)",
+      "blocked": false,
+      "collider": null
+    },
+    {
+      "seam": 150.0,
+      "side": "(-1.00, 0.00, 0.00)",
+      "blocked": false,
+      "collider": null
+    },
+    {
+      "seam": 150.0,
+      "side": "(1.00, 0.00, 0.00)",
+      "blocked": false,
+      "collider": null
+    },
+    {
+      "seam": 200.0,
+      "side": "(0.00, 0.00, 1.00)",
+      "blocked": false,
+      "collider": null
+    },
+    {
+      "seam": 200.0,
+      "side": "(0.00, 0.00, -1.00)",
+      "blocked": false,
+      "collider": null
+    },
+    {
+      "seam": 200.0,
+      "side": "(-1.00, 0.00, 0.00)",
+      "blocked": false,
+      "collider": null
+    },
+    {
+      "seam": 200.0,
+      "side": "(1.00, 0.00, 0.00)",
+      "blocked": false,
+      "collider": null
+    }
+  ],
+  "wideReviewSandbarRemoved": true
+}

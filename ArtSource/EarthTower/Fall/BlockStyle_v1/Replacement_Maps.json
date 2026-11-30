@@ -1,0 +1,38 @@
+[
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Fall/Stages50m/Fall_50m_Easy_A.prefab",
+    "landingLayoutPreserved": true,
+    "platforms": 40,
+    "trees": 10,
+    "enemies": 1,
+    "triangles": 22960,
+    "guid": "ef06901e601317e4da94127d7ac39bb5"
+  },
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Fall/Stages50m/Fall_50m_Easy_B.prefab",
+    "landingLayoutPreserved": true,
+    "platforms": 40,
+    "trees": 10,
+    "enemies": 1,
+    "triangles": 22960,
+    "guid": "8f27cc93051a14f43bd8d85888562ba6"
+  },
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Fall/Stages50m/Fall_50m_Normal_A.prefab",
+    "landingLayoutPreserved": true,
+    "platforms": 36,
+    "trees": 10,
+    "enemies": 1,
+    "triangles": 21320,
+    "guid": "da9991d06a8351d4882db87ff944adfd"
+  },
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Fall/Stages50m/Fall_50m_Normal_B.prefab",
+    "landingLayoutPreserved": true,
+    "platforms": 36,
+    "trees": 10,
+    "enemies": 1,
+    "triangles": 21320,
+    "guid": "9b84bd43726c99140873a60b4c47f32a"
+  }
+]

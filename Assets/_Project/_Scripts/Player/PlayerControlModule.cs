@@ -1,3 +1,4 @@
+using System;
 using _Project._Scripts.Core;
 using DevLib.ModuleSystem;
 using UnityEngine;
@@ -15,6 +16,24 @@ namespace _Project._Scripts.Player
         private Vector2 _pressStartPosition;
         private bool _initialized;
         private bool _subscribed;
+        private bool _inputEnabled = true;
+        private bool _acceptedPress;
+
+        public PlayerInputSO Input => inputSO;
+        public bool InputEnabled => _inputEnabled;
+        internal Func<Vector2, bool> BlocksPointerPress { get; set; }
+
+        public void SetInputEnabled(bool isEnabled)
+        {
+            if (_inputEnabled == isEnabled)
+                return;
+            _inputEnabled = isEnabled;
+            if (!isEnabled)
+            {
+                _acceptedPress = false;
+                _movement?.ClearControlIntent();
+            }
+        }
 
         public override void Initialize(ModuleOwner owner)
         {
@@ -38,18 +57,22 @@ namespace _Project._Scripts.Player
         private void OnEnable()
         {
             if (_initialized)
+            {
                 SubscribeInput();
+            }
         }
 
         private void OnDisable()
         {
             UnsubscribeInput();
+            _acceptedPress = false;
             ResetMovementIntent();
         }
 
         private void Update()
         {
-            if (_movement == null || inputSO == null || !inputSO.IsPointerHeld)
+            if (!_inputEnabled || !_acceptedPress
+                || _movement == null || inputSO == null || !inputSO.IsPointerHeld)
                 return;
 
             float fullSteerDistance = Mathf.Max(
@@ -64,6 +87,9 @@ namespace _Project._Scripts.Player
 
         private void HandlePointerPressed()
         {
+            if (!_inputEnabled || BlocksPointerPress?.Invoke(inputSO.PointerPosition) == true)
+                return;
+            _acceptedPress = true;
             _pressStartPosition = inputSO.PointerPosition;
             _movement.SetSteering(0f);
             _movement.SetBoostHeld(true);
@@ -71,6 +97,8 @@ namespace _Project._Scripts.Player
 
         private void HandlePointerReleased()
         {
+            if (!_acceptedPress) return;
+            _acceptedPress = false;
             ResetMovementIntent();
         }
 

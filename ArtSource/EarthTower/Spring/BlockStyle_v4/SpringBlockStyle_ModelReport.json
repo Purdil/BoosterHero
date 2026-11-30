@@ -1,0 +1,71 @@
+{
+  "status": "Blender approval only; Unity and FBX unchanged",
+  "source_template_height": 30,
+  "body_footprint": [
+    8,
+    8
+  ],
+  "environment_triangles": 16604,
+  "tree_triangles": 852,
+  "platform_triangles": 88,
+  "flowers_triangles": 144,
+  "shrubs_triangles": 68,
+  "elements": 95,
+  "unique_meshes": 8,
+  "shared_materials": 1,
+  "atlas_resolution": [
+    1024,
+    1024
+  ],
+  "albedo_atlases": 1,
+  "normal_atlases": 1,
+  "bare_dirt_top": true,
+  "tree_platform_bounds_overlaps": 0,
+  "backdrop_separate": true,
+  "tree_variants": {
+    "A": {
+      "triangles": 852,
+      "instances": 4
+    },
+    "B": {
+      "triangles": 852,
+      "instances": 3
+    },
+    "C": {
+      "triangles": 852,
+      "instances": 3
+    }
+  },
+  "variant_assignments": {
+    "Sakura_Ledge_F0": "A",
+    "Sakura_Ledge_F1": "B",
+    "Sakura_Ledge_F2": "C",
+    "Sakura_Ledge_F3": "A",
+    "Sakura_Wall_Back_Lower": "B",
+    "Sakura_Wall_Back_Upper": "C",
+    "Sakura_Wall_Front_Lower": "A",
+    "Sakura_Wall_Front_Upper": "B",
+    "Sakura_Wall_Left_Middle": "C",
+    "Sakura_Wall_Right_Middle": "A"
+  },
+  "tree_landing_headroom_overlaps": 0,
+  "reserved_headroom_meters": 1.8,
+  "small_tree_attachment": "Wall flank, not on landing surface",
+  "crown_dimensions": {
+    "A": [
+      1.6600000000000004,
+      1.52,
+      1.4500000000000002
+    ],
+    "B": [
+      1.7699999999999998,
+      1.52,
+      1.4849999999999999
+    ],
+    "C": [
+      1.6850000000000003,
+      1.555,
+      1.465
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "tree_variants": 3,
+  "tree_platform_overlaps": 0,
+  "tree_landing_headroom_overlaps": 0,
+  "reserved_headroom_meters": 1.8,
+  "shared_materials": 1,
+  "all_uv": true,
+  "unity_imported": false
+}

@@ -1,0 +1,25 @@
+{
+  "status": "Blender approval only; Unity and FBX unchanged",
+  "source_template_height": 30,
+  "body_footprint": [
+    8,
+    8
+  ],
+  "environment_triangles": 16604,
+  "tree_triangles": 852,
+  "platform_triangles": 88,
+  "flowers_triangles": 144,
+  "shrubs_triangles": 68,
+  "elements": 95,
+  "unique_meshes": 6,
+  "shared_materials": 1,
+  "atlas_resolution": [
+    1024,
+    1024
+  ],
+  "albedo_atlases": 1,
+  "normal_atlases": 1,
+  "bare_dirt_top": true,
+  "tree_platform_bounds_overlaps": 0,
+  "backdrop_separate": true
+}

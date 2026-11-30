@@ -1,0 +1,19 @@
+{
+  "before_total_triangles": 553588,
+  "after_total_triangles": 22148,
+  "before_tree_triangles": 52568,
+  "after_tree_triangles": 984,
+  "tree_instances": 10,
+  "shared_tree_meshes": 1,
+  "tree_material_slots": 1,
+  "atlas_size": [
+    1024,
+    1024
+  ],
+  "opaque": true,
+  "flower_cluster_triangles": 70,
+  "assembly_transforms_preserved": true,
+  "device_profiled": false,
+  "fbx_exported": false,
+  "unity_modified": false
+}

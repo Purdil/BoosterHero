@@ -1,0 +1,38 @@
+[
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Winter/Stages50m/Winter_50m_Easy_A.prefab",
+    "landingLayoutPreserved": true,
+    "platforms": 40,
+    "trees": 10,
+    "enemies": 1,
+    "triangles": 26684,
+    "guid": "3fa4a34add7e6f44e964f1036bfe7f83"
+  },
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Winter/Stages50m/Winter_50m_Easy_B.prefab",
+    "landingLayoutPreserved": true,
+    "platforms": 40,
+    "trees": 10,
+    "enemies": 1,
+    "triangles": 26684,
+    "guid": "05184a470d089964b9eff0875bb4766e"
+  },
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Winter/Stages50m/Winter_50m_Normal_A.prefab",
+    "landingLayoutPreserved": true,
+    "platforms": 36,
+    "trees": 10,
+    "enemies": 1,
+    "triangles": 24736,
+    "guid": "6d6be24850e5af543a04a6c0be3c3832"
+  },
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Winter/Stages50m/Winter_50m_Normal_B.prefab",
+    "landingLayoutPreserved": true,
+    "platforms": 36,
+    "trees": 10,
+    "enemies": 1,
+    "triangles": 24736,
+    "guid": "c710a8440972e1e43b945ad4c9737f99"
+  }
+]

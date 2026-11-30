@@ -1,0 +1,27 @@
+{
+  "leafCount": 18,
+  "treeTriangles": 720,
+  "stages": [
+    {
+      "name": "Fall_50m_Easy_A",
+      "triangles": 17636,
+      "sharedMaterial": true
+    },
+    {
+      "name": "Fall_50m_Easy_B",
+      "triangles": 17636,
+      "sharedMaterial": true
+    },
+    {
+      "name": "Fall_50m_Normal_A",
+      "triangles": 16700,
+      "sharedMaterial": true
+    },
+    {
+      "name": "Fall_50m_Normal_B",
+      "triangles": 16700,
+      "sharedMaterial": true
+    }
+  ],
+  "sceneDirty": false
+}

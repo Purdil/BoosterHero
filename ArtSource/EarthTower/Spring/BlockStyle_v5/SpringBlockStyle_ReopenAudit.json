@@ -1,0 +1,29 @@
+{
+  "elements": 95,
+  "unique_meshes": 12,
+  "environment_triangles": 18396,
+  "materials": 1,
+  "platform_counts": {
+    "A": 8,
+    "B": 8,
+    "C": 8
+  },
+  "prop_counts": {
+    "A": 8,
+    "B": 8,
+    "C": 8
+  },
+  "shared_uv_valid": true,
+  "tree_plate_overlaps": 0,
+  "tree_headroom_overlaps": 0,
+  "walk_surface_z": 0.06,
+  "packed_atlases": 2,
+  "variant_b_triangles": 124,
+  "variant_b_uv_tiles": [
+    0,
+    4,
+    15
+  ],
+  "variant_b_has_no_green_border": true,
+  "variant_b_single_sakura_surface": true
+}

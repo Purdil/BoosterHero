@@ -1,0 +1,9 @@
+{
+  "elements": 95,
+  "shared_materials": 1,
+  "all_meshes_have_uv": true,
+  "atlases_packed": true,
+  "normal_non_color": true,
+  "camera": "Camera | Approval front",
+  "unity_imported": false
+}

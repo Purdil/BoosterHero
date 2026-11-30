@@ -3,12 +3,14 @@ using System.Collections.Generic;
 using _Project._Scripts.Core;
 using _Project._Scripts.Traversal;
 using DevLib.ModuleSystem;
+using _Project._Scripts.Combat;
+using _Project._Scripts.MapSystem;
 using UnityEngine;
 
 namespace _Project._Scripts.Player
 {
     [DisallowMultipleComponent]
-    public class PlayerMovementModule : MonoBehaviour, IModule, IMovement
+    public class PlayerMovementModule : MonoBehaviour, IModule, IMovement, IStompResponder
     {
         private const float InputDeadZone = 0.02f;
         private const float VelocityEpsilon = 0.05f;
@@ -47,11 +49,21 @@ namespace _Project._Scripts.Player
         public bool MovementEnabled => _movementEnabled;
         public BoostState BoostState => _boostState;
 
+        private PlayerStompModule _stomp;
+        private bool _airBoostAvailable;
+        private bool _awaitBoostRelease;
+        private float _pendingBounceSpeed;
+        private float _bounceRiseLimit;
         private Agent _owner;
         private Rigidbody _rigidbody;
         private Collider _collider;
         private IFuel _fuel;
         private PlayerGroundContactRelay _groundContactRelay;
+        private MapManager _seasonalMap;
+        private Collider _groundSupport;
+        private SeasonalFeature _groundFeature;
+        private SeasonalFeature _bloomSource;
+        private float _bloomTrailDelay;
         private readonly ContactPoint[] _groundContacts = new ContactPoint[GroundContactCapacity];
         private readonly RaycastHit[] _groundProbeHits = new RaycastHit[GroundProbeHitCapacity];
         private readonly HashSet<Collider> _groundColliders = new HashSet<Collider>();
@@ -76,6 +88,7 @@ namespace _Project._Scripts.Player
             _rigidbody = _owner.GetComponent<Rigidbody>();
             _collider = _owner.GetComponent<Collider>();
             _fuel = owner.GetModule<IFuel>();
+            _stomp = owner.GetModule<PlayerStompModule>();
             if (surfaceAgent == null)
                 surfaceAgent = _owner.GetComponent<SurfaceAgent>();
 
@@ -117,6 +130,7 @@ namespace _Project._Scripts.Player
 
         private void FixedUpdate()
         {
+            if (!_movementEnabled || _rigidbody == null || (_owner is Player player && !player.GameplayEnabled)) return;
             EvaluateGrounded();
             UpdateBoostState();
             ApplyMovement(Time.fixedDeltaTime);
@@ -155,12 +169,21 @@ namespace _Project._Scripts.Player
             _horizontalStopPending = true;
         }
 
+        // Suspend controls without spending boost resources or clearing velocity.
+        public void ClearControlIntent()
+        {
+            _steering = 0f;
+            _boostHeld = false;
+            _awaitBoostRelease = false;
+        }
+
         public void SetBoostHeld(bool isHeld)
         {
             _boostHeld = _movementEnabled && isHeld;
 
             if (_boostHeld)
                 return;
+            _awaitBoostRelease = false;
 
             if (_isGrounded)
             {
@@ -183,6 +206,10 @@ namespace _Project._Scripts.Player
 
             _steering = 0f;
             _boostHeld = false;
+            _airBoostAvailable = false;
+            _awaitBoostRelease = false;
+            _pendingBounceSpeed = _bounceRiseLimit = 0f;
+            ClearBloom();
             if (_boostState == BoostState.Active)
                 SetBoostState(BoostState.Spent);
         }
@@ -196,7 +223,11 @@ namespace _Project._Scripts.Player
             _steering = 0f;
             _horizontalStopPending = false;
             _boostHeld = false;
-            Debug.Log($"Im Stop. Current Grounded: {_isGrounded}");
+            _airBoostAvailable = false;
+            _awaitBoostRelease = false;
+            _pendingBounceSpeed = _bounceRiseLimit = 0f;
+            CacheGroundSupport(null);
+            ClearBloom();
             SetBoostState(_isGrounded ? BoostState.Ready : BoostState.Spent);
         }
 
@@ -206,13 +237,62 @@ namespace _Project._Scripts.Player
                 _rigidbody.AddForce(impulse, ForceMode.Impulse);
         }
 
+        public bool TryPlaceOnGround(Vector3 feetPosition, int faceIndex, Collider support)
+        {
+            if (_rigidbody == null || _collider == null || surfaceAgent == null || !surfaceAgent.IsBound
+                || support == null || !support.enabled || !support.gameObject.activeInHierarchy
+                || support.isTrigger || !IsInGroundMask(support.gameObject.layer)) return false;
+
+            float pivotAboveFeet = _owner.transform.position.y - _collider.bounds.min.y;
+            float horizontal = Vector3.Dot(feetPosition - surfaceAgent.Surface.Center,
+                surfaceAgent.Surface.GetFaceTangent(faceIndex));
+            surfaceAgent.Place(surfaceAgent.Surface, faceIndex, horizontal);
+            Vector3 position = _owner.transform.position;
+            position.y = feetPosition.y + pivotAboveFeet + 0.002f;
+            _owner.transform.position = position;
+            _rigidbody.position = position;
+            _rigidbody.angularVelocity = Vector3.zero;
+            Stop();
+            Physics.SyncTransforms();
+            _groundColliders.Clear();
+            if (FindFootSupport(support) == null) return false;
+            _groundColliders.Add(support);
+            CacheGroundSupport(support);
+            SetGrounded(true);
+            return true;
+        }
+
+        public void ApplyStompBounce(float upwardSpeed)
+        {
+            BeginBounce(upwardSpeed, _boostHeld);
+        }
+
+        internal void SetSeasonalMap(MapManager map) => _seasonalMap = map;
+
+        private void BeginBounce(float upwardSpeed, bool awaitBoostRelease)
+        {
+            if (!_movementEnabled || !HealthModule.IsPositiveFinite(upwardSpeed)) return;
+            _pendingBounceSpeed = upwardSpeed;
+            _bounceRiseLimit = Mathf.Max(maxRiseSpeed, upwardSpeed);
+            _isGrounded = false;
+            _groundColliders.Clear();
+            CacheGroundSupport(null);
+            _airBoostAvailable = true;
+            _awaitBoostRelease = awaitBoostRelease;
+            SetBoostState(BoostState.Ready);
+        }
+
         private void UpdateBoostState()
         {
             if (!_movementEnabled)
                 return;
 
-            if (_boostState == BoostState.Ready && _boostHeld && _isGrounded && _fuel.HasFuel)
+            if (_boostState == BoostState.Ready && _boostHeld && !_awaitBoostRelease
+                && (_isGrounded || _airBoostAvailable) && _fuel.HasFuel)
+            {
+                _airBoostAvailable = false;
                 SetBoostState(BoostState.Active);
+            }
 
             if (_boostState == BoostState.Active && (!_boostHeld || !_fuel.HasFuel))
                 SetBoostState(BoostState.Spent);
@@ -235,21 +315,26 @@ namespace _Project._Scripts.Player
             float horizontalSpeed = Vector3.Dot(velocity, tangent);
             Vector3 preservedVelocity = velocity - up * verticalSpeed - tangent * horizontalSpeed;
 
-            bool isCompletingCorner = surfaceAgent != null
-                                      && surfaceAgent.IsBound
-                                      && surfaceAgent.IsTransitioning;
+            bool isBound = surfaceAgent != null && surfaceAgent.IsBound;
+            bool isCompletingCorner = isBound && surfaceAgent.IsTransitioning;
+            bool isLaunching = _boostState == BoostState.Active;
+            SeasonalFeature airFeature = isBound && !isCompletingCorner && !_isGrounded && _seasonalMap != null
+                ? _seasonalMap.GetAirFeature(_collider.bounds.center,
+                    surfaceAgent.Surface.GetFaceNormal(surfaceAgent.CurrentFace))
+                : null;
+            SeasonalFeature wind = airFeature != null && airFeature.Season == MapType.Fall ? airFeature : null;
+            bool onIce = _isGrounded && !isLaunching && _groundFeature != null && _groundFeature.IsReady
+                         && _groundFeature.Season == MapType.Winter;
             if (_horizontalStopPending && !isCompletingCorner)
             {
-                horizontalSpeed = 0f;
                 _horizontalStopPending = false;
+                if (!onIce && wind == null) horizontalSpeed = 0f;
             }
-            else
-            {
-                horizontalSpeed = CalculateHorizontalSpeed(horizontalSpeed, deltaTime);
-            }
+            horizontalSpeed = CalculateHorizontalSpeed(horizontalSpeed, deltaTime, wind, onIce);
 
-            bool isLaunching = _boostState == BoostState.Active;
-            float gravityAcceleration = Vector3.Dot(Physics.gravity, up) * gravityScale;
+            float gravityAcceleration = airFeature != null && airFeature.Season == MapType.Summer
+                ? airFeature.Settings.UpdraftAcceleration
+                : Vector3.Dot(Physics.gravity, up) * gravityScale;
             verticalSpeed += gravityAcceleration * deltaTime;
 
             if (_isGrounded && !isLaunching)
@@ -265,9 +350,22 @@ namespace _Project._Scripts.Player
                     SetBoostState(BoostState.Spent);
             }
 
-            verticalSpeed = Mathf.Clamp(verticalSpeed, -maxFallSpeed, maxRiseSpeed);
+            if (verticalSpeed <= 0f) _bounceRiseLimit = 0f;
+            if (_bloomSource != null && _pendingBounceSpeed > 0f)
+            {
+                verticalSpeed = ConsumeBounce(verticalSpeed);
+                _bounceRiseLimit = Mathf.Max(maxRiseSpeed, verticalSpeed);
+            }
+            verticalSpeed = Mathf.Clamp(verticalSpeed, -maxFallSpeed, Mathf.Max(maxRiseSpeed, _bounceRiseLimit));
+            if (verticalSpeed <= 0f) ClearBloom();
+            bool bloomAttack = _bloomSource != null;
+            if (bloomAttack && (_bloomTrailDelay -= deltaTime) <= 0f)
+            {
+                _bloomSource.EmitBloomTrail(GetFeetPosition());
+                _bloomTrailDelay = 0.055f;
+            }
 
-            if (surfaceAgent != null && surfaceAgent.IsBound)
+            if (isBound)
             {
                 Vector3 targetPosition = surfaceAgent.Advance(
                     horizontalSpeed,
@@ -283,16 +381,31 @@ namespace _Project._Scripts.Player
                 Vector3 constrainedVelocity = deltaTime > Mathf.Epsilon
                     ? horizontalDelta / deltaTime
                     : Vector3.zero;
+                _stomp?.ProcessPhysicsStep(constrainedVelocity + up * verticalSpeed, deltaTime, bloomAttack);
+                if (!_movementEnabled) return;
+                verticalSpeed = ConsumeBounce(verticalSpeed);
                 _rigidbody.linearVelocity = constrainedVelocity + up * verticalSpeed;
             }
             else
             {
+                _stomp?.ProcessPhysicsStep(preservedVelocity + tangent * horizontalSpeed + up * verticalSpeed,
+                    deltaTime, bloomAttack);
+                if (!_movementEnabled) return;
+                verticalSpeed = ConsumeBounce(verticalSpeed);
                 _rigidbody.linearVelocity = preservedVelocity
                                             + tangent * horizontalSpeed
                                             + up * verticalSpeed;
             }
 
             ReportMovementDirection(horizontalSpeed, verticalSpeed);
+        }
+
+        private float ConsumeBounce(float verticalSpeed)
+        {
+            if (_pendingBounceSpeed <= 0f) return verticalSpeed;
+            float speed = _pendingBounceSpeed;
+            _pendingBounceSpeed = 0f;
+            return speed;
         }
 
         private void ReportMovementDirection(float horizontalSpeed, float verticalSpeed)
@@ -313,15 +426,31 @@ namespace _Project._Scripts.Player
                 Mathf.Clamp(normalizedVertical, -1f, 1f)));
         }
 
-        private float CalculateHorizontalSpeed(float currentSpeed, float deltaTime)
+        private float CalculateHorizontalSpeed(float currentSpeed, float deltaTime, SeasonalFeature wind, bool onIce)
         {
+            float windOffset = wind != null ? wind.ExitDirection * wind.Settings.WindSpeed : 0f;
             if (!_movementEnabled || Mathf.Abs(_steering) <= InputDeadZone)
-                return Mathf.MoveTowards(currentSpeed, 0f, horizontalDrag * deltaTime);
+            {
+                if (wind != null)
+                {
+                    // Brake excess input momentum normally before easing into wind drift.
+                    float windDrag = Mathf.Abs(currentSpeed) > wind.Settings.WindSpeed ? horizontalDrag : wind.Settings.WindAcceleration;
+                    return Mathf.MoveTowards(currentSpeed, windOffset, windDrag * deltaTime);
+                }
+                float drag = onIce ? horizontalDrag * _groundFeature.Settings.IceDragMultiplier : horizontalDrag;
+                return Mathf.MoveTowards(currentSpeed, 0f, drag * deltaTime);
+            }
 
             bool isReversing = Mathf.Abs(currentSpeed) > VelocityEpsilon
                                && !Mathf.Approximately(Mathf.Sign(_steering), Mathf.Sign(currentSpeed));
             float acceleration = horizontalAcceleration
                                  * (isReversing ? reversingAccelerationMultiplier : 1f);
+            if (wind != null)
+            {
+                float targetSpeed = Mathf.Clamp(_steering * maxHorizontalSpeed + windOffset,
+                    -maxHorizontalSpeed, maxHorizontalSpeed);
+                return Mathf.MoveTowards(currentSpeed, targetSpeed, Mathf.Abs(_steering) * acceleration * deltaTime);
+            }
             currentSpeed += _steering * acceleration * deltaTime;
             return Mathf.Clamp(currentSpeed, -maxHorizontalSpeed, maxHorizontalSpeed);
         }
@@ -364,17 +493,47 @@ namespace _Project._Scripts.Player
         {
             _groundColliders.RemoveWhere(collider => collider == null);
 
-            bool hasWalkableContact = _groundColliders.Count > 0;
-            bool isGrounded = hasWalkableContact && CheckFootSupport();
-            SetGrounded(isGrounded);
+            Collider support = _groundColliders.Count > 0 && (_bloomSource == null || Velocity.y <= 0f)
+                ? FindFootSupport() : null;
+            bool landed = !_isGrounded && support != null;
+            CacheGroundSupport(support);
+            SetGrounded(support != null);
+            if (!landed) return;
+
+            ClearBloom();
+            if (_groundFeature == null || !_groundFeature.IsReady || _groundFeature.Season != MapType.Spring
+                || Velocity.y > VelocityEpsilon) return;
+
+            _bloomSource = _groundFeature;
+            _bloomSource.PlayBloom(GetFeetPosition());
+            BeginBounce(_bloomSource.Settings.BloomLaunchSpeed, false);
         }
 
-        private bool CheckFootSupport()
+        private void CacheGroundSupport(Collider support)
+        {
+            if (ReferenceEquals(_groundSupport, support)) return;
+            _groundSupport = support;
+            _groundFeature = support != null ? support.GetComponent<SeasonalFeature>() : null;
+        }
+
+        private Vector3 GetFeetPosition()
+        {
+            Bounds bounds = _collider.bounds;
+            return new Vector3(bounds.center.x, bounds.min.y, bounds.center.z);
+        }
+
+        private void ClearBloom()
+        {
+            _bloomSource = null;
+            _bloomTrailDelay = 0f;
+        }
+
+        private Collider FindFootSupport(Collider requiredSupport = null)
         {
             Bounds bounds = _collider.bounds;
             float colliderRadius = Mathf.Min(bounds.extents.x, bounds.extents.z);
             if (colliderRadius <= Mathf.Epsilon)
-                return false;
+                return null;
 
             float probeRadius = colliderRadius * groundProbeRadiusRatio;
             Vector3 probeOrigin = new Vector3(
@@ -392,17 +551,23 @@ namespace _Project._Scripts.Player
                 QueryTriggerInteraction.Ignore);
 
             float minimumGroundDot = Mathf.Cos(maxGroundAngle * Mathf.Deg2Rad);
+            float nearestDistance = float.PositiveInfinity;
+            Collider nearest = null;
             for (int i = 0; i < hitCount; i++)
             {
                 RaycastHit hit = _groundProbeHits[i];
-                if (hit.collider == null || hit.collider == _collider)
+                if (hit.collider == null || hit.collider == _collider
+                    || (requiredSupport != null ? hit.collider != requiredSupport : !_groundColliders.Contains(hit.collider)))
                     continue;
 
-                if (Vector3.Dot(hit.normal, Vector3.up) >= minimumGroundDot)
-                    return true;
+                if (hit.distance < nearestDistance && Vector3.Dot(hit.normal, Vector3.up) >= minimumGroundDot)
+                {
+                    nearestDistance = hit.distance;
+                    nearest = hit.collider;
+                }
             }
 
-            return false;
+            return nearest;
         }
 
         private bool IsInGroundMask(int layer)
@@ -427,10 +592,13 @@ namespace _Project._Scripts.Player
             {
                 _fuel.Refill();
 
+                _airBoostAvailable = false;
+                _awaitBoostRelease = false;
+                _bounceRiseLimit = 0f;
                 SetBoostState(BoostState.Ready);
                 Landed?.Invoke();
             }
-            else if (wasGrounded && !_isGrounded && _boostState == BoostState.Ready)
+            else if (wasGrounded && !_isGrounded && _boostState == BoostState.Ready && !_airBoostAvailable)
             {
                 SetBoostState(BoostState.Spent);
             }

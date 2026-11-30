@@ -24,14 +24,14 @@ namespace DevLib.FsmSystem.Runtime
             }
         }
 
-        public void ChangeState(int newStateIndex)
+        public void ChangeState(int newStateIndex, float transitionDuration = 0.1f)
         {
             CurrentState?.Exit();
             AbstractState newState = _stateDict.GetValueOrDefault(newStateIndex);
             Debug.Assert(newState != null, $"State is null : {newStateIndex}");
 
             CurrentState = newState;
-            CurrentState.Enter();
+            CurrentState.Enter(transitionDuration);
         }
 
         public void UpdateMachine()

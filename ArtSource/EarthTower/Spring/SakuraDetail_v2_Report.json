@@ -1,0 +1,67 @@
+{
+  "trees": [
+    {
+      "name": "Sakura_Ledge_F0",
+      "flowers": 129,
+      "vertices": 29304,
+      "polygons": 33801
+    },
+    {
+      "name": "Sakura_Ledge_F1",
+      "flowers": 129,
+      "vertices": 29304,
+      "polygons": 33801
+    },
+    {
+      "name": "Sakura_Ledge_F2",
+      "flowers": 129,
+      "vertices": 29304,
+      "polygons": 33801
+    },
+    {
+      "name": "Sakura_Ledge_F3",
+      "flowers": 129,
+      "vertices": 29304,
+      "polygons": 33801
+    },
+    {
+      "name": "Sakura_Wall_Back_Lower",
+      "flowers": 129,
+      "vertices": 29304,
+      "polygons": 33801
+    },
+    {
+      "name": "Sakura_Wall_Back_Upper",
+      "flowers": 129,
+      "vertices": 29304,
+      "polygons": 33801
+    },
+    {
+      "name": "Sakura_Wall_Front_Lower",
+      "flowers": 129,
+      "vertices": 29304,
+      "polygons": 33801
+    },
+    {
+      "name": "Sakura_Wall_Front_Upper",
+      "flowers": 129,
+      "vertices": 29304,
+      "polygons": 33801
+    },
+    {
+      "name": "Sakura_Wall_Left_Middle",
+      "flowers": 129,
+      "vertices": 29304,
+      "polygons": 33801
+    },
+    {
+      "name": "Sakura_Wall_Right_Middle",
+      "flowers": 129,
+      "vertices": 29304,
+      "polygons": 33801
+    }
+  ],
+  "unchanged_meshes": 75,
+  "body_platforms_preserved": true,
+  "fbx_exported": false
+}

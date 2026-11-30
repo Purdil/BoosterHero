@@ -1,0 +1,31 @@
+{
+  "editMode": true,
+  "path": "Assets/_Project/_Scenes/_GameScene.unity",
+  "isDirty": false,
+  "models": 24,
+  "propPrefabs": 24,
+  "material": "Assets/_Project/_Graphics/EarthTower/Fall/FallKit_Shared.mat",
+  "albedo": "Assets/_Project/_Graphics/EarthTower/Fall/Textures/FallBlockKit_Albedo_1024.png",
+  "normal": "Assets/_Project/_Graphics/EarthTower/Fall/Textures/FallBlockKit_Normal_1024.png",
+  "instancing": true,
+  "textures": [
+    {
+      "name": "FallBlockKit_Albedo_1024.png",
+      "isReadable": false,
+      "mipmapEnabled": true,
+      "maxTextureSize": 1024,
+      "android": "ASTC_6x6",
+      "ios": "ASTC_6x6"
+    },
+    {
+      "name": "FallBlockKit_Normal_1024.png",
+      "isReadable": false,
+      "mipmapEnabled": true,
+      "maxTextureSize": 1024,
+      "android": "ASTC_6x6",
+      "ios": "ASTC_6x6"
+    }
+  ],
+  "uniqueProps": 23,
+  "instances": 108
+}

@@ -1,0 +1,40 @@
+{
+  "status": "Blender approval only; no FBX export and no Unity changes",
+  "source_height": 30,
+  "elements": 95,
+  "unique_meshes": 10,
+  "environment_triangles": 15864,
+  "shared_materials": 1,
+  "atlas_resolution": [
+    1024,
+    1024
+  ],
+  "bare_dirt_top": true,
+  "no_wide_floor_asset": true,
+  "prop_variants": {
+    "A": 263,
+    "B": 239,
+    "C": 251
+  },
+  "tree_platform_overlaps": 0,
+  "tree_headroom_overlaps": 0,
+  "reserved_headroom_meters": 1.8,
+  "crown_leaf_count_per_tree": 4,
+  "crown_leaf_triangles_each": 39,
+  "leaf_lobes": 5,
+  "leaf_hidden_backfaces_removed": true,
+  "tree_variants": {
+    "A": {
+      "triangles": 508,
+      "instances": 4
+    },
+    "B": {
+      "triangles": 552,
+      "instances": 3
+    },
+    "C": {
+      "triangles": 508,
+      "instances": 3
+    }
+  }
+}

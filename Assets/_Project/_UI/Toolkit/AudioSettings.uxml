@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:VisualElement class="modal-section settings-audio">
+        <ui:Label text="사운드" class="settings-section__title" />
+        <ui:VisualElement class="settings-audio__row">
+            <ui:Label text="MASTER" class="settings-audio__label" />
+            <ui:SliderInt name="settings-master" class="settings-audio__slider" low-value="0" high-value="100" value="100" tooltip="MASTER" />
+            <ui:Label name="settings-master-value" class="settings-audio__value" />
+        </ui:VisualElement>
+        <ui:VisualElement class="settings-audio__row">
+            <ui:Label text="BGM" class="settings-audio__label" />
+            <ui:SliderInt name="settings-bgm" class="settings-audio__slider" low-value="0" high-value="100" value="100" tooltip="BGM" />
+            <ui:Label name="settings-bgm-value" class="settings-audio__value" />
+        </ui:VisualElement>
+        <ui:VisualElement class="settings-audio__row">
+            <ui:Label text="SFX" class="settings-audio__label" />
+            <ui:SliderInt name="settings-sfx" class="settings-audio__slider" low-value="0" high-value="100" value="100" tooltip="SFX" />
+            <ui:Label name="settings-sfx-value" class="settings-audio__value" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

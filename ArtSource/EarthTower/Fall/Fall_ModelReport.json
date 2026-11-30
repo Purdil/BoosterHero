@@ -1,0 +1,18 @@
+{
+  "source_template_height": 30,
+  "runtime_map_height": 50,
+  "runtime_theme_height": 100,
+  "base_environment_triangles": 14804,
+  "tree_triangles": 720,
+  "props_triangles": 122,
+  "elements": 83,
+  "shared_materials": 1,
+  "atlas_resolution": [
+    1024,
+    1024
+  ],
+  "albedo_atlases": 1,
+  "normal_atlases": 1,
+  "opaque": true,
+  "bare_top": true
+}

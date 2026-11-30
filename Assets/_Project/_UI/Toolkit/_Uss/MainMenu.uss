@@ -1,0 +1,211 @@
+.main-menu {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    color: var(--main-menu-ink);
+    -unity-font-definition: var(--main-menu-korean-font);
+}
+
+.main-menu__safe-area {
+    position: absolute;
+    overflow: hidden;
+}
+
+.main-menu__topbar {
+    position: absolute;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.main-menu__currency,
+.main-menu__settings,
+.main-menu__logo,
+.main-menu__best,
+.main-menu__start,
+.main-menu__nav-button,
+.main-menu__nav-icon,
+.main-menu__settings-icon {
+    -unity-background-scale-mode: scale-to-fit;
+    flex-shrink: 0;
+}
+
+.main-menu__currency {
+    background-image: url("../../../_Graphics/UI/Title_CurrencyPlate.png");
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.main-menu__currency-value {
+    -unity-font-definition: var(--main-menu-number-font);
+    color: var(--main-menu-ivory);
+    -unity-text-align: middle-center;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+}
+
+.main-menu__settings,
+.main-menu__start,
+.main-menu__nav-button {
+    margin: 0;
+    padding: 0;
+    border-width: 0;
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    -unity-background-image-tint-color: white;
+}
+
+.main-menu__nav-tile--pending {
+    -unity-background-image-tint-color: rgb(218, 199, 171);
+}
+
+.main-menu__nav-tile--pending .main-menu__nav-icon {
+    opacity: 0.72;
+}
+
+.main-menu__nav-status {
+    margin: 0;
+    padding: 0;
+    border-radius: 10px;
+    background-color: rgb(110, 75, 53);
+    color: rgb(255, 242, 216);
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.main-menu__settings:hover,
+.main-menu__start:hover,
+.main-menu__nav-button:hover,
+.main-menu__settings:active,
+.main-menu__start:active,
+.main-menu__nav-button:active {
+    background-color: rgba(0, 0, 0, 0);
+    -unity-background-image-tint-color: white;
+}
+
+.main-menu__settings {
+    background-image: url("../../../_Graphics/UI/Common_MenuTile.png");
+    align-items: center;
+    justify-content: center;
+}
+
+.main-menu__settings-icon {
+    background-image: url("../../../_Graphics/UI/Icon_Settings.png");
+}
+
+.main-menu__brand {
+    position: absolute;
+    align-items: center;
+}
+
+.main-menu__logo {
+    width: 100%;
+    background-image: url("../../../_Graphics/UI/Title_Logo.png");
+}
+
+.main-menu__title-impact {
+    position: absolute;
+    left: -12%;
+    right: -12%;
+    display: none;
+}
+
+.main-menu__title-glint {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    display: none;
+}
+
+.main-menu__best {
+    background-image: url("../../../_Graphics/UI/Title_BestPlate.png");
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-menu__best-caption,
+.main-menu__best-value {
+    margin: 0;
+    padding: 0;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.main-menu__best-value {
+    -unity-font-definition: var(--main-menu-number-font);
+}
+
+.main-menu__actions {
+    position: absolute;
+    align-items: center;
+}
+
+.main-menu__start {
+    background-image: url("../../../_Graphics/UI/Title_StartButton.png");
+}
+
+.main-menu__start-shine {
+    position: absolute;
+    left: 6%; right: 6%; top: 9%; bottom: 22%;
+}
+
+.main-menu__settings,
+.main-menu__start,
+.main-menu__nav-button {
+    transition-property: scale, translate;
+    transition-duration: 135ms;
+    transition-timing-function: ease-out-back;
+}
+
+.main-menu__settings:active,
+.main-menu__start:active,
+.main-menu__nav-button:active {
+    scale: 0.94 0.91;
+    translate: 0 4px;
+    transition-duration: 55ms;
+    transition-timing-function: ease-out;
+    -unity-background-image-tint-color: rgb(242, 218, 174);
+}
+
+.main-menu__navigation {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main-menu__nav-button {
+    background-image: url("../../../_Graphics/UI/Common_MenuTile.png");
+    align-items: center;
+    justify-content: center;
+}
+
+.main-menu__nav-icon--character {
+    background-image: url("../../../_Graphics/UI/Icon_Character.png");
+}
+
+.main-menu__nav-icon--ranking {
+    background-image: url("../../../_Graphics/UI/Icon_Ranking.png");
+}
+
+.main-menu__nav-icon--sky {
+    background-image: url("../../../_Graphics/UI/Icon_Sky.png");
+}
+
+.main-menu__nav-label {
+    margin: 0;
+    padding: 0;
+    color: var(--main-menu-ink);
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+}
+
+.main-menu__nav-label--sky {
+    -unity-font-definition: var(--main-menu-number-font);
+}

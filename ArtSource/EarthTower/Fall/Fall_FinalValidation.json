@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Fall_50m_Easy_A",
+    "treePlatformOverlaps": 0,
+    "platformCount": 40,
+    "environmentTriangles": 19556,
+    "environmentMaterials": 1
+  },
+  {
+    "name": "Fall_50m_Easy_B",
+    "treePlatformOverlaps": 0,
+    "platformCount": 40,
+    "environmentTriangles": 19556,
+    "environmentMaterials": 1
+  },
+  {
+    "name": "Fall_50m_Normal_A",
+    "treePlatformOverlaps": 0,
+    "platformCount": 36,
+    "environmentTriangles": 18428,
+    "environmentMaterials": 1
+  },
+  {
+    "name": "Fall_50m_Normal_B",
+    "treePlatformOverlaps": 0,
+    "platformCount": 36,
+    "environmentTriangles": 18428,
+    "environmentMaterials": 1
+  }
+]

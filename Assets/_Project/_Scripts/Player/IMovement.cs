@@ -23,9 +23,11 @@ namespace _Project._Scripts.Player
 
         void SetSteering(float normalizedSteering);
         void StopHorizontalMotion();
+        void ClearControlIntent();
         void SetBoostHeld(bool isHeld);
         void SetMovementEnabled(bool isEnabled);
         void Stop();
+        bool TryPlaceOnGround(Vector3 feetPosition, int faceIndex, Collider support);
         void AddImpulse(Vector3 impulse);
     }
 }

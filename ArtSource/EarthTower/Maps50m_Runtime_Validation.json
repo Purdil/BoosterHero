@@ -1,0 +1,163 @@
+{
+  "boundaries": [
+    {
+      "y": 0.0,
+      "index": 0
+    },
+    {
+      "y": 49.99,
+      "index": 0
+    },
+    {
+      "y": 50.0,
+      "index": 1
+    },
+    {
+      "y": 99.99,
+      "index": 1
+    },
+    {
+      "y": 100.0,
+      "index": 2
+    },
+    {
+      "y": 199.99,
+      "index": 3
+    },
+    {
+      "y": 200.0,
+      "index": 4
+    }
+  ],
+  "allRefreshesSucceeded": true,
+  "themeMatches100m": true,
+  "difficultyMatches50m": true,
+  "noDuplicatesWithinTheme": true,
+  "noRepeatAcrossCandidateBag": true,
+  "zeroUnloaded": true,
+  "returnOk": true,
+  "cachedSelectionStable": true,
+  "platformHits": 116,
+  "platforms": 116,
+  "maxBodySeamGap": 0.0,
+  "shufflePairsUnique": true,
+  "noImmediateRepeatAfterRefill": true,
+  "randomChoices": [
+    "Spring_50m_Easy_A",
+    "Spring_50m_Easy_B"
+  ],
+  "samples": [
+    {
+      "chunk": 0,
+      "start": 0,
+      "theme": "Spring",
+      "difficulty": 0,
+      "map": "Spring_50m_Easy_B"
+    },
+    {
+      "chunk": 1,
+      "start": 50,
+      "theme": "Spring",
+      "difficulty": 1,
+      "map": "Spring_50m_Normal_A"
+    },
+    {
+      "chunk": 2,
+      "start": 100,
+      "theme": "Summer",
+      "difficulty": 0,
+      "map": "Summer_50m_Easy_A"
+    },
+    {
+      "chunk": 3,
+      "start": 150,
+      "theme": "Summer",
+      "difficulty": 1,
+      "map": "Summer_50m_Normal_B"
+    },
+    {
+      "chunk": 4,
+      "start": 200,
+      "theme": "Spring",
+      "difficulty": 0,
+      "map": "Spring_50m_Easy_A"
+    },
+    {
+      "chunk": 5,
+      "start": 250,
+      "theme": "Spring",
+      "difficulty": 1,
+      "map": "Spring_50m_Normal_B"
+    },
+    {
+      "chunk": 6,
+      "start": 300,
+      "theme": "Summer",
+      "difficulty": 0,
+      "map": "Summer_50m_Easy_B"
+    },
+    {
+      "chunk": 7,
+      "start": 350,
+      "theme": "Summer",
+      "difficulty": 1,
+      "map": "Summer_50m_Normal_A"
+    },
+    {
+      "chunk": 8,
+      "start": 400,
+      "theme": "Spring",
+      "difficulty": 0,
+      "map": "Spring_50m_Easy_B"
+    },
+    {
+      "chunk": 9,
+      "start": 450,
+      "theme": "Spring",
+      "difficulty": 1,
+      "map": "Spring_50m_Normal_A"
+    },
+    {
+      "chunk": 10,
+      "start": 500,
+      "theme": "Summer",
+      "difficulty": 0,
+      "map": "Summer_50m_Easy_A"
+    },
+    {
+      "chunk": 11,
+      "start": 550,
+      "theme": "Summer",
+      "difficulty": 1,
+      "map": "Summer_50m_Normal_B"
+    },
+    {
+      "chunk": 12,
+      "start": 600,
+      "theme": "Spring",
+      "difficulty": 0,
+      "map": "Spring_50m_Easy_A"
+    },
+    {
+      "chunk": 13,
+      "start": 650,
+      "theme": "Spring",
+      "difficulty": 1,
+      "map": "Spring_50m_Normal_B"
+    },
+    {
+      "chunk": 14,
+      "start": 700,
+      "theme": "Summer",
+      "difficulty": 0,
+      "map": "Summer_50m_Easy_B"
+    },
+    {
+      "chunk": 15,
+      "start": 750,
+      "theme": "Summer",
+      "difficulty": 1,
+      "map": "Summer_50m_Normal_A"
+    }
+  ]
+}

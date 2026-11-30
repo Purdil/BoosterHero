@@ -1,0 +1,142 @@
+.game-over {
+    position: absolute;
+    left: 0; right: 0; top: 0; bottom: 0;
+    display: none;
+    background-color: rgba(29, 23, 18, 0.64);
+    color: rgb(74, 39, 22);
+    -unity-font-definition: url("../../../_Graphics/Font/UI Noto Sans ExtraBold.asset");
+}
+.modal-safe-area {
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+}
+.modal-card {
+    width: 96%;
+    max-width: 1060px;
+    max-height: 95%;
+    flex-shrink: 0;
+    padding: 28px 30px 32px;
+    background-color: rgb(255, 240, 212);
+    border-radius: 28px;
+    border-width: 7px;
+    border-bottom-width: 12px;
+    border-color: rgb(146, 96, 64);
+    border-top-color: rgb(180, 132, 88);
+    border-bottom-color: rgb(114, 71, 46);
+    transform-origin: 50% 50%;
+}
+.modal-header {
+    min-height: 110px;
+    margin-bottom: 20px;
+    flex-shrink: 0;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.game-over Label { margin: 0; padding: 0; -unity-text-align: middle-center; }
+.game-over .modal-title {
+    font-size: 66px;
+    flex-shrink: 1;
+    white-space: normal;
+    -unity-text-align: middle-left;
+}
+.modal-scroll {
+    min-height: 0;
+    flex-shrink: 1;
+    margin: 0;
+}
+.modal-section {
+    padding: 24px 28px;
+    flex-shrink: 0;
+    background-color: rgb(250, 229, 195);
+    border-width: 2px;
+    border-radius: 18px;
+    border-color: rgb(225, 194, 151);
+}
+.game-over__score-section {
+    min-height: 110px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.game-over .game-over__score-caption {
+    flex-shrink: 1;
+    font-size: 38px;
+    color: rgb(123, 81, 51);
+    white-space: normal;
+    -unity-text-align: middle-left;
+}
+.game-over .game-over__score {
+    margin-left: 16px;
+    flex-shrink: 1;
+    font-size: 52px;
+    white-space: normal;
+    -unity-text-align: middle-right;
+}
+.game-over__revive-section { margin-top: 22px; }
+.game-over .game-over__description {
+    margin-bottom: 14px;
+    flex-shrink: 0;
+    font-size: 34px;
+    white-space: normal;
+}
+.game-over__countdown {
+    width: 300px; height: 300px;
+    flex-shrink: 0; align-self: center;
+    align-items: center; justify-content: center;
+}
+.game-over__ring { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.game-over__count { width: 220px; height: 190px; font-size: 126px; flex-shrink: 0; }
+.game-over .game-over__count--critical { color: rgb(166, 48, 25); }
+.game-over__seconds { width: 220px; height: 42px; font-size: 34px; flex-shrink: 0; color: rgb(123, 81, 51); }
+.game-over .game-over__status {
+    min-height: 42px; margin-top: 14px;
+    flex-shrink: 0; font-size: 32px;
+    color: rgb(123, 81, 51); white-space: normal;
+}
+.modal-actions {
+    margin-top: 24px;
+    flex-shrink: 0; flex-direction: row;
+    justify-content: space-between; align-items: stretch;
+}
+.game-over__button {
+    width: 48%; height: 118px;
+    margin: 0; padding: 6px 12px;
+    border-width: 4px;
+    border-bottom-width: 7px;
+    border-radius: 14px;
+    border-color: rgb(156, 110, 76);
+    border-top-color: rgb(181, 137, 96);
+    border-bottom-color: rgb(101, 65, 43);
+    background-color: rgb(255, 230, 188);
+    color: rgb(74, 39, 22); font-size: 39px;
+    white-space: normal; -unity-text-align: middle-center;
+    transition-property: scale, translate;
+    transition-duration: 145ms;
+    transition-timing-function: ease-out-back;
+}
+.game-over__button--ad {
+    background-color: rgb(116, 137, 46);
+    border-color: rgb(87, 104, 37);
+    border-top-color: rgb(149, 164, 75);
+    border-bottom-color: rgb(59, 68, 24);
+    color: rgb(255, 247, 224);
+    flex-direction: row; align-items: center; justify-content: center;
+}
+.game-over__play-icon { width: 28px; height: 34px; margin-right: 14px; flex-shrink: 0; }
+.game-over .game-over__ad-label {
+    flex-grow: 0; flex-shrink: 1; white-space: normal;
+    font-size: 36px; -unity-text-align: middle-center;
+}
+.game-over__button--return:hover { background-color: rgb(255, 238, 206); }
+.game-over__button--ad:hover { background-color: rgb(131, 152, 56); }
+.game-over__button:active {
+    scale: 0.94 0.91;
+    translate: 0 6px;
+    transition-duration: 55ms;
+    transition-timing-function: ease-out;
+}
+.game-over__button:disabled { opacity: 1; }
+.game-over__button--ad:disabled { background-color: rgb(146, 151, 105); color: rgb(255, 247, 224); }
+.game-over__button--return:disabled { color: rgb(123, 81, 51); }

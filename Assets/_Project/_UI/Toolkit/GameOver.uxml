@@ -1,0 +1,34 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="_Uss/GameOver.uss" />
+    <ui:VisualElement name="game-over-overlay" class="game-over">
+        <ui:VisualElement name="game-over-safe-area" class="modal-safe-area">
+            <ui:VisualElement name="game-over-card" class="modal-card">
+                <ui:VisualElement class="modal-header" picking-mode="Ignore">
+                    <ui:Label name="game-over-title" class="modal-title" />
+                </ui:VisualElement>
+                <ui:ScrollView class="modal-scroll" vertical-scroller-visibility="Hidden" horizontal-scroller-visibility="Hidden">
+                    <ui:VisualElement class="modal-section game-over__score-section">
+                        <ui:Label name="game-over-score-caption" class="game-over__score-caption" />
+                        <ui:Label name="game-over-score" class="game-over__score" />
+                    </ui:VisualElement>
+                    <ui:VisualElement class="modal-section game-over__revive-section">
+                        <ui:Label name="game-over-description" class="game-over__description" />
+                        <ui:VisualElement class="game-over__countdown">
+                            <ui:VisualElement name="revive-ring" class="game-over__ring" picking-mode="Ignore" />
+                            <ui:Label name="revive-count" text="10" class="game-over__count" />
+                            <ui:Label name="revive-seconds" class="game-over__seconds" />
+                        </ui:VisualElement>
+                        <ui:Label name="game-over-status" class="game-over__status" />
+                    </ui:VisualElement>
+                </ui:ScrollView>
+                <ui:VisualElement class="modal-actions">
+                    <ui:Button name="game-over-return" class="game-over__button game-over__button--return" />
+                    <ui:Button name="game-over-ad" class="game-over__button game-over__button--ad">
+                        <ui:VisualElement name="game-over-ad-icon" class="game-over__play-icon" picking-mode="Ignore" />
+                        <ui:Label name="game-over-ad-label" class="game-over__ad-label" picking-mode="Ignore" />
+                    </ui:Button>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

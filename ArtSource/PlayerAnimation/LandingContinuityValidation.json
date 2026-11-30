@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "landingSeconds": 0.3,
+  "idleBlendSeconds": 0.08,
+  "endpointPositionError": 1.929213E-09,
+  "endpointRotationErrorDegrees": 0.0,
+  "maxBodyStepAroundTransitionAt120Hz": 0.000392436981,
+  "samples": [
+    {
+      "time": 0.0333333351,
+      "bodyY": 0.489573
+    },
+    {
+      "time": 0.06666667,
+      "bodyY": 0.470322967
+    },
+    {
+      "time": 0.1,
+      "bodyY": 0.471218646
+    },
+    {
+      "time": 0.13333334,
+      "bodyY": 0.475894034
+    },
+    {
+      "time": 0.166666672,
+      "bodyY": 0.484486461
+    },
+    {
+      "time": 0.2,
+      "bodyY": 0.4946595
+    },
+    {
+      "time": 0.233333334,
+      "bodyY": 0.50325197
+    },
+    {
+      "time": 0.266666681,
+      "bodyY": 0.507927358
+    },
+    {
+      "time": 0.3,
+      "bodyY": 0.508823037
+    },
+    {
+      "time": 0.333333343,
+      "bodyY": 0.5089857
+    },
+    {
+      "time": 0.366666675,
+      "bodyY": 0.5095821
+    },
+    {
+      "time": 0.4,
+      "bodyY": 0.5108461
+    },
+    {
+      "time": 0.433333337,
+      "bodyY": 0.5125494
+    },
+    {
+      "time": 0.466666669,
+      "bodyY": 0.514770448
+    },
+    {
+      "time": 0.5,
+      "bodyY": 0.5174923
+    }
+  ]
+}

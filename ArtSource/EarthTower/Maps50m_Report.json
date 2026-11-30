@@ -1,0 +1,107 @@
+{
+  "chunkHeight": 50,
+  "themeHeight": 100,
+  "maps": 16,
+  "variants": [
+    {
+      "name": "Spring_50m_Easy_A",
+      "difficulty": 0,
+      "reused": true
+    },
+    {
+      "name": "Spring_50m_Easy_B",
+      "difficulty": 0,
+      "reused": true
+    },
+    {
+      "name": "Spring_50m_Normal_A",
+      "difficulty": 1,
+      "reused": true
+    },
+    {
+      "name": "Spring_50m_Normal_B",
+      "difficulty": 1,
+      "reused": true
+    },
+    {
+      "name": "Summer_50m_Easy_A",
+      "difficulty": 0,
+      "reused": true
+    },
+    {
+      "name": "Summer_50m_Easy_B",
+      "difficulty": 0,
+      "reused": true
+    },
+    {
+      "name": "Summer_50m_Normal_A",
+      "difficulty": 1,
+      "reused": true
+    },
+    {
+      "name": "Summer_50m_Normal_B",
+      "difficulty": 1,
+      "reused": true
+    },
+    {
+      "name": "Fall_50m_Easy_A",
+      "difficulty": 0,
+      "reused": true
+    },
+    {
+      "name": "Fall_50m_Easy_B",
+      "difficulty": 0,
+      "reused": true
+    },
+    {
+      "name": "Fall_50m_Normal_A",
+      "difficulty": 1,
+      "reused": true
+    },
+    {
+      "name": "Fall_50m_Normal_B",
+      "difficulty": 1,
+      "reused": true
+    },
+    {
+      "name": "Winter_50m_Easy_A",
+      "difficulty": 0,
+      "rows": 10,
+      "platforms": 40,
+      "spacing": 5.0,
+      "widthScale": 1.1,
+      "height": 50,
+      "environmentTriangles": 13116
+    },
+    {
+      "name": "Winter_50m_Easy_B",
+      "difficulty": 0,
+      "rows": 10,
+      "platforms": 40,
+      "spacing": 5.0,
+      "widthScale": 1.1,
+      "height": 50,
+      "environmentTriangles": 13116
+    },
+    {
+      "name": "Winter_50m_Normal_A",
+      "difficulty": 1,
+      "rows": 9,
+      "platforms": 36,
+      "spacing": 5.5,
+      "widthScale": 0.85,
+      "height": 50,
+      "environmentTriangles": 12188
+    },
+    {
+      "name": "Winter_50m_Normal_B",
+      "difficulty": 1,
+      "rows": 9,
+      "platforms": 36,
+      "spacing": 5.5,
+      "widthScale": 0.85,
+      "height": 50,
+      "environmentTriangles": 12188
+    }
+  ]
+}

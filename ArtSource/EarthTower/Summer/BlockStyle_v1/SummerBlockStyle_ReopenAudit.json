@@ -1,0 +1,45 @@
+{
+  "elements": 107,
+  "unique_meshes": 9,
+  "materials": 1,
+  "uv_layers": {
+    "EarthBody | Connected manifold 8x8x30": [
+      "SummerBlockAtlasUV"
+    ],
+    "Cube.051": [
+      "SummerBlockAtlasUV"
+    ],
+    "Cube": [
+      "SummerBlockAtlasUV"
+    ],
+    "Cube.017": [
+      "SummerBlockAtlasUV"
+    ],
+    "Cube.035": [
+      "SummerBlockAtlasUV"
+    ],
+    "Cube.053": [
+      "SummerBlockAtlasUV"
+    ],
+    "Cube.062": [
+      "SummerBlockAtlasUV"
+    ],
+    "Cube.065": [
+      "SummerBlockAtlasUV"
+    ],
+    "Cube.068": [
+      "SummerBlockAtlasUV"
+    ]
+  },
+  "tree_variants": {
+    "A": 4,
+    "B": 3,
+    "C": 3
+  },
+  "plate_overlaps": 0,
+  "headroom_overlaps": 0,
+  "starfish_uv_present": true,
+  "packed_atlases": 2,
+  "normal_noncolor": true,
+  "palm_review_scene": true
+}

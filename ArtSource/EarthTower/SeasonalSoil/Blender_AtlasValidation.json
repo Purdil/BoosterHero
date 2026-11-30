@@ -1,0 +1,54 @@
+[
+  {
+    "season": "Spring",
+    "soil": [
+      0.53,
+      0.4,
+      0.23
+    ],
+    "modified_pixels": 131072,
+    "outside_region_unchanged": true,
+    "geometry_unchanged": true,
+    "source": "C:\\_UnityProject\\BoosterHero\\ArtSource\\EarthTower\\Spring\\BlockStyle_v4\\Spring_EarthTower_BlockStyle_v4.blend",
+    "unity_atlas": "C:\\_UnityProject\\BoosterHero\\Assets\\_Project\\_Graphics\\EarthTower\\Spring\\Textures\\SpringBlockKit_Albedo_1024.png"
+  },
+  {
+    "season": "Summer",
+    "soil": [
+      0.73,
+      0.57,
+      0.35
+    ],
+    "modified_pixels": 131072,
+    "outside_region_unchanged": true,
+    "geometry_unchanged": true,
+    "source": "C:\\_UnityProject\\BoosterHero\\ArtSource\\EarthTower\\Summer\\BlockStyle_v1\\Summer_EarthTower_BlockStyle_v1.blend",
+    "unity_atlas": "C:\\_UnityProject\\BoosterHero\\Assets\\_Project\\_Graphics\\EarthTower\\Summer\\Textures\\SummerBlockKit_Albedo_1024.png"
+  },
+  {
+    "season": "Fall",
+    "soil": [
+      0.43,
+      0.225,
+      0.14
+    ],
+    "modified_pixels": 131072,
+    "outside_region_unchanged": true,
+    "geometry_unchanged": true,
+    "source": "C:\\_UnityProject\\BoosterHero\\ArtSource\\EarthTower\\Fall\\BlockStyle_v1\\Fall_EarthTower_BlockStyle_v1.blend",
+    "unity_atlas": "C:\\_UnityProject\\BoosterHero\\Assets\\_Project\\_Graphics\\EarthTower\\Fall\\Textures\\FallBlockKit_Albedo_1024.png"
+  },
+  {
+    "season": "Winter",
+    "soil": [
+      0.3,
+      0.34,
+      0.38
+    ],
+    "modified_pixels": 20480,
+    "outside_region_unchanged": true,
+    "geometry_unchanged": true,
+    "source": "C:\\_UnityProject\\BoosterHero\\ArtSource\\EarthTower\\Winter\\Winter_EarthTower_Mobile.blend",
+    "unity_atlas": "C:\\_UnityProject\\BoosterHero\\Assets\\_Project\\_Graphics\\EarthTower\\Winter\\Textures\\WinterKit_Albedo_1024.png"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "editMode": true,
+  "path": "Assets/_Project/_Scenes/_GameScene.unity",
+  "isDirty": false,
+  "models": 25,
+  "propPrefabs": 25,
+  "instancing": true,
+  "textures": [
+    {
+      "name": "SummerBlockKit_Albedo_1024.png",
+      "isReadable": false,
+      "mipmapEnabled": true,
+      "maxTextureSize": 1024,
+      "android": "ASTC_6x6",
+      "ios": "ASTC_6x6"
+    },
+    {
+      "name": "SummerBlockKit_Normal_1024.png",
+      "isReadable": false,
+      "mipmapEnabled": true,
+      "maxTextureSize": 1024,
+      "android": "ASTC_6x6",
+      "ios": "ASTC_6x6"
+    }
+  ]
+}

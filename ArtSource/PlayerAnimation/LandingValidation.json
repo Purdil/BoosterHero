@@ -1,0 +1,29 @@
+{
+  "idle_endpoint_transform_error": 0.0,
+  "clips": {
+    "Fall": {
+      "frames": [
+        1.0,
+        41.0
+      ],
+      "seconds": 1.3333333333333333,
+      "round_trip_max_matrix_error": 4.750010157295037e-05
+    },
+    "Landing": {
+      "frames": [
+        1.0,
+        10.0
+      ],
+      "seconds": 0.3,
+      "round_trip_max_matrix_error": 4.750010157295037e-05
+    },
+    "Move": {
+      "frames": [
+        1.0,
+        41.0
+      ],
+      "seconds": 1.3333333333333333,
+      "round_trip_max_matrix_error": 4.750010157295037e-05
+    }
+  }
+}

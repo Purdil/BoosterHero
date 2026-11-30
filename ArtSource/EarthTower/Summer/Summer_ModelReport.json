@@ -1,0 +1,604 @@
+{
+  "blender": "5.2.3 LTS",
+  "season": "Summer",
+  "body_dimensions": [
+    8.0,
+    8.0,
+    30.0
+  ],
+  "body_geometry_preserved": true,
+  "platform_placements_preserved": true,
+  "bare_top": true,
+  "environment_triangles": 10436,
+  "palm_triangles": 312,
+  "sunflower_cluster_triangles": 80,
+  "broadleaf_cluster_triangles": 60,
+  "palm_instances": 10,
+  "broadleaf_instances": 12,
+  "environment_elements": 95,
+  "unique_environment_meshes": 29,
+  "environment_materials": 1,
+  "shared_albedo_atlases": 1,
+  "shared_normal_atlases": 1,
+  "atlas_resolution": [
+    1024,
+    1024
+  ],
+  "normal_convention": "Tangent +Y / Non-Color",
+  "opaque_geometry": true,
+  "fbx_exported": false,
+  "unity_modified": false,
+  "device_profiled": false,
+  "elements": [
+    {
+      "name": "EarthBody_8x8x30",
+      "mesh": "EarthBody | Connected manifold 8x8x30",
+      "triangles": 356,
+      "future_fbx": "EarthBody_8x8x30.fbx"
+    },
+    {
+      "name": "Platform_F0_01",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F0_01.fbx"
+    },
+    {
+      "name": "Platform_F0_02",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F0_02.fbx"
+    },
+    {
+      "name": "Platform_F0_03",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F0_03.fbx"
+    },
+    {
+      "name": "Platform_F0_04",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F0_04.fbx"
+    },
+    {
+      "name": "Platform_F0_05",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F0_05.fbx"
+    },
+    {
+      "name": "Platform_F0_06",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F0_06.fbx"
+    },
+    {
+      "name": "Platform_F1_01",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F1_01.fbx"
+    },
+    {
+      "name": "Platform_F1_02",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F1_02.fbx"
+    },
+    {
+      "name": "Platform_F1_03",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F1_03.fbx"
+    },
+    {
+      "name": "Platform_F1_04",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F1_04.fbx"
+    },
+    {
+      "name": "Platform_F1_05",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F1_05.fbx"
+    },
+    {
+      "name": "Platform_F1_06",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F1_06.fbx"
+    },
+    {
+      "name": "Platform_F2_01",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F2_01.fbx"
+    },
+    {
+      "name": "Platform_F2_02",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F2_02.fbx"
+    },
+    {
+      "name": "Platform_F2_03",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F2_03.fbx"
+    },
+    {
+      "name": "Platform_F2_04",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F2_04.fbx"
+    },
+    {
+      "name": "Platform_F2_05",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F2_05.fbx"
+    },
+    {
+      "name": "Platform_F2_06",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F2_06.fbx"
+    },
+    {
+      "name": "Platform_F3_01",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F3_01.fbx"
+    },
+    {
+      "name": "Platform_F3_02",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F3_02.fbx"
+    },
+    {
+      "name": "Platform_F3_03",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F3_03.fbx"
+    },
+    {
+      "name": "Platform_F3_04",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F3_04.fbx"
+    },
+    {
+      "name": "Platform_F3_05",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F3_05.fbx"
+    },
+    {
+      "name": "Platform_F3_06",
+      "mesh": "Cube.009",
+      "triangles": 88,
+      "future_fbx": "Platform_F3_06.fbx"
+    },
+    {
+      "name": "Palm_Wall_Front_Lower",
+      "mesh": "Summer_Palm_Shared",
+      "triangles": 312,
+      "future_fbx": "Palm_Wall_Front_Lower.fbx"
+    },
+    {
+      "name": "Palm_Wall_Front_Upper",
+      "mesh": "Summer_Palm_Shared",
+      "triangles": 312,
+      "future_fbx": "Palm_Wall_Front_Upper.fbx"
+    },
+    {
+      "name": "Palm_Wall_Right_Middle",
+      "mesh": "Summer_Palm_Shared",
+      "triangles": 312,
+      "future_fbx": "Palm_Wall_Right_Middle.fbx"
+    },
+    {
+      "name": "Palm_Wall_Back_Lower",
+      "mesh": "Summer_Palm_Shared",
+      "triangles": 312,
+      "future_fbx": "Palm_Wall_Back_Lower.fbx"
+    },
+    {
+      "name": "Palm_Wall_Back_Upper",
+      "mesh": "Summer_Palm_Shared",
+      "triangles": 312,
+      "future_fbx": "Palm_Wall_Back_Upper.fbx"
+    },
+    {
+      "name": "Palm_Wall_Left_Middle",
+      "mesh": "Summer_Palm_Shared",
+      "triangles": 312,
+      "future_fbx": "Palm_Wall_Left_Middle.fbx"
+    },
+    {
+      "name": "Palm_Ledge_F0",
+      "mesh": "Summer_Palm_Shared",
+      "triangles": 312,
+      "future_fbx": "Palm_Ledge_F0.fbx"
+    },
+    {
+      "name": "Palm_Ledge_F1",
+      "mesh": "Summer_Palm_Shared",
+      "triangles": 312,
+      "future_fbx": "Palm_Ledge_F1.fbx"
+    },
+    {
+      "name": "Palm_Ledge_F2",
+      "mesh": "Summer_Palm_Shared",
+      "triangles": 312,
+      "future_fbx": "Palm_Ledge_F2.fbx"
+    },
+    {
+      "name": "Palm_Ledge_F3",
+      "mesh": "Summer_Palm_Shared",
+      "triangles": 312,
+      "future_fbx": "Palm_Ledge_F3.fbx"
+    },
+    {
+      "name": "Sunflowers_F0_01",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F0_01.fbx"
+    },
+    {
+      "name": "Sunflowers_F0_02",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F0_02.fbx"
+    },
+    {
+      "name": "Sunflowers_F0_03",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F0_03.fbx"
+    },
+    {
+      "name": "Sunflowers_F0_04",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F0_04.fbx"
+    },
+    {
+      "name": "Sunflowers_F0_05",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F0_05.fbx"
+    },
+    {
+      "name": "Sunflowers_F0_06",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F0_06.fbx"
+    },
+    {
+      "name": "Sunflowers_F1_01",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F1_01.fbx"
+    },
+    {
+      "name": "Sunflowers_F1_02",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F1_02.fbx"
+    },
+    {
+      "name": "Sunflowers_F1_03",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F1_03.fbx"
+    },
+    {
+      "name": "Sunflowers_F1_04",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F1_04.fbx"
+    },
+    {
+      "name": "Sunflowers_F1_05",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F1_05.fbx"
+    },
+    {
+      "name": "Sunflowers_F1_06",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F1_06.fbx"
+    },
+    {
+      "name": "Sunflowers_F2_01",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F2_01.fbx"
+    },
+    {
+      "name": "Sunflowers_F2_02",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F2_02.fbx"
+    },
+    {
+      "name": "Sunflowers_F2_03",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F2_03.fbx"
+    },
+    {
+      "name": "Sunflowers_F2_04",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F2_04.fbx"
+    },
+    {
+      "name": "Sunflowers_F2_05",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F2_05.fbx"
+    },
+    {
+      "name": "Sunflowers_F2_06",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F2_06.fbx"
+    },
+    {
+      "name": "Sunflowers_F3_01",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F3_01.fbx"
+    },
+    {
+      "name": "Sunflowers_F3_02",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F3_02.fbx"
+    },
+    {
+      "name": "Sunflowers_F3_03",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F3_03.fbx"
+    },
+    {
+      "name": "Sunflowers_F3_04",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F3_04.fbx"
+    },
+    {
+      "name": "Sunflowers_F3_05",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F3_05.fbx"
+    },
+    {
+      "name": "Sunflowers_F3_06",
+      "mesh": "Summer_Sunflowers_Shared",
+      "triangles": 80,
+      "future_fbx": "Sunflowers_F3_06.fbx"
+    },
+    {
+      "name": "GrassStones_F0_01",
+      "mesh": "Cone.065",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F0_01.fbx"
+    },
+    {
+      "name": "GrassStones_F0_02",
+      "mesh": "Cone.076",
+      "triangles": 132,
+      "future_fbx": "GrassStones_F0_02.fbx"
+    },
+    {
+      "name": "GrassStones_F0_03",
+      "mesh": "Cone.087",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F0_03.fbx"
+    },
+    {
+      "name": "GrassStones_F0_04",
+      "mesh": "Cone.098",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F0_04.fbx"
+    },
+    {
+      "name": "GrassStones_F0_05",
+      "mesh": "Cone.109",
+      "triangles": 132,
+      "future_fbx": "GrassStones_F0_05.fbx"
+    },
+    {
+      "name": "GrassStones_F0_06",
+      "mesh": "Cone.120",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F0_06.fbx"
+    },
+    {
+      "name": "GrassStones_F1_01",
+      "mesh": "Cone.131",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F1_01.fbx"
+    },
+    {
+      "name": "GrassStones_F1_02",
+      "mesh": "Cone.142",
+      "triangles": 132,
+      "future_fbx": "GrassStones_F1_02.fbx"
+    },
+    {
+      "name": "GrassStones_F1_03",
+      "mesh": "Cone.153",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F1_03.fbx"
+    },
+    {
+      "name": "GrassStones_F1_04",
+      "mesh": "Cone.164",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F1_04.fbx"
+    },
+    {
+      "name": "GrassStones_F1_05",
+      "mesh": "Cone.175",
+      "triangles": 132,
+      "future_fbx": "GrassStones_F1_05.fbx"
+    },
+    {
+      "name": "GrassStones_F1_06",
+      "mesh": "Cone.186",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F1_06.fbx"
+    },
+    {
+      "name": "GrassStones_F2_01",
+      "mesh": "Cone.197",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F2_01.fbx"
+    },
+    {
+      "name": "GrassStones_F2_02",
+      "mesh": "Cone.208",
+      "triangles": 132,
+      "future_fbx": "GrassStones_F2_02.fbx"
+    },
+    {
+      "name": "GrassStones_F2_03",
+      "mesh": "Cone.219",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F2_03.fbx"
+    },
+    {
+      "name": "GrassStones_F2_04",
+      "mesh": "Cone.230",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F2_04.fbx"
+    },
+    {
+      "name": "GrassStones_F2_05",
+      "mesh": "Cone.241",
+      "triangles": 132,
+      "future_fbx": "GrassStones_F2_05.fbx"
+    },
+    {
+      "name": "GrassStones_F2_06",
+      "mesh": "Cone.252",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F2_06.fbx"
+    },
+    {
+      "name": "GrassStones_F3_01",
+      "mesh": "Cone.263",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F3_01.fbx"
+    },
+    {
+      "name": "GrassStones_F3_02",
+      "mesh": "Cone.274",
+      "triangles": 132,
+      "future_fbx": "GrassStones_F3_02.fbx"
+    },
+    {
+      "name": "GrassStones_F3_03",
+      "mesh": "Cone.285",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F3_03.fbx"
+    },
+    {
+      "name": "GrassStones_F3_04",
+      "mesh": "Cone.296",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F3_04.fbx"
+    },
+    {
+      "name": "GrassStones_F3_05",
+      "mesh": "Cone.307",
+      "triangles": 132,
+      "future_fbx": "GrassStones_F3_05.fbx"
+    },
+    {
+      "name": "GrassStones_F3_06",
+      "mesh": "Cone.318",
+      "triangles": 72,
+      "future_fbx": "GrassStones_F3_06.fbx"
+    },
+    {
+      "name": "TropicalLeaves_Platform_F0_01",
+      "mesh": "Summer_TropicalLeaves_Shared",
+      "triangles": 60,
+      "future_fbx": "TropicalLeaves_Platform_F0_01.fbx"
+    },
+    {
+      "name": "TropicalLeaves_Platform_F0_03",
+      "mesh": "Summer_TropicalLeaves_Shared",
+      "triangles": 60,
+      "future_fbx": "TropicalLeaves_Platform_F0_03.fbx"
+    },
+    {
+      "name": "TropicalLeaves_Platform_F0_05",
+      "mesh": "Summer_TropicalLeaves_Shared",
+      "triangles": 60,
+      "future_fbx": "TropicalLeaves_Platform_F0_05.fbx"
+    },
+    {
+      "name": "TropicalLeaves_Platform_F1_01",
+      "mesh": "Summer_TropicalLeaves_Shared",
+      "triangles": 60,
+      "future_fbx": "TropicalLeaves_Platform_F1_01.fbx"
+    },
+    {
+      "name": "TropicalLeaves_Platform_F1_03",
+      "mesh": "Summer_TropicalLeaves_Shared",
+      "triangles": 60,
+      "future_fbx": "TropicalLeaves_Platform_F1_03.fbx"
+    },
+    {
+      "name": "TropicalLeaves_Platform_F1_05",
+      "mesh": "Summer_TropicalLeaves_Shared",
+      "triangles": 60,
+      "future_fbx": "TropicalLeaves_Platform_F1_05.fbx"
+    },
+    {
+      "name": "TropicalLeaves_Platform_F2_01",
+      "mesh": "Summer_TropicalLeaves_Shared",
+      "triangles": 60,
+      "future_fbx": "TropicalLeaves_Platform_F2_01.fbx"
+    },
+    {
+      "name": "TropicalLeaves_Platform_F2_03",
+      "mesh": "Summer_TropicalLeaves_Shared",
+      "triangles": 60,
+      "future_fbx": "TropicalLeaves_Platform_F2_03.fbx"
+    },
+    {
+      "name": "TropicalLeaves_Platform_F2_05",
+      "mesh": "Summer_TropicalLeaves_Shared",
+      "triangles": 60,
+      "future_fbx": "TropicalLeaves_Platform_F2_05.fbx"
+    },
+    {
+      "name": "TropicalLeaves_Platform_F3_01",
+      "mesh": "Summer_TropicalLeaves_Shared",
+      "triangles": 60,
+      "future_fbx": "TropicalLeaves_Platform_F3_01.fbx"
+    },
+    {
+      "name": "TropicalLeaves_Platform_F3_03",
+      "mesh": "Summer_TropicalLeaves_Shared",
+      "triangles": 60,
+      "future_fbx": "TropicalLeaves_Platform_F3_03.fbx"
+    },
+    {
+      "name": "TropicalLeaves_Platform_F3_05",
+      "mesh": "Summer_TropicalLeaves_Shared",
+      "triangles": 60,
+      "future_fbx": "TropicalLeaves_Platform_F3_05.fbx"
+    }
+  ]
+}

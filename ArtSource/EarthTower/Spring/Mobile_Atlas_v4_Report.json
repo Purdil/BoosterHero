@@ -1,0 +1,24 @@
+{
+  "total_triangles": 10396,
+  "tree_triangles": 404,
+  "platform_triangles": 88,
+  "export_elements": 83,
+  "shared_kit_materials": 1,
+  "all_elements_use_same_material": true,
+  "atlas_resolution": [
+    1024,
+    1024
+  ],
+  "albedo_atlases": 1,
+  "normal_atlases": 1,
+  "normal_convention": "Tangent-space OpenGL (+Y), Non-Color",
+  "tree_shared_meshes": 1,
+  "platform_shared_meshes": 1,
+  "opaque": true,
+  "transforms_preserved": true,
+  "body_geometry_preserved": true,
+  "device_profiled": false,
+  "character_and_studio_excluded": true,
+  "fbx_exported": false,
+  "unity_modified": false
+}

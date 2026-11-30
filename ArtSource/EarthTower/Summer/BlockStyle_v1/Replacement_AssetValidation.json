@@ -1,0 +1,38 @@
+[
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Easy_A.prefab",
+    "layoutPreserved": true,
+    "enemyWorldPositionPreserved": true,
+    "missingScripts": 0,
+    "materials": 1,
+    "colliders": 41,
+    "triangles": 23604
+  },
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Easy_B.prefab",
+    "layoutPreserved": true,
+    "enemyWorldPositionPreserved": true,
+    "missingScripts": 0,
+    "materials": 1,
+    "colliders": 41,
+    "triangles": 23604
+  },
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Normal_A.prefab",
+    "layoutPreserved": true,
+    "enemyWorldPositionPreserved": true,
+    "missingScripts": 0,
+    "materials": 1,
+    "colliders": 37,
+    "triangles": 22132
+  },
+  {
+    "path": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Normal_B.prefab",
+    "layoutPreserved": true,
+    "enemyWorldPositionPreserved": true,
+    "missingScripts": 0,
+    "materials": 1,
+    "colliders": 37,
+    "triangles": 22132
+  }
+]

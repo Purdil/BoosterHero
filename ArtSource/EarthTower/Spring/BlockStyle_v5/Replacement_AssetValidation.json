@@ -1,0 +1,162 @@
+[
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Easy_A.prefab",
+    "layoutPreserved": true,
+    "enemySettingsPreserved": true,
+    "enemyPositionsPreserved": true,
+    "guidPreserved": true,
+    "missingScripts": 0,
+    "walkSurfaceY": 0.06,
+    "colliderHeightsMatch": true,
+    "platformVariants": [
+      {
+        "mesh": "SpringBlock_Platform_A",
+        "count": 14
+      },
+      {
+        "mesh": "SpringBlock_Platform_B",
+        "count": 13
+      },
+      {
+        "mesh": "SpringBlock_Platform_C",
+        "count": 13
+      }
+    ],
+    "propVariants": [
+      {
+        "mesh": "SpringBlock_SakuraProps_A",
+        "count": 14
+      },
+      {
+        "mesh": "SpringBlock_SakuraProps_B",
+        "count": 13
+      },
+      {
+        "mesh": "SpringBlock_SakuraProps_C",
+        "count": 13
+      }
+    ],
+    "materials": 1,
+    "triangles": 24904
+  },
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Easy_B.prefab",
+    "layoutPreserved": true,
+    "enemySettingsPreserved": true,
+    "enemyPositionsPreserved": true,
+    "guidPreserved": true,
+    "missingScripts": 0,
+    "walkSurfaceY": 0.06,
+    "colliderHeightsMatch": true,
+    "platformVariants": [
+      {
+        "mesh": "SpringBlock_Platform_A",
+        "count": 14
+      },
+      {
+        "mesh": "SpringBlock_Platform_B",
+        "count": 13
+      },
+      {
+        "mesh": "SpringBlock_Platform_C",
+        "count": 13
+      }
+    ],
+    "propVariants": [
+      {
+        "mesh": "SpringBlock_SakuraProps_A",
+        "count": 14
+      },
+      {
+        "mesh": "SpringBlock_SakuraProps_B",
+        "count": 13
+      },
+      {
+        "mesh": "SpringBlock_SakuraProps_C",
+        "count": 13
+      }
+    ],
+    "materials": 1,
+    "triangles": 24904
+  },
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Normal_A.prefab",
+    "layoutPreserved": true,
+    "enemySettingsPreserved": true,
+    "enemyPositionsPreserved": true,
+    "guidPreserved": true,
+    "missingScripts": 0,
+    "walkSurfaceY": 0.06,
+    "colliderHeightsMatch": true,
+    "platformVariants": [
+      {
+        "mesh": "SpringBlock_Platform_A",
+        "count": 12
+      },
+      {
+        "mesh": "SpringBlock_Platform_B",
+        "count": 12
+      },
+      {
+        "mesh": "SpringBlock_Platform_C",
+        "count": 12
+      }
+    ],
+    "propVariants": [
+      {
+        "mesh": "SpringBlock_SakuraProps_A",
+        "count": 12
+      },
+      {
+        "mesh": "SpringBlock_SakuraProps_B",
+        "count": 12
+      },
+      {
+        "mesh": "SpringBlock_SakuraProps_C",
+        "count": 12
+      }
+    ],
+    "materials": 1,
+    "triangles": 23464
+  },
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Normal_B.prefab",
+    "layoutPreserved": true,
+    "enemySettingsPreserved": true,
+    "enemyPositionsPreserved": true,
+    "guidPreserved": true,
+    "missingScripts": 0,
+    "walkSurfaceY": 0.06,
+    "colliderHeightsMatch": true,
+    "platformVariants": [
+      {
+        "mesh": "SpringBlock_Platform_A",
+        "count": 12
+      },
+      {
+        "mesh": "SpringBlock_Platform_B",
+        "count": 12
+      },
+      {
+        "mesh": "SpringBlock_Platform_C",
+        "count": 12
+      }
+    ],
+    "propVariants": [
+      {
+        "mesh": "SpringBlock_SakuraProps_A",
+        "count": 12
+      },
+      {
+        "mesh": "SpringBlock_SakuraProps_B",
+        "count": 12
+      },
+      {
+        "mesh": "SpringBlock_SakuraProps_C",
+        "count": 12
+      }
+    ],
+    "materials": 1,
+    "triangles": 23464
+  }
+]

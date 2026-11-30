@@ -1,0 +1,727 @@
+{
+  "checks": 11438,
+  "maps": 72,
+  "platforms": 2592,
+  "profiles": [
+    {
+      "map": "Spring_50m_Easy_A",
+      "tier": 0,
+      "platforms": 40,
+      "minWidth": 3.344,
+      "maxGap": 4.94479561,
+      "enemies": 1,
+      "shieldChance": 0.06,
+      "shieldCap": 2
+    },
+    {
+      "map": "Spring_50m_Easy_B",
+      "tier": 0,
+      "platforms": 40,
+      "minWidth": 3.344,
+      "maxGap": 4.94479561,
+      "enemies": 1,
+      "shieldChance": 0.06,
+      "shieldCap": 2
+    },
+    {
+      "map": "Spring_50m_Easy_C",
+      "tier": 0,
+      "platforms": 40,
+      "minWidth": 3.344,
+      "maxGap": 4.94454956,
+      "enemies": 1,
+      "shieldChance": 0.06,
+      "shieldCap": 2
+    },
+    {
+      "map": "Spring_50m_Normal_A",
+      "tier": 1,
+      "platforms": 40,
+      "minWidth": 3.04,
+      "maxGap": 4.961567,
+      "enemies": 2,
+      "shieldChance": 0.12,
+      "shieldCap": 4
+    },
+    {
+      "map": "Spring_50m_Normal_B",
+      "tier": 1,
+      "platforms": 40,
+      "minWidth": 3.04,
+      "maxGap": 4.961567,
+      "enemies": 2,
+      "shieldChance": 0.12,
+      "shieldCap": 4
+    },
+    {
+      "map": "Spring_50m_Normal_C",
+      "tier": 1,
+      "platforms": 40,
+      "minWidth": 3.04,
+      "maxGap": 4.96124649,
+      "enemies": 2,
+      "shieldChance": 0.12,
+      "shieldCap": 4
+    },
+    {
+      "map": "Spring_50m_Advanced_A",
+      "tier": 2,
+      "platforms": 36,
+      "minWidth": 2.73599982,
+      "maxGap": 5.589449,
+      "enemies": 3,
+      "shieldChance": 0.179999992,
+      "shieldCap": 6
+    },
+    {
+      "map": "Spring_50m_Advanced_B",
+      "tier": 2,
+      "platforms": 36,
+      "minWidth": 2.73599982,
+      "maxGap": 5.589449,
+      "enemies": 3,
+      "shieldChance": 0.179999992,
+      "shieldCap": 6
+    },
+    {
+      "map": "Spring_50m_Advanced_C",
+      "tier": 2,
+      "platforms": 36,
+      "minWidth": 2.73599982,
+      "maxGap": 5.589056,
+      "enemies": 3,
+      "shieldChance": 0.179999992,
+      "shieldCap": 6
+    },
+    {
+      "map": "Spring_50m_Hard_A",
+      "tier": 3,
+      "platforms": 36,
+      "minWidth": 2.4928,
+      "maxGap": 5.606222,
+      "enemies": 4,
+      "shieldChance": 0.24,
+      "shieldCap": 8
+    },
+    {
+      "map": "Spring_50m_Hard_B",
+      "tier": 3,
+      "platforms": 36,
+      "minWidth": 2.4928,
+      "maxGap": 5.606222,
+      "enemies": 4,
+      "shieldChance": 0.24,
+      "shieldCap": 8
+    },
+    {
+      "map": "Spring_50m_Hard_C",
+      "tier": 3,
+      "platforms": 36,
+      "minWidth": 2.4928,
+      "maxGap": 5.605753,
+      "enemies": 4,
+      "shieldChance": 0.24,
+      "shieldCap": 8
+    },
+    {
+      "map": "Spring_50m_Expert_A",
+      "tier": 4,
+      "platforms": 32,
+      "minWidth": 2.2496,
+      "maxGap": 6.40871048,
+      "enemies": 5,
+      "shieldChance": 0.299999982,
+      "shieldCap": 10
+    },
+    {
+      "map": "Spring_50m_Expert_B",
+      "tier": 4,
+      "platforms": 32,
+      "minWidth": 2.2496,
+      "maxGap": 6.40871048,
+      "enemies": 5,
+      "shieldChance": 0.299999982,
+      "shieldCap": 10
+    },
+    {
+      "map": "Spring_50m_Expert_C",
+      "tier": 4,
+      "platforms": 32,
+      "minWidth": 2.2496,
+      "maxGap": 6.408165,
+      "enemies": 5,
+      "shieldChance": 0.299999982,
+      "shieldCap": 10
+    },
+    {
+      "map": "Spring_50m_Master_A",
+      "tier": 5,
+      "platforms": 32,
+      "minWidth": 2.0064,
+      "maxGap": 6.4254837,
+      "enemies": 6,
+      "shieldChance": 0.359999985,
+      "shieldCap": 12
+    },
+    {
+      "map": "Spring_50m_Master_B",
+      "tier": 5,
+      "platforms": 32,
+      "minWidth": 2.0064,
+      "maxGap": 6.4254837,
+      "enemies": 6,
+      "shieldChance": 0.359999985,
+      "shieldCap": 12
+    },
+    {
+      "map": "Spring_50m_Master_C",
+      "tier": 5,
+      "platforms": 32,
+      "minWidth": 2.0064,
+      "maxGap": 6.424864,
+      "enemies": 6,
+      "shieldChance": 0.359999985,
+      "shieldCap": 12
+    },
+    {
+      "map": "Summer_50m_Easy_A",
+      "tier": 0,
+      "platforms": 40,
+      "minWidth": 3.344,
+      "maxGap": 4.94479561,
+      "enemies": 1,
+      "shieldChance": 0.06,
+      "shieldCap": 2
+    },
+    {
+      "map": "Summer_50m_Easy_B",
+      "tier": 0,
+      "platforms": 40,
+      "minWidth": 3.344,
+      "maxGap": 4.94479561,
+      "enemies": 1,
+      "shieldChance": 0.06,
+      "shieldCap": 2
+    },
+    {
+      "map": "Summer_50m_Easy_C",
+      "tier": 0,
+      "platforms": 40,
+      "minWidth": 3.344,
+      "maxGap": 4.94454956,
+      "enemies": 1,
+      "shieldChance": 0.06,
+      "shieldCap": 2
+    },
+    {
+      "map": "Summer_50m_Normal_A",
+      "tier": 1,
+      "platforms": 40,
+      "minWidth": 3.04,
+      "maxGap": 4.961567,
+      "enemies": 2,
+      "shieldChance": 0.12,
+      "shieldCap": 4
+    },
+    {
+      "map": "Summer_50m_Normal_B",
+      "tier": 1,
+      "platforms": 40,
+      "minWidth": 3.04,
+      "maxGap": 4.961567,
+      "enemies": 2,
+      "shieldChance": 0.12,
+      "shieldCap": 4
+    },
+    {
+      "map": "Summer_50m_Normal_C",
+      "tier": 1,
+      "platforms": 40,
+      "minWidth": 3.04,
+      "maxGap": 4.96124649,
+      "enemies": 2,
+      "shieldChance": 0.12,
+      "shieldCap": 4
+    },
+    {
+      "map": "Summer_50m_Advanced_A",
+      "tier": 2,
+      "platforms": 36,
+      "minWidth": 2.73599982,
+      "maxGap": 5.589449,
+      "enemies": 3,
+      "shieldChance": 0.179999992,
+      "shieldCap": 6
+    },
+    {
+      "map": "Summer_50m_Advanced_B",
+      "tier": 2,
+      "platforms": 36,
+      "minWidth": 2.73599982,
+      "maxGap": 5.589449,
+      "enemies": 3,
+      "shieldChance": 0.179999992,
+      "shieldCap": 6
+    },
+    {
+      "map": "Summer_50m_Advanced_C",
+      "tier": 2,
+      "platforms": 36,
+      "minWidth": 2.73599982,
+      "maxGap": 5.589056,
+      "enemies": 3,
+      "shieldChance": 0.179999992,
+      "shieldCap": 6
+    },
+    {
+      "map": "Summer_50m_Hard_A",
+      "tier": 3,
+      "platforms": 36,
+      "minWidth": 2.4928,
+      "maxGap": 5.606222,
+      "enemies": 4,
+      "shieldChance": 0.24,
+      "shieldCap": 8
+    },
+    {
+      "map": "Summer_50m_Hard_B",
+      "tier": 3,
+      "platforms": 36,
+      "minWidth": 2.4928,
+      "maxGap": 5.606222,
+      "enemies": 4,
+      "shieldChance": 0.24,
+      "shieldCap": 8
+    },
+    {
+      "map": "Summer_50m_Hard_C",
+      "tier": 3,
+      "platforms": 36,
+      "minWidth": 2.4928,
+      "maxGap": 5.605753,
+      "enemies": 4,
+      "shieldChance": 0.24,
+      "shieldCap": 8
+    },
+    {
+      "map": "Summer_50m_Expert_A",
+      "tier": 4,
+      "platforms": 32,
+      "minWidth": 2.2496,
+      "maxGap": 6.40871048,
+      "enemies": 5,
+      "shieldChance": 0.299999982,
+      "shieldCap": 10
+    },
+    {
+      "map": "Summer_50m_Expert_B",
+      "tier": 4,
+      "platforms": 32,
+      "minWidth": 2.2496,
+      "maxGap": 6.40871048,
+      "enemies": 5,
+      "shieldChance": 0.299999982,
+      "shieldCap": 10
+    },
+    {
+      "map": "Summer_50m_Expert_C",
+      "tier": 4,
+      "platforms": 32,
+      "minWidth": 2.2496,
+      "maxGap": 6.408165,
+      "enemies": 5,
+      "shieldChance": 0.299999982,
+      "shieldCap": 10
+    },
+    {
+      "map": "Summer_50m_Master_A",
+      "tier": 5,
+      "platforms": 32,
+      "minWidth": 2.0064,
+      "maxGap": 6.4254837,
+      "enemies": 6,
+      "shieldChance": 0.359999985,
+      "shieldCap": 12
+    },
+    {
+      "map": "Summer_50m_Master_B",
+      "tier": 5,
+      "platforms": 32,
+      "minWidth": 2.0064,
+      "maxGap": 6.4254837,
+      "enemies": 6,
+      "shieldChance": 0.359999985,
+      "shieldCap": 12
+    },
+    {
+      "map": "Summer_50m_Master_C",
+      "tier": 5,
+      "platforms": 32,
+      "minWidth": 2.0064,
+      "maxGap": 6.424864,
+      "enemies": 6,
+      "shieldChance": 0.359999985,
+      "shieldCap": 12
+    },
+    {
+      "map": "Fall_50m_Easy_A",
+      "tier": 0,
+      "platforms": 40,
+      "minWidth": 3.344,
+      "maxGap": 4.94479561,
+      "enemies": 1,
+      "shieldChance": 0.06,
+      "shieldCap": 2
+    },
+    {
+      "map": "Fall_50m_Easy_B",
+      "tier": 0,
+      "platforms": 40,
+      "minWidth": 3.344,
+      "maxGap": 4.94479561,
+      "enemies": 1,
+      "shieldChance": 0.06,
+      "shieldCap": 2
+    },
+    {
+      "map": "Fall_50m_Easy_C",
+      "tier": 0,
+      "platforms": 40,
+      "minWidth": 3.344,
+      "maxGap": 4.94454956,
+      "enemies": 1,
+      "shieldChance": 0.06,
+      "shieldCap": 2
+    },
+    {
+      "map": "Fall_50m_Normal_A",
+      "tier": 1,
+      "platforms": 40,
+      "minWidth": 3.04,
+      "maxGap": 4.961567,
+      "enemies": 2,
+      "shieldChance": 0.12,
+      "shieldCap": 4
+    },
+    {
+      "map": "Fall_50m_Normal_B",
+      "tier": 1,
+      "platforms": 40,
+      "minWidth": 3.04,
+      "maxGap": 4.961567,
+      "enemies": 2,
+      "shieldChance": 0.12,
+      "shieldCap": 4
+    },
+    {
+      "map": "Fall_50m_Normal_C",
+      "tier": 1,
+      "platforms": 40,
+      "minWidth": 3.04,
+      "maxGap": 4.96124649,
+      "enemies": 2,
+      "shieldChance": 0.12,
+      "shieldCap": 4
+    },
+    {
+      "map": "Fall_50m_Advanced_A",
+      "tier": 2,
+      "platforms": 36,
+      "minWidth": 2.73599982,
+      "maxGap": 5.589449,
+      "enemies": 3,
+      "shieldChance": 0.179999992,
+      "shieldCap": 6
+    },
+    {
+      "map": "Fall_50m_Advanced_B",
+      "tier": 2,
+      "platforms": 36,
+      "minWidth": 2.73599982,
+      "maxGap": 5.589449,
+      "enemies": 3,
+      "shieldChance": 0.179999992,
+      "shieldCap": 6
+    },
+    {
+      "map": "Fall_50m_Advanced_C",
+      "tier": 2,
+      "platforms": 36,
+      "minWidth": 2.73599982,
+      "maxGap": 5.589056,
+      "enemies": 3,
+      "shieldChance": 0.179999992,
+      "shieldCap": 6
+    },
+    {
+      "map": "Fall_50m_Hard_A",
+      "tier": 3,
+      "platforms": 36,
+      "minWidth": 2.4928,
+      "maxGap": 5.606222,
+      "enemies": 4,
+      "shieldChance": 0.24,
+      "shieldCap": 8
+    },
+    {
+      "map": "Fall_50m_Hard_B",
+      "tier": 3,
+      "platforms": 36,
+      "minWidth": 2.4928,
+      "maxGap": 5.606222,
+      "enemies": 4,
+      "shieldChance": 0.24,
+      "shieldCap": 8
+    },
+    {
+      "map": "Fall_50m_Hard_C",
+      "tier": 3,
+      "platforms": 36,
+      "minWidth": 2.4928,
+      "maxGap": 5.605753,
+      "enemies": 4,
+      "shieldChance": 0.24,
+      "shieldCap": 8
+    },
+    {
+      "map": "Fall_50m_Expert_A",
+      "tier": 4,
+      "platforms": 32,
+      "minWidth": 2.2496,
+      "maxGap": 6.40871048,
+      "enemies": 5,
+      "shieldChance": 0.299999982,
+      "shieldCap": 10
+    },
+    {
+      "map": "Fall_50m_Expert_B",
+      "tier": 4,
+      "platforms": 32,
+      "minWidth": 2.2496,
+      "maxGap": 6.40871048,
+      "enemies": 5,
+      "shieldChance": 0.299999982,
+      "shieldCap": 10
+    },
+    {
+      "map": "Fall_50m_Expert_C",
+      "tier": 4,
+      "platforms": 32,
+      "minWidth": 2.2496,
+      "maxGap": 6.408165,
+      "enemies": 5,
+      "shieldChance": 0.299999982,
+      "shieldCap": 10
+    },
+    {
+      "map": "Fall_50m_Master_A",
+      "tier": 5,
+      "platforms": 32,
+      "minWidth": 2.0064,
+      "maxGap": 6.4254837,
+      "enemies": 6,
+      "shieldChance": 0.359999985,
+      "shieldCap": 12
+    },
+    {
+      "map": "Fall_50m_Master_B",
+      "tier": 5,
+      "platforms": 32,
+      "minWidth": 2.0064,
+      "maxGap": 6.4254837,
+      "enemies": 6,
+      "shieldChance": 0.359999985,
+      "shieldCap": 12
+    },
+    {
+      "map": "Fall_50m_Master_C",
+      "tier": 5,
+      "platforms": 32,
+      "minWidth": 2.0064,
+      "maxGap": 6.424864,
+      "enemies": 6,
+      "shieldChance": 0.359999985,
+      "shieldCap": 12
+    },
+    {
+      "map": "Winter_50m_Easy_A",
+      "tier": 0,
+      "platforms": 40,
+      "minWidth": 3.41,
+      "maxGap": 4.94479561,
+      "enemies": 1,
+      "shieldChance": 0.06,
+      "shieldCap": 2
+    },
+    {
+      "map": "Winter_50m_Easy_B",
+      "tier": 0,
+      "platforms": 40,
+      "minWidth": 3.41,
+      "maxGap": 4.94479561,
+      "enemies": 1,
+      "shieldChance": 0.06,
+      "shieldCap": 2
+    },
+    {
+      "map": "Winter_50m_Easy_C",
+      "tier": 0,
+      "platforms": 40,
+      "minWidth": 3.41,
+      "maxGap": 4.94454956,
+      "enemies": 1,
+      "shieldChance": 0.06,
+      "shieldCap": 2
+    },
+    {
+      "map": "Winter_50m_Normal_A",
+      "tier": 1,
+      "platforms": 40,
+      "minWidth": 3.1,
+      "maxGap": 4.961567,
+      "enemies": 2,
+      "shieldChance": 0.12,
+      "shieldCap": 4
+    },
+    {
+      "map": "Winter_50m_Normal_B",
+      "tier": 1,
+      "platforms": 40,
+      "minWidth": 3.1,
+      "maxGap": 4.961567,
+      "enemies": 2,
+      "shieldChance": 0.12,
+      "shieldCap": 4
+    },
+    {
+      "map": "Winter_50m_Normal_C",
+      "tier": 1,
+      "platforms": 40,
+      "minWidth": 3.1,
+      "maxGap": 4.96124649,
+      "enemies": 2,
+      "shieldChance": 0.12,
+      "shieldCap": 4
+    },
+    {
+      "map": "Winter_50m_Advanced_A",
+      "tier": 2,
+      "platforms": 36,
+      "minWidth": 2.78999972,
+      "maxGap": 5.589449,
+      "enemies": 3,
+      "shieldChance": 0.179999992,
+      "shieldCap": 6
+    },
+    {
+      "map": "Winter_50m_Advanced_B",
+      "tier": 2,
+      "platforms": 36,
+      "minWidth": 2.78999972,
+      "maxGap": 5.589449,
+      "enemies": 3,
+      "shieldChance": 0.179999992,
+      "shieldCap": 6
+    },
+    {
+      "map": "Winter_50m_Advanced_C",
+      "tier": 2,
+      "platforms": 36,
+      "minWidth": 2.78999972,
+      "maxGap": 5.589056,
+      "enemies": 3,
+      "shieldChance": 0.179999992,
+      "shieldCap": 6
+    },
+    {
+      "map": "Winter_50m_Hard_A",
+      "tier": 3,
+      "platforms": 36,
+      "minWidth": 2.54199982,
+      "maxGap": 5.606222,
+      "enemies": 4,
+      "shieldChance": 0.24,
+      "shieldCap": 8
+    },
+    {
+      "map": "Winter_50m_Hard_B",
+      "tier": 3,
+      "platforms": 36,
+      "minWidth": 2.54199982,
+      "maxGap": 5.606222,
+      "enemies": 4,
+      "shieldChance": 0.24,
+      "shieldCap": 8
+    },
+    {
+      "map": "Winter_50m_Hard_C",
+      "tier": 3,
+      "platforms": 36,
+      "minWidth": 2.54199982,
+      "maxGap": 5.605753,
+      "enemies": 4,
+      "shieldChance": 0.24,
+      "shieldCap": 8
+    },
+    {
+      "map": "Winter_50m_Expert_A",
+      "tier": 4,
+      "platforms": 32,
+      "minWidth": 2.294,
+      "maxGap": 6.40870667,
+      "enemies": 5,
+      "shieldChance": 0.299999982,
+      "shieldCap": 10
+    },
+    {
+      "map": "Winter_50m_Expert_B",
+      "tier": 4,
+      "platforms": 32,
+      "minWidth": 2.294,
+      "maxGap": 6.40870667,
+      "enemies": 5,
+      "shieldChance": 0.299999982,
+      "shieldCap": 10
+    },
+    {
+      "map": "Winter_50m_Expert_C",
+      "tier": 4,
+      "platforms": 32,
+      "minWidth": 2.294,
+      "maxGap": 6.408165,
+      "enemies": 5,
+      "shieldChance": 0.299999982,
+      "shieldCap": 10
+    },
+    {
+      "map": "Winter_50m_Master_A",
+      "tier": 5,
+      "platforms": 32,
+      "minWidth": 2.046,
+      "maxGap": 6.42548,
+      "enemies": 6,
+      "shieldChance": 0.359999985,
+      "shieldCap": 12
+    },
+    {
+      "map": "Winter_50m_Master_B",
+      "tier": 5,
+      "platforms": 32,
+      "minWidth": 2.046,
+      "maxGap": 6.42548,
+      "enemies": 6,
+      "shieldChance": 0.359999985,
+      "shieldCap": 12
+    },
+    {
+      "map": "Winter_50m_Master_C",
+      "tier": 5,
+      "platforms": 32,
+      "minWidth": 2.046,
+      "maxGap": 6.424864,
+      "enemies": 6,
+      "shieldChance": 0.359999985,
+      "shieldCap": 12
+    }
+  ]
+}

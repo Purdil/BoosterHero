@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "error": null,
+  "checks": [
+    "ground contact enters Idle with three-state FSM",
+    "press activates actual boost and Move",
+    "release switches to Fall immediately",
+    "airborne reignition restriction preserved",
+    "contact enters Idle without landing animation or wait",
+    "press interrupts Idle blend and resumes Move without delay",
+    "held boost still exhausts fuel into Fall",
+    "held contact relaunches in the same physics step",
+    "input remained enabled throughout all state changes"
+  ],
+  "firstIdleDelay": 0.0009611249,
+  "restartDelay": 0.0193929076,
+  "heldRestartDelay": 0.0004975796
+}

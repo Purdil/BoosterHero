@@ -14,6 +14,9 @@ namespace DevLib.FsmSystem.Runtime
         
         public virtual void Enter() {}
 
+        // Preserve states which override the original entry point.
+        public virtual void Enter(float transitionDuration, int layerIndex = 0) => Enter();
+
         // Update는 템플릿. 실제 프레임 로직은 OnUpdate에 작성한다.
         public void Update() => OnUpdate();
 

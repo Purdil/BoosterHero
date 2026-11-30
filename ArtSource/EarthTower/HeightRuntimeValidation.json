@@ -1,0 +1,172 @@
+{
+  "checks": 777,
+  "groundedMaps": 72,
+  "streamedChunks": 33,
+  "observations": [
+    {
+      "height": 0,
+      "tier": 0,
+      "map": "Spring_50m_Easy_A"
+    },
+    {
+      "height": 50,
+      "tier": 0,
+      "map": "Spring_50m_Easy_B"
+    },
+    {
+      "height": 100,
+      "tier": 0,
+      "map": "Summer_50m_Easy_B"
+    },
+    {
+      "height": 150,
+      "tier": 0,
+      "map": "Summer_50m_Easy_A"
+    },
+    {
+      "height": 200,
+      "tier": 1,
+      "map": "Fall_50m_Normal_B"
+    },
+    {
+      "height": 250,
+      "tier": 1,
+      "map": "Fall_50m_Normal_A"
+    },
+    {
+      "height": 300,
+      "tier": 1,
+      "map": "Winter_50m_Normal_A"
+    },
+    {
+      "height": 350,
+      "tier": 1,
+      "map": "Winter_50m_Normal_B"
+    },
+    {
+      "height": 400,
+      "tier": 2,
+      "map": "Spring_50m_Advanced_B"
+    },
+    {
+      "height": 450,
+      "tier": 2,
+      "map": "Spring_50m_Advanced_A"
+    },
+    {
+      "height": 500,
+      "tier": 2,
+      "map": "Summer_50m_Advanced_B"
+    },
+    {
+      "height": 550,
+      "tier": 2,
+      "map": "Summer_50m_Advanced_A"
+    },
+    {
+      "height": 600,
+      "tier": 3,
+      "map": "Fall_50m_Hard_B"
+    },
+    {
+      "height": 650,
+      "tier": 3,
+      "map": "Fall_50m_Hard_C"
+    },
+    {
+      "height": 700,
+      "tier": 3,
+      "map": "Winter_50m_Hard_A"
+    },
+    {
+      "height": 750,
+      "tier": 3,
+      "map": "Winter_50m_Hard_B"
+    },
+    {
+      "height": 800,
+      "tier": 4,
+      "map": "Spring_50m_Expert_B"
+    },
+    {
+      "height": 850,
+      "tier": 4,
+      "map": "Spring_50m_Expert_C"
+    },
+    {
+      "height": 900,
+      "tier": 4,
+      "map": "Summer_50m_Expert_A"
+    },
+    {
+      "height": 950,
+      "tier": 4,
+      "map": "Summer_50m_Expert_C"
+    },
+    {
+      "height": 1000,
+      "tier": 5,
+      "map": "Fall_50m_Master_A"
+    },
+    {
+      "height": 1050,
+      "tier": 5,
+      "map": "Fall_50m_Master_B"
+    },
+    {
+      "height": 1100,
+      "tier": 5,
+      "map": "Winter_50m_Master_B"
+    },
+    {
+      "height": 1150,
+      "tier": 5,
+      "map": "Winter_50m_Master_A"
+    },
+    {
+      "height": 1200,
+      "tier": 5,
+      "map": "Spring_50m_Master_A"
+    },
+    {
+      "height": 1250,
+      "tier": 5,
+      "map": "Spring_50m_Master_C"
+    },
+    {
+      "height": 1300,
+      "tier": 5,
+      "map": "Summer_50m_Master_C"
+    },
+    {
+      "height": 1350,
+      "tier": 5,
+      "map": "Summer_50m_Master_A"
+    },
+    {
+      "height": 1400,
+      "tier": 5,
+      "map": "Fall_50m_Master_C"
+    },
+    {
+      "height": 1450,
+      "tier": 5,
+      "map": "Fall_50m_Master_A"
+    },
+    {
+      "height": 1500,
+      "tier": 5,
+      "map": "Winter_50m_Master_C"
+    },
+    {
+      "height": 1550,
+      "tier": 5,
+      "map": "Winter_50m_Master_A"
+    },
+    {
+      "height": 1600,
+      "tier": 5,
+      "map": "Spring_50m_Master_B"
+    }
+  ]
+}

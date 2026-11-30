@@ -1,0 +1,94 @@
+{
+  "results": [
+    {
+      "path": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Easy_A.prefab",
+      "platforms": 40,
+      "trees": 10,
+      "variants": [
+        {
+          "name": "SpringBlock_SakuraTree_A",
+          "count": 4
+        },
+        {
+          "name": "SpringBlock_SakuraTree_B",
+          "count": 3
+        },
+        {
+          "name": "SpringBlock_SakuraTree_C",
+          "count": 3
+        }
+      ],
+      "treePlatformOverlaps": 0,
+      "treeHeadroomOverlaps": 0,
+      "missingReferences": 0
+    },
+    {
+      "path": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Easy_B.prefab",
+      "platforms": 40,
+      "trees": 10,
+      "variants": [
+        {
+          "name": "SpringBlock_SakuraTree_A",
+          "count": 4
+        },
+        {
+          "name": "SpringBlock_SakuraTree_B",
+          "count": 3
+        },
+        {
+          "name": "SpringBlock_SakuraTree_C",
+          "count": 3
+        }
+      ],
+      "treePlatformOverlaps": 0,
+      "treeHeadroomOverlaps": 0,
+      "missingReferences": 0
+    },
+    {
+      "path": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Normal_A.prefab",
+      "platforms": 36,
+      "trees": 10,
+      "variants": [
+        {
+          "name": "SpringBlock_SakuraTree_A",
+          "count": 4
+        },
+        {
+          "name": "SpringBlock_SakuraTree_B",
+          "count": 3
+        },
+        {
+          "name": "SpringBlock_SakuraTree_C",
+          "count": 3
+        }
+      ],
+      "treePlatformOverlaps": 0,
+      "treeHeadroomOverlaps": 0,
+      "missingReferences": 0
+    },
+    {
+      "path": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Normal_B.prefab",
+      "platforms": 36,
+      "trees": 10,
+      "variants": [
+        {
+          "name": "SpringBlock_SakuraTree_A",
+          "count": 4
+        },
+        {
+          "name": "SpringBlock_SakuraTree_B",
+          "count": 3
+        },
+        {
+          "name": "SpringBlock_SakuraTree_C",
+          "count": 3
+        }
+      ],
+      "treePlatformOverlaps": 0,
+      "treeHeadroomOverlaps": 0,
+      "missingReferences": 0
+    }
+  ],
+  "guidsPreserved": true,
+  "otherSeasonChangedFiles": []
+}

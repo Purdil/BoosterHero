@@ -1,0 +1,72 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Template name="audio-settings" src="AudioSettings.uxml" />
+    <Style src="_Uss/MainMenuTokens.uss" />
+    <Style src="_Uss/MainMenu.uss" />
+    <Style src="_Uss/GameOver.uss" />
+    <Style src="_Uss/Settings.uss" />
+    <ui:VisualElement name="main-menu" class="main-menu">
+        <ui:VisualElement name="main-menu-safe-area" class="main-menu__safe-area">
+            <ui:VisualElement name="main-menu-topbar" class="main-menu__topbar">
+                <ui:VisualElement name="main-menu-currency" class="main-menu__currency" picking-mode="Ignore">
+                    <ui:Label text="1,250" name="main-menu-currency-value" class="main-menu__currency-value" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:Button name="main-menu-settings" class="main-menu__settings" focusable="false">
+                    <ui:VisualElement name="main-menu-settings-icon" class="main-menu__settings-icon" picking-mode="Ignore" />
+                </ui:Button>
+            </ui:VisualElement>
+            <ui:VisualElement name="main-menu-brand" class="main-menu__brand" picking-mode="Ignore">
+                <ui:VisualElement name="main-menu-title-impact" class="main-menu__title-impact" picking-mode="Ignore" />
+                <ui:VisualElement name="main-menu-logo" class="main-menu__logo" picking-mode="Ignore">
+                    <ui:VisualElement name="main-menu-title-glint" class="main-menu__title-glint" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement name="main-menu-best" class="main-menu__best" picking-mode="Ignore">
+                    <ui:Label text="최고 기록" name="main-menu-best-caption" class="main-menu__best-caption" picking-mode="Ignore" />
+                    <ui:Label text="128m" name="main-menu-best-value" class="main-menu__best-value" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="main-menu-actions" class="main-menu__actions">
+                <ui:Button name="main-menu-start" class="main-menu__start" focusable="false">
+                    <ui:VisualElement name="main-menu-start-shine" class="main-menu__start-shine" picking-mode="Ignore" />
+                </ui:Button>
+                <ui:VisualElement name="main-menu-navigation" class="main-menu__navigation">
+                    <ui:Button name="main-menu-character" class="main-menu__nav-button main-menu__nav-button--character" focusable="false">
+                        <ui:VisualElement name="main-menu-character-icon" class="main-menu__nav-icon main-menu__nav-icon--character" picking-mode="Ignore" />
+                        <ui:Label text="캐릭터" class="main-menu__nav-label" picking-mode="Ignore" />
+                    </ui:Button>
+                    <ui:Button name="main-menu-ranking" class="main-menu__nav-button main-menu__nav-button--ranking" focusable="false">
+                        <ui:VisualElement name="main-menu-ranking-icon" class="main-menu__nav-icon main-menu__nav-icon--ranking" picking-mode="Ignore" />
+                        <ui:Label text="랭킹" class="main-menu__nav-label" picking-mode="Ignore" />
+                    </ui:Button>
+                    <ui:VisualElement name="main-menu-sky" class="main-menu__nav-button main-menu__nav-tile--pending" picking-mode="Ignore">
+                        <ui:VisualElement name="main-menu-sky-icon" class="main-menu__nav-icon main-menu__nav-icon--sky" picking-mode="Ignore" />
+                        <ui:Label text="SKY" class="main-menu__nav-label main-menu__nav-label--sky" picking-mode="Ignore" />
+                        <ui:Label text="준비중" class="main-menu__nav-status" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="title-settings-overlay" class="game-over">
+            <ui:VisualElement name="title-settings-safe-area" class="modal-safe-area">
+                <ui:VisualElement class="modal-card settings-card">
+                    <ui:VisualElement class="modal-header">
+                        <ui:Label text="설정" class="modal-title" picking-mode="Ignore" />
+                        <ui:Button name="title-settings-close" text="닫기" class="game-over__button game-over__button--return settings-button settings-button--compact" />
+                    </ui:VisualElement>
+                    <ui:ScrollView class="modal-scroll" vertical-scroller-visibility="Auto" horizontal-scroller-visibility="Hidden">
+                        <ui:Instance template="audio-settings" />
+                        <ui:VisualElement name="settings-account" class="modal-section settings-account">
+                            <ui:Label text="계정" class="settings-section__title" />
+                            <ui:VisualElement class="settings-account__profile">
+                                <ui:Label name="settings-account-type" class="settings-account__type" />
+                                <ui:Button name="settings-copy-id" text="ID 복사" class="game-over__button game-over__button--return settings-button settings-button--compact" />
+                            </ui:VisualElement>
+                            <ui:Label name="settings-account-id" class="settings-account__id" />
+                            <ui:Label name="settings-account-status" class="settings-account__status" />
+                            <ui:Button name="settings-account-action" text="Google 로그인" class="game-over__button game-over__button--ad settings-button settings-button--full" />
+                        </ui:VisualElement>
+                    </ui:ScrollView>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

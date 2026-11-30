@@ -1,0 +1,931 @@
+{
+  "blender": "5.2.3 LTS",
+  "body_vertices": 180,
+  "body_connected_vertices": 180,
+  "body_non_manifold_edges": 0,
+  "body_dimensions": [
+    8.0,
+    8.0,
+    30.0
+  ],
+  "top_bare": true,
+  "platforms": 24,
+  "sakura_trees": 10,
+  "fbx_exported": false,
+  "unity_modified": false,
+  "export_elements": [
+    {
+      "name": "EarthBody_8x8x30",
+      "category": "01 | Continuous earth body",
+      "vertices": 180,
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "future_fbx": "EarthBody_8x8x30.fbx"
+    },
+    {
+      "name": "Platform_F0_01",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        -1.649999976158142,
+        -4.429999828338623,
+        3.0
+      ],
+      "future_fbx": "Platform_F0_01.fbx"
+    },
+    {
+      "name": "Platform_F0_02",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        1.649999976158142,
+        -4.429999828338623,
+        7.400000095367432
+      ],
+      "future_fbx": "Platform_F0_02.fbx"
+    },
+    {
+      "name": "Platform_F0_03",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        -1.649999976158142,
+        -4.429999828338623,
+        11.800000190734863
+      ],
+      "future_fbx": "Platform_F0_03.fbx"
+    },
+    {
+      "name": "Platform_F0_04",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        1.649999976158142,
+        -4.429999828338623,
+        16.200000762939453
+      ],
+      "future_fbx": "Platform_F0_04.fbx"
+    },
+    {
+      "name": "Platform_F0_05",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        -1.649999976158142,
+        -4.429999828338623,
+        20.600000381469727
+      ],
+      "future_fbx": "Platform_F0_05.fbx"
+    },
+    {
+      "name": "Platform_F0_06",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        1.649999976158142,
+        -4.429999828338623,
+        25.0
+      ],
+      "future_fbx": "Platform_F0_06.fbx"
+    },
+    {
+      "name": "Platform_F1_01",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        4.429999828338623,
+        -1.649999976158142,
+        3.0
+      ],
+      "future_fbx": "Platform_F1_01.fbx"
+    },
+    {
+      "name": "Platform_F1_02",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        4.429999828338623,
+        1.649999976158142,
+        7.400000095367432
+      ],
+      "future_fbx": "Platform_F1_02.fbx"
+    },
+    {
+      "name": "Platform_F1_03",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        4.429999828338623,
+        -1.649999976158142,
+        11.800000190734863
+      ],
+      "future_fbx": "Platform_F1_03.fbx"
+    },
+    {
+      "name": "Platform_F1_04",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        4.429999828338623,
+        1.649999976158142,
+        16.200000762939453
+      ],
+      "future_fbx": "Platform_F1_04.fbx"
+    },
+    {
+      "name": "Platform_F1_05",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        4.429999828338623,
+        -1.649999976158142,
+        20.600000381469727
+      ],
+      "future_fbx": "Platform_F1_05.fbx"
+    },
+    {
+      "name": "Platform_F1_06",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        4.429999828338623,
+        1.649999976158142,
+        25.0
+      ],
+      "future_fbx": "Platform_F1_06.fbx"
+    },
+    {
+      "name": "Platform_F2_01",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        1.649999976158142,
+        4.429999828338623,
+        3.0
+      ],
+      "future_fbx": "Platform_F2_01.fbx"
+    },
+    {
+      "name": "Platform_F2_02",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        -1.649999976158142,
+        4.429999828338623,
+        7.400000095367432
+      ],
+      "future_fbx": "Platform_F2_02.fbx"
+    },
+    {
+      "name": "Platform_F2_03",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        1.649999976158142,
+        4.429999828338623,
+        11.800000190734863
+      ],
+      "future_fbx": "Platform_F2_03.fbx"
+    },
+    {
+      "name": "Platform_F2_04",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        -1.649999976158142,
+        4.429999828338623,
+        16.200000762939453
+      ],
+      "future_fbx": "Platform_F2_04.fbx"
+    },
+    {
+      "name": "Platform_F2_05",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        1.649999976158142,
+        4.429999828338623,
+        20.600000381469727
+      ],
+      "future_fbx": "Platform_F2_05.fbx"
+    },
+    {
+      "name": "Platform_F2_06",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        -1.649999976158142,
+        4.429999828338623,
+        25.0
+      ],
+      "future_fbx": "Platform_F2_06.fbx"
+    },
+    {
+      "name": "Platform_F3_01",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        -4.429999828338623,
+        1.649999976158142,
+        3.0
+      ],
+      "future_fbx": "Platform_F3_01.fbx"
+    },
+    {
+      "name": "Platform_F3_02",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        -4.429999828338623,
+        -1.649999976158142,
+        7.400000095367432
+      ],
+      "future_fbx": "Platform_F3_02.fbx"
+    },
+    {
+      "name": "Platform_F3_03",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        -4.429999828338623,
+        1.649999976158142,
+        11.800000190734863
+      ],
+      "future_fbx": "Platform_F3_03.fbx"
+    },
+    {
+      "name": "Platform_F3_04",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        -4.429999828338623,
+        -1.649999976158142,
+        16.200000762939453
+      ],
+      "future_fbx": "Platform_F3_04.fbx"
+    },
+    {
+      "name": "Platform_F3_05",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        -4.429999828338623,
+        1.649999976158142,
+        20.600000381469727
+      ],
+      "future_fbx": "Platform_F3_05.fbx"
+    },
+    {
+      "name": "Platform_F3_06",
+      "category": "02 | Individual grass platforms",
+      "vertices": 184,
+      "origin": [
+        -4.429999828338623,
+        -1.649999976158142,
+        25.0
+      ],
+      "future_fbx": "Platform_F3_06.fbx"
+    },
+    {
+      "name": "Sakura_Wall_Front_Lower",
+      "category": "03 | Individual sakura trees",
+      "vertices": 1680,
+      "origin": [
+        -3.6600000858306885,
+        -3.9000000953674316,
+        8.100000381469727
+      ],
+      "future_fbx": "Sakura_Wall_Front_Lower.fbx"
+    },
+    {
+      "name": "Sakura_Wall_Front_Upper",
+      "category": "03 | Individual sakura trees",
+      "vertices": 1680,
+      "origin": [
+        -3.6600000858306885,
+        -3.9000000953674316,
+        23.0
+      ],
+      "future_fbx": "Sakura_Wall_Front_Upper.fbx"
+    },
+    {
+      "name": "Sakura_Wall_Right_Middle",
+      "category": "03 | Individual sakura trees",
+      "vertices": 1680,
+      "origin": [
+        3.9100000858306885,
+        0.699999988079071,
+        15.300000190734863
+      ],
+      "future_fbx": "Sakura_Wall_Right_Middle.fbx"
+    },
+    {
+      "name": "Sakura_Wall_Back_Lower",
+      "category": "03 | Individual sakura trees",
+      "vertices": 1680,
+      "origin": [
+        3.5999999046325684,
+        3.9000000953674316,
+        8.100000381469727
+      ],
+      "future_fbx": "Sakura_Wall_Back_Lower.fbx"
+    },
+    {
+      "name": "Sakura_Wall_Back_Upper",
+      "category": "03 | Individual sakura trees",
+      "vertices": 1680,
+      "origin": [
+        3.5999999046325684,
+        3.9000000953674316,
+        23.0
+      ],
+      "future_fbx": "Sakura_Wall_Back_Upper.fbx"
+    },
+    {
+      "name": "Sakura_Wall_Left_Middle",
+      "category": "03 | Individual sakura trees",
+      "vertices": 1680,
+      "origin": [
+        -3.9100000858306885,
+        -0.699999988079071,
+        15.300000190734863
+      ],
+      "future_fbx": "Sakura_Wall_Left_Middle.fbx"
+    },
+    {
+      "name": "Sakura_Ledge_F0",
+      "category": "03 | Individual sakura trees",
+      "vertices": 1680,
+      "origin": [
+        2.569999933242798,
+        -4.239999771118164,
+        16.220001220703125
+      ],
+      "future_fbx": "Sakura_Ledge_F0.fbx"
+    },
+    {
+      "name": "Sakura_Ledge_F1",
+      "category": "03 | Individual sakura trees",
+      "vertices": 1680,
+      "origin": [
+        4.239999771118164,
+        2.569999933242798,
+        7.420000076293945
+      ],
+      "future_fbx": "Sakura_Ledge_F1.fbx"
+    },
+    {
+      "name": "Sakura_Ledge_F2",
+      "category": "03 | Individual sakura trees",
+      "vertices": 1680,
+      "origin": [
+        -2.569999933242798,
+        4.239999771118164,
+        16.220001220703125
+      ],
+      "future_fbx": "Sakura_Ledge_F2.fbx"
+    },
+    {
+      "name": "Sakura_Ledge_F3",
+      "category": "03 | Individual sakura trees",
+      "vertices": 1680,
+      "origin": [
+        -4.239999771118164,
+        -2.569999933242798,
+        7.420000076293945
+      ],
+      "future_fbx": "Sakura_Ledge_F3.fbx"
+    },
+    {
+      "name": "Flowers_F0_01",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        -1.649999976158142,
+        -4.429999828338623,
+        3.0
+      ],
+      "future_fbx": "Flowers_F0_01.fbx"
+    },
+    {
+      "name": "Flowers_F0_02",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        1.649999976158142,
+        -4.429999828338623,
+        7.400000095367432
+      ],
+      "future_fbx": "Flowers_F0_02.fbx"
+    },
+    {
+      "name": "Flowers_F0_03",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        -1.649999976158142,
+        -4.429999828338623,
+        11.800000190734863
+      ],
+      "future_fbx": "Flowers_F0_03.fbx"
+    },
+    {
+      "name": "Flowers_F0_04",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        1.649999976158142,
+        -4.429999828338623,
+        16.200000762939453
+      ],
+      "future_fbx": "Flowers_F0_04.fbx"
+    },
+    {
+      "name": "Flowers_F0_05",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        -1.649999976158142,
+        -4.429999828338623,
+        20.600000381469727
+      ],
+      "future_fbx": "Flowers_F0_05.fbx"
+    },
+    {
+      "name": "Flowers_F0_06",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        1.649999976158142,
+        -4.429999828338623,
+        25.0
+      ],
+      "future_fbx": "Flowers_F0_06.fbx"
+    },
+    {
+      "name": "Flowers_F1_01",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        4.429999828338623,
+        -1.649999976158142,
+        3.0
+      ],
+      "future_fbx": "Flowers_F1_01.fbx"
+    },
+    {
+      "name": "Flowers_F1_02",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        4.429999828338623,
+        1.649999976158142,
+        7.400000095367432
+      ],
+      "future_fbx": "Flowers_F1_02.fbx"
+    },
+    {
+      "name": "Flowers_F1_03",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        4.429999828338623,
+        -1.649999976158142,
+        11.800000190734863
+      ],
+      "future_fbx": "Flowers_F1_03.fbx"
+    },
+    {
+      "name": "Flowers_F1_04",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        4.429999828338623,
+        1.649999976158142,
+        16.200000762939453
+      ],
+      "future_fbx": "Flowers_F1_04.fbx"
+    },
+    {
+      "name": "Flowers_F1_05",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        4.429999828338623,
+        -1.649999976158142,
+        20.600000381469727
+      ],
+      "future_fbx": "Flowers_F1_05.fbx"
+    },
+    {
+      "name": "Flowers_F1_06",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        4.429999828338623,
+        1.649999976158142,
+        25.0
+      ],
+      "future_fbx": "Flowers_F1_06.fbx"
+    },
+    {
+      "name": "Flowers_F2_01",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        1.649999976158142,
+        4.429999828338623,
+        3.0
+      ],
+      "future_fbx": "Flowers_F2_01.fbx"
+    },
+    {
+      "name": "Flowers_F2_02",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        -1.649999976158142,
+        4.429999828338623,
+        7.400000095367432
+      ],
+      "future_fbx": "Flowers_F2_02.fbx"
+    },
+    {
+      "name": "Flowers_F2_03",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        1.649999976158142,
+        4.429999828338623,
+        11.800000190734863
+      ],
+      "future_fbx": "Flowers_F2_03.fbx"
+    },
+    {
+      "name": "Flowers_F2_04",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        -1.649999976158142,
+        4.429999828338623,
+        16.200000762939453
+      ],
+      "future_fbx": "Flowers_F2_04.fbx"
+    },
+    {
+      "name": "Flowers_F2_05",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        1.649999976158142,
+        4.429999828338623,
+        20.600000381469727
+      ],
+      "future_fbx": "Flowers_F2_05.fbx"
+    },
+    {
+      "name": "Flowers_F2_06",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        -1.649999976158142,
+        4.429999828338623,
+        25.0
+      ],
+      "future_fbx": "Flowers_F2_06.fbx"
+    },
+    {
+      "name": "Flowers_F3_01",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        -4.429999828338623,
+        1.649999976158142,
+        3.0
+      ],
+      "future_fbx": "Flowers_F3_01.fbx"
+    },
+    {
+      "name": "Flowers_F3_02",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        -4.429999828338623,
+        -1.649999976158142,
+        7.400000095367432
+      ],
+      "future_fbx": "Flowers_F3_02.fbx"
+    },
+    {
+      "name": "Flowers_F3_03",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        -4.429999828338623,
+        1.649999976158142,
+        11.800000190734863
+      ],
+      "future_fbx": "Flowers_F3_03.fbx"
+    },
+    {
+      "name": "Flowers_F3_04",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        -4.429999828338623,
+        -1.649999976158142,
+        16.200000762939453
+      ],
+      "future_fbx": "Flowers_F3_04.fbx"
+    },
+    {
+      "name": "Flowers_F3_05",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        -4.429999828338623,
+        1.649999976158142,
+        20.600000381469727
+      ],
+      "future_fbx": "Flowers_F3_05.fbx"
+    },
+    {
+      "name": "Flowers_F3_06",
+      "category": "04 | Flower clusters",
+      "vertices": 430,
+      "origin": [
+        -4.429999828338623,
+        -1.649999976158142,
+        25.0
+      ],
+      "future_fbx": "Flowers_F3_06.fbx"
+    },
+    {
+      "name": "GrassStones_F0_01",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        -1.649999976158142,
+        -4.429999828338623,
+        3.0
+      ],
+      "future_fbx": "GrassStones_F0_01.fbx"
+    },
+    {
+      "name": "GrassStones_F0_02",
+      "category": "05 | Grass and stones",
+      "vertices": 84,
+      "origin": [
+        1.649999976158142,
+        -4.429999828338623,
+        7.400000095367432
+      ],
+      "future_fbx": "GrassStones_F0_02.fbx"
+    },
+    {
+      "name": "GrassStones_F0_03",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        -1.649999976158142,
+        -4.429999828338623,
+        11.800000190734863
+      ],
+      "future_fbx": "GrassStones_F0_03.fbx"
+    },
+    {
+      "name": "GrassStones_F0_04",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        1.649999976158142,
+        -4.429999828338623,
+        16.200000762939453
+      ],
+      "future_fbx": "GrassStones_F0_04.fbx"
+    },
+    {
+      "name": "GrassStones_F0_05",
+      "category": "05 | Grass and stones",
+      "vertices": 84,
+      "origin": [
+        -1.649999976158142,
+        -4.429999828338623,
+        20.600000381469727
+      ],
+      "future_fbx": "GrassStones_F0_05.fbx"
+    },
+    {
+      "name": "GrassStones_F0_06",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        1.649999976158142,
+        -4.429999828338623,
+        25.0
+      ],
+      "future_fbx": "GrassStones_F0_06.fbx"
+    },
+    {
+      "name": "GrassStones_F1_01",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        4.429999828338623,
+        -1.649999976158142,
+        3.0
+      ],
+      "future_fbx": "GrassStones_F1_01.fbx"
+    },
+    {
+      "name": "GrassStones_F1_02",
+      "category": "05 | Grass and stones",
+      "vertices": 84,
+      "origin": [
+        4.429999828338623,
+        1.649999976158142,
+        7.400000095367432
+      ],
+      "future_fbx": "GrassStones_F1_02.fbx"
+    },
+    {
+      "name": "GrassStones_F1_03",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        4.429999828338623,
+        -1.649999976158142,
+        11.800000190734863
+      ],
+      "future_fbx": "GrassStones_F1_03.fbx"
+    },
+    {
+      "name": "GrassStones_F1_04",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        4.429999828338623,
+        1.649999976158142,
+        16.200000762939453
+      ],
+      "future_fbx": "GrassStones_F1_04.fbx"
+    },
+    {
+      "name": "GrassStones_F1_05",
+      "category": "05 | Grass and stones",
+      "vertices": 84,
+      "origin": [
+        4.429999828338623,
+        -1.649999976158142,
+        20.600000381469727
+      ],
+      "future_fbx": "GrassStones_F1_05.fbx"
+    },
+    {
+      "name": "GrassStones_F1_06",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        4.429999828338623,
+        1.649999976158142,
+        25.0
+      ],
+      "future_fbx": "GrassStones_F1_06.fbx"
+    },
+    {
+      "name": "GrassStones_F2_01",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        1.649999976158142,
+        4.429999828338623,
+        3.0
+      ],
+      "future_fbx": "GrassStones_F2_01.fbx"
+    },
+    {
+      "name": "GrassStones_F2_02",
+      "category": "05 | Grass and stones",
+      "vertices": 84,
+      "origin": [
+        -1.649999976158142,
+        4.429999828338623,
+        7.400000095367432
+      ],
+      "future_fbx": "GrassStones_F2_02.fbx"
+    },
+    {
+      "name": "GrassStones_F2_03",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        1.649999976158142,
+        4.429999828338623,
+        11.800000190734863
+      ],
+      "future_fbx": "GrassStones_F2_03.fbx"
+    },
+    {
+      "name": "GrassStones_F2_04",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        -1.649999976158142,
+        4.429999828338623,
+        16.200000762939453
+      ],
+      "future_fbx": "GrassStones_F2_04.fbx"
+    },
+    {
+      "name": "GrassStones_F2_05",
+      "category": "05 | Grass and stones",
+      "vertices": 84,
+      "origin": [
+        1.649999976158142,
+        4.429999828338623,
+        20.600000381469727
+      ],
+      "future_fbx": "GrassStones_F2_05.fbx"
+    },
+    {
+      "name": "GrassStones_F2_06",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        -1.649999976158142,
+        4.429999828338623,
+        25.0
+      ],
+      "future_fbx": "GrassStones_F2_06.fbx"
+    },
+    {
+      "name": "GrassStones_F3_01",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        -4.429999828338623,
+        1.649999976158142,
+        3.0
+      ],
+      "future_fbx": "GrassStones_F3_01.fbx"
+    },
+    {
+      "name": "GrassStones_F3_02",
+      "category": "05 | Grass and stones",
+      "vertices": 84,
+      "origin": [
+        -4.429999828338623,
+        -1.649999976158142,
+        7.400000095367432
+      ],
+      "future_fbx": "GrassStones_F3_02.fbx"
+    },
+    {
+      "name": "GrassStones_F3_03",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        -4.429999828338623,
+        1.649999976158142,
+        11.800000190734863
+      ],
+      "future_fbx": "GrassStones_F3_03.fbx"
+    },
+    {
+      "name": "GrassStones_F3_04",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        -4.429999828338623,
+        -1.649999976158142,
+        16.200000762939453
+      ],
+      "future_fbx": "GrassStones_F3_04.fbx"
+    },
+    {
+      "name": "GrassStones_F3_05",
+      "category": "05 | Grass and stones",
+      "vertices": 84,
+      "origin": [
+        -4.429999828338623,
+        1.649999976158142,
+        20.600000381469727
+      ],
+      "future_fbx": "GrassStones_F3_05.fbx"
+    },
+    {
+      "name": "GrassStones_F3_06",
+      "category": "05 | Grass and stones",
+      "vertices": 48,
+      "origin": [
+        -4.429999828338623,
+        -1.649999976158142,
+        25.0
+      ],
+      "future_fbx": "GrassStones_F3_06.fbx"
+    }
+  ]
+}

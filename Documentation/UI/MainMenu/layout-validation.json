@@ -1,0 +1,494 @@
+[
+  {
+    "device": "Apple Ipod Touch 6th Gen",
+    "width": 640,
+    "height": 1136,
+    "safeArea": {
+      "x": 0,
+      "y": 0,
+      "width": 640,
+      "height": 1136
+    },
+    "allInsideSafeArea": true,
+    "groupsSeparated": true,
+    "elements": [
+      {
+        "name": "main-menu-currency",
+        "x": 40.53167,
+        "y": 23.6434727,
+        "width": 329.3198,
+        "height": 109.773277,
+        "fits": true
+      },
+      {
+        "name": "main-menu-settings",
+        "x": 908.5849,
+        "y": 23.6434727,
+        "width": 131.727966,
+        "height": 136.794373,
+        "fits": true
+      },
+      {
+        "name": "main-menu-logo",
+        "x": 75.99688,
+        "y": 192.525421,
+        "width": 928.8507,
+        "height": 445.848358,
+        "fits": true
+      },
+      {
+        "name": "main-menu-best",
+        "x": 305.676331,
+        "y": 645.129,
+        "width": 469.491821,
+        "height": 135.105591,
+        "fits": true
+      },
+      {
+        "name": "main-menu-start",
+        "x": 106.39563,
+        "y": 1307.14624,
+        "width": 868.0532,
+        "height": 265.144775,
+        "fits": true
+      },
+      {
+        "name": "main-menu-character",
+        "x": 106.39563,
+        "y": 1629.71082,
+        "width": 244.878815,
+        "height": 249.945313,
+        "fits": true
+      },
+      {
+        "name": "main-menu-ranking",
+        "x": 418.82724,
+        "y": 1629.71082,
+        "width": 243.190033,
+        "height": 249.945313,
+        "fits": true
+      },
+      {
+        "name": "main-menu-options",
+        "x": 729.57,
+        "y": 1629.71082,
+        "width": 244.878845,
+        "height": 249.945313,
+        "fits": true
+      }
+    ],
+    "currency": "1,250",
+    "bestScore": "128m",
+    "oldHudHidden": true
+  },
+  {
+    "device": "iOS Classic (750x1334)",
+    "width": 750,
+    "height": 1334,
+    "safeArea": {
+      "x": 0,
+      "y": 0,
+      "width": 750,
+      "height": 1334
+    },
+    "allInsideSafeArea": true,
+    "groupsSeparated": true,
+    "elements": [
+      {
+        "name": "main-menu-currency",
+        "x": 40.30992,
+        "y": 24.4738827,
+        "width": 329.6776,
+        "height": 109.412651,
+        "fits": true
+      },
+      {
+        "name": "main-menu-settings",
+        "x": 908.4129,
+        "y": 24.4738827,
+        "width": 131.007263,
+        "height": 135.326172,
+        "fits": true
+      },
+      {
+        "name": "main-menu-logo",
+        "x": 74.86128,
+        "y": 191.472137,
+        "width": 930.0075,
+        "height": 446.288422,
+        "fits": true
+      },
+      {
+        "name": "main-menu-best",
+        "x": 305.2037,
+        "y": 643.5191,
+        "width": 469.322662,
+        "height": 136.765808,
+        "fits": true
+      },
+      {
+        "name": "main-menu-start",
+        "x": 105.093727,
+        "y": 1308.63281,
+        "width": 869.5426,
+        "height": 264.8938,
+        "fits": true
+      },
+      {
+        "name": "main-menu-character",
+        "x": 105.093727,
+        "y": 1631.1123,
+        "width": 244.738831,
+        "height": 250.497314,
+        "fits": true
+      },
+      {
+        "name": "main-menu-ranking",
+        "x": 417.495636,
+        "y": 1631.1123,
+        "width": 244.7388,
+        "height": 250.497314,
+        "fits": true
+      },
+      {
+        "name": "main-menu-options",
+        "x": 729.8975,
+        "y": 1631.1123,
+        "width": 244.738831,
+        "height": 250.497314,
+        "fits": true
+      }
+    ],
+    "currency": "1,250",
+    "bestScore": "128m",
+    "oldHudHidden": true
+  },
+  {
+    "device": "Apple iPhone XS",
+    "width": 1125,
+    "height": 2436,
+    "safeArea": {
+      "x": 0,
+      "y": 102,
+      "width": 1125,
+      "height": 2202
+    },
+    "allInsideSafeArea": true,
+    "groupsSeparated": true,
+    "elements": [
+      {
+        "name": "main-menu-currency",
+        "x": 36.35708,
+        "y": 135.906219,
+        "width": 296.916138,
+        "height": 99.54915,
+        "fits": true
+      },
+      {
+        "name": "main-menu-settings",
+        "x": 818.8999,
+        "y": 135.906219,
+        "width": 118.593323,
+        "height": 122.921539,
+        "fits": true
+      },
+      {
+        "name": "main-menu-logo",
+        "x": 67.52029,
+        "y": 304.70694,
+        "width": 838.809753,
+        "height": 402.5248,
+        "fits": true
+      },
+      {
+        "name": "main-menu-best",
+        "x": 275.275024,
+        "y": 712.4256,
+        "width": 423.300232,
+        "height": 122.92157,
+        "fits": true
+      },
+      {
+        "name": "main-menu-start",
+        "x": 94.35527,
+        "y": 1468.13342,
+        "width": 785.1398,
+        "height": 239.783569,
+        "fits": true
+      },
+      {
+        "name": "main-menu-character",
+        "x": 94.35527,
+        "y": 1759.85571,
+        "width": 221.605057,
+        "height": 225.933228,
+        "fits": true
+      },
+      {
+        "name": "main-menu-ranking",
+        "x": 376.555481,
+        "y": 1759.85571,
+        "width": 220.739441,
+        "height": 225.933228,
+        "fits": true
+      },
+      {
+        "name": "main-menu-options",
+        "x": 657.889954,
+        "y": 1759.85571,
+        "width": 221.6051,
+        "height": 225.933228,
+        "fits": true
+      }
+    ],
+    "currency": "1,250",
+    "bestScore": "128m",
+    "oldHudHidden": true
+  },
+  {
+    "device": "Punch Hole Center (1440x3088)",
+    "width": 1440,
+    "height": 3088,
+    "safeArea": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 2999
+    },
+    "allInsideSafeArea": true,
+    "groupsSeparated": true,
+    "elements": [
+      {
+        "name": "main-menu-currency",
+        "x": 36.0339966,
+        "y": 82.26629,
+        "width": 299.150146,
+        "height": 99.94335,
+        "fits": true
+      },
+      {
+        "name": "main-menu-settings",
+        "x": 823.3428,
+        "y": 82.26629,
+        "width": 119.660095,
+        "height": 123.0595,
+        "fits": true
+      },
+      {
+        "name": "main-menu-logo",
+        "x": 67.98867,
+        "y": 264.475922,
+        "width": 843.0595,
+        "height": 404.532562,
+        "fits": true
+      },
+      {
+        "name": "main-menu-best",
+        "x": 276.7139,
+        "y": 674.447632,
+        "width": 425.609039,
+        "height": 123.059448,
+        "fits": true
+      },
+      {
+        "name": "main-menu-start",
+        "x": 95.1841354,
+        "y": 1544.02271,
+        "width": 788.6686,
+        "height": 241.359741,
+        "fits": true
+      },
+      {
+        "name": "main-menu-character",
+        "x": 95.1841354,
+        "y": 1837.73376,
+        "width": 222.322937,
+        "height": 227.082153,
+        "fits": true
+      },
+      {
+        "name": "main-menu-ranking",
+        "x": 378.6969,
+        "y": 1837.73376,
+        "width": 221.643066,
+        "height": 227.082153,
+        "fits": true
+      },
+      {
+        "name": "main-menu-options",
+        "x": 661.5298,
+        "y": 1837.73376,
+        "width": 222.322937,
+        "height": 227.082153,
+        "fits": true
+      }
+    ],
+    "currency": "1,250",
+    "bestScore": "128m",
+    "oldHudHidden": true
+  },
+  {
+    "device": "Foldable Device (960x2658)",
+    "width": 960,
+    "height": 2658,
+    "safeArea": {
+      "x": 0,
+      "y": 0,
+      "width": 960,
+      "height": 2566
+    },
+    "allInsideSafeArea": true,
+    "groupsSeparated": true,
+    "elements": [
+      {
+        "name": "main-menu-currency",
+        "x": 31.6725216,
+        "y": 99.41653,
+        "width": 257.779144,
+        "height": 86.21964,
+        "fits": true
+      },
+      {
+        "name": "main-menu-settings",
+        "x": 709.9924,
+        "y": 99.41653,
+        "width": 102.935669,
+        "height": 106.454857,
+        "fits": true
+      },
+      {
+        "name": "main-menu-logo",
+        "x": 58.94608,
+        "y": 307.0475,
+        "width": 726.7084,
+        "height": 348.397766,
+        "fits": true
+      },
+      {
+        "name": "main-menu-best",
+        "x": 238.4237,
+        "y": 659.8442,
+        "width": 367.753174,
+        "height": 106.454895,
+        "fits": true
+      },
+      {
+        "name": "main-menu-start",
+        "x": 81.82068,
+        "y": 1859.88086,
+        "width": 680.9592,
+        "height": 207.630859,
+        "fits": true
+      },
+      {
+        "name": "main-menu-character",
+        "x": 81.82068,
+        "y": 2113.261,
+        "width": 191.794708,
+        "height": 195.313965,
+        "fits": true
+      },
+      {
+        "name": "main-menu-ranking",
+        "x": 326.402924,
+        "y": 2113.261,
+        "width": 191.794708,
+        "height": 195.313965,
+        "fits": true
+      },
+      {
+        "name": "main-menu-options",
+        "x": 570.985168,
+        "y": 2113.261,
+        "width": 191.794739,
+        "height": 195.313965,
+        "fits": true
+      }
+    ],
+    "currency": "1,250",
+    "bestScore": "128m",
+    "oldHudHidden": true
+  },
+  {
+    "device": "Tablet Small (1536x2048)",
+    "width": 1536,
+    "height": 2048,
+    "safeArea": {
+      "x": 0,
+      "y": 0,
+      "width": 1536,
+      "height": 2048
+    },
+    "allInsideSafeArea": true,
+    "groupsSeparated": true,
+    "elements": [
+      {
+        "name": "main-menu-currency",
+        "x": 188.839279,
+        "y": 20.8928566,
+        "width": 282.857117,
+        "height": 94.01785,
+        "fits": true
+      },
+      {
+        "name": "main-menu-settings",
+        "x": 932.9464,
+        "y": 20.8928566,
+        "width": 112.5,
+        "height": 116.517853,
+        "fits": true
+      },
+      {
+        "name": "main-menu-logo",
+        "x": 218.571426,
+        "y": 164.732132,
+        "width": 797.1428,
+        "height": 382.5,
+        "fits": true
+      },
+      {
+        "name": "main-menu-best",
+        "x": 415.4464,
+        "y": 552.0535,
+        "width": 403.392822,
+        "height": 116.517883,
+        "fits": true
+      },
+      {
+        "name": "main-menu-start",
+        "x": 244.2857,
+        "y": 1120.982,
+        "width": 745.714233,
+        "height": 227.410767,
+        "fits": true
+      },
+      {
+        "name": "main-menu-character",
+        "x": 244.2857,
+        "y": 1398.21423,
+        "width": 209.732147,
+        "height": 215.357178,
+        "fits": true
+      },
+      {
+        "name": "main-menu-ranking",
+        "x": 511.874969,
+        "y": 1398.21423,
+        "width": 210.535736,
+        "height": 215.357178,
+        "fits": true
+      },
+      {
+        "name": "main-menu-options",
+        "x": 780.2678,
+        "y": 1398.21423,
+        "width": 209.732117,
+        "height": 215.357178,
+        "fits": true
+      }
+    ],
+    "currency": "1,250",
+    "bestScore": "128m",
+    "oldHudHidden": true
+  }
+]

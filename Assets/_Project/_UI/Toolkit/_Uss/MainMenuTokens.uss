@@ -1,0 +1,7 @@
+:root {
+    --main-menu-ink: rgb(80, 48, 29);
+    --main-menu-ivory: rgb(255, 241, 213);
+    --main-menu-korean-font: url("../../../_Graphics/Font/DoHyeon-Regular.ttf");
+    --main-menu-number-font: url("../../../_Graphics/Font/Bungee-Regular.ttf");
+    --main-menu-focus-color: rgb(222, 235, 143);
+}

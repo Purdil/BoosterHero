@@ -1,0 +1,31 @@
+{
+  "editMode": true,
+  "path": "Assets/_Project/_Scenes/_GameScene.unity",
+  "isDirty": false,
+  "models": 25,
+  "propPrefabs": 25,
+  "material": "Assets/_Project/_Graphics/EarthTower/Winter/WinterKit_Shared.mat",
+  "albedo": "Assets/_Project/_Graphics/EarthTower/Winter/Textures/WinterBlockKit_Albedo_1024.png",
+  "normal": "Assets/_Project/_Graphics/EarthTower/Winter/Textures/WinterBlockKit_Normal_1024.png",
+  "instancing": true,
+  "textures": [
+    {
+      "name": "WinterBlockKit_Albedo_1024.png",
+      "isReadable": false,
+      "mipmapEnabled": true,
+      "maxTextureSize": 1024,
+      "android": "ASTC_6x6",
+      "ios": "ASTC_6x6"
+    },
+    {
+      "name": "WinterBlockKit_Normal_1024.png",
+      "isReadable": false,
+      "mipmapEnabled": true,
+      "maxTextureSize": 1024,
+      "android": "ASTC_6x6",
+      "ios": "ASTC_6x6"
+    }
+  ],
+  "uniqueProps": 24,
+  "instances": 116
+}

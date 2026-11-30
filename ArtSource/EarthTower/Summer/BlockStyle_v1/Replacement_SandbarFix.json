@@ -1,0 +1,30 @@
+[
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Easy_A.prefab",
+    "sandbar": 0,
+    "wideRenderers": 0,
+    "missingScripts": 0,
+    "triangles": 23560
+  },
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Easy_B.prefab",
+    "sandbar": 0,
+    "wideRenderers": 0,
+    "missingScripts": 0,
+    "triangles": 23560
+  },
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Normal_A.prefab",
+    "sandbar": 0,
+    "wideRenderers": 0,
+    "missingScripts": 0,
+    "triangles": 22088
+  },
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Normal_B.prefab",
+    "sandbar": 0,
+    "wideRenderers": 0,
+    "missingScripts": 0,
+    "triangles": 22088
+  }
+]

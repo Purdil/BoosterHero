@@ -1,0 +1,84 @@
+{
+  "initial": [
+    {
+      "chunk": 0,
+      "loaded": true,
+      "pool": "Spring_EarthTower_PoolItem"
+    },
+    {
+      "chunk": 1,
+      "loaded": true,
+      "pool": "Summer_EarthTower_PoolItem"
+    },
+    {
+      "chunk": 2,
+      "loaded": true,
+      "pool": "Spring_EarthTower_PoolItem"
+    }
+  ],
+  "highRefresh": true,
+  "highStages": [
+    {
+      "chunk": 2,
+      "loaded": true,
+      "pool": "Spring_EarthTower_PoolItem"
+    },
+    {
+      "chunk": 3,
+      "loaded": true,
+      "pool": "Summer_EarthTower_PoolItem"
+    },
+    {
+      "chunk": 4,
+      "loaded": true,
+      "pool": "Spring_EarthTower_PoolItem"
+    },
+    {
+      "chunk": 5,
+      "loaded": true,
+      "pool": "Summer_EarthTower_PoolItem"
+    }
+  ],
+  "unloadedZero": true,
+  "fixedTypeFallbackRefresh": true,
+  "fixedTypeFallback": [
+    {
+      "chunk": 0,
+      "loaded": true,
+      "pool": "Summer_EarthTower_PoolItem"
+    },
+    {
+      "chunk": 1,
+      "loaded": true,
+      "pool": "Summer_EarthTower_PoolItem"
+    },
+    {
+      "chunk": 2,
+      "loaded": true,
+      "pool": "Summer_EarthTower_PoolItem"
+    }
+  ],
+  "restoreRefresh": true,
+  "restored": [
+    {
+      "chunk": 0,
+      "loaded": true,
+      "pool": "Spring_EarthTower_PoolItem"
+    },
+    {
+      "chunk": 1,
+      "loaded": true,
+      "pool": "Summer_EarthTower_PoolItem"
+    },
+    {
+      "chunk": 2,
+      "loaded": true,
+      "pool": "Spring_EarthTower_PoolItem"
+    }
+  ],
+  "reusedPooledInstances": 3,
+  "seasonSeamGap": 0.0,
+  "summerPlatformRayHits": 24,
+  "summerPlatformCount": 24,
+  "grounded": true
+}

@@ -1,0 +1,22 @@
+{
+  "theme": "Summer seaside",
+  "environment_triangles": 9740,
+  "palm_triangles": 312,
+  "beach_prop_cluster_triangles": 78,
+  "sea_grass_cluster_triangles": 6,
+  "environment_elements": 95,
+  "material_count": 1,
+  "atlas_resolution": [
+    1024,
+    1024
+  ],
+  "albedo_atlases": 1,
+  "normal_atlases": 1,
+  "body_geometry_preserved": true,
+  "platform_placements_preserved": true,
+  "bare_top": true,
+  "studio_lagoon_is_reference_only": true,
+  "fbx_exported": false,
+  "unity_modified": false,
+  "device_profiled": false
+}

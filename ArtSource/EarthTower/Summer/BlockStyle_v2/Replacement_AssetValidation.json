@@ -1,0 +1,106 @@
+[
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Easy_A.prefab",
+    "layoutPreserved": true,
+    "enemySettingsPreserved": true,
+    "enemyPositionsPreserved": true,
+    "guidPreserved": true,
+    "missingScripts": 0,
+    "wideFloorPanels": 0,
+    "propVariants": [
+      {
+        "mesh": "SummerBlock_BeachProps_A",
+        "count": 14
+      },
+      {
+        "mesh": "SummerBlock_BeachProps_B",
+        "count": 13
+      },
+      {
+        "mesh": "SummerBlock_BeachProps_C",
+        "count": 13
+      }
+    ],
+    "materials": 1,
+    "triangles": 23400,
+    "colliders": 41
+  },
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Easy_B.prefab",
+    "layoutPreserved": true,
+    "enemySettingsPreserved": true,
+    "enemyPositionsPreserved": true,
+    "guidPreserved": true,
+    "missingScripts": 0,
+    "wideFloorPanels": 0,
+    "propVariants": [
+      {
+        "mesh": "SummerBlock_BeachProps_A",
+        "count": 14
+      },
+      {
+        "mesh": "SummerBlock_BeachProps_B",
+        "count": 13
+      },
+      {
+        "mesh": "SummerBlock_BeachProps_C",
+        "count": 13
+      }
+    ],
+    "materials": 1,
+    "triangles": 23400,
+    "colliders": 41
+  },
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Normal_A.prefab",
+    "layoutPreserved": true,
+    "enemySettingsPreserved": true,
+    "enemyPositionsPreserved": true,
+    "guidPreserved": true,
+    "missingScripts": 0,
+    "wideFloorPanels": 0,
+    "propVariants": [
+      {
+        "mesh": "SummerBlock_BeachProps_A",
+        "count": 12
+      },
+      {
+        "mesh": "SummerBlock_BeachProps_B",
+        "count": 12
+      },
+      {
+        "mesh": "SummerBlock_BeachProps_C",
+        "count": 12
+      }
+    ],
+    "materials": 1,
+    "triangles": 21848,
+    "colliders": 37
+  },
+  {
+    "p": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Normal_B.prefab",
+    "layoutPreserved": true,
+    "enemySettingsPreserved": true,
+    "enemyPositionsPreserved": true,
+    "guidPreserved": true,
+    "missingScripts": 0,
+    "wideFloorPanels": 0,
+    "propVariants": [
+      {
+        "mesh": "SummerBlock_BeachProps_A",
+        "count": 12
+      },
+      {
+        "mesh": "SummerBlock_BeachProps_B",
+        "count": 12
+      },
+      {
+        "mesh": "SummerBlock_BeachProps_C",
+        "count": 12
+      }
+    ],
+    "materials": 1,
+    "triangles": 21848,
+    "colliders": 37
+  }
+]

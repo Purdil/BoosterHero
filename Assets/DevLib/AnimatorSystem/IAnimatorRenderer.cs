@@ -3,9 +3,8 @@ using UnityEngine;
 
 namespace DevLib.AnimatorSystem
 {
-    public interface IAnimatorRenderer
+    public interface IAnimatorRenderer : IRenderer
     {
-        public Animator Animator { get; }
         event Action OnAnimationEnd;
         event Action OnDamageCast;
         event Action<Vector2> OnFootstep;

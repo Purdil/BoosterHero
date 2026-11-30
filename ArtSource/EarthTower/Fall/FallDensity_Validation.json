@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Fall_50m_Easy_A",
+    "trees": 14,
+    "triangles": 22436,
+    "materials": 1
+  },
+  {
+    "name": "Fall_50m_Easy_B",
+    "trees": 14,
+    "triangles": 22436,
+    "materials": 1
+  },
+  {
+    "name": "Fall_50m_Normal_A",
+    "trees": 14,
+    "triangles": 21308,
+    "materials": 1
+  },
+  {
+    "name": "Fall_50m_Normal_B",
+    "trees": 14,
+    "triangles": 21308,
+    "materials": 1
+  }
+]

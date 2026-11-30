@@ -14,12 +14,21 @@ namespace DevLib.SoundSystem.Runtime
         [SerializeField] private AudioMixerGroup musicGroup;
         
         private AudioSource _audioSource;
+        private SoundClipSO _activeClip;
         
         public event Action<SoundPlayer> OnSoundFinished;
 
         private void Awake()
         {
             _audioSource = GetComponent<AudioSource>();
+        }
+
+        private void OnEnable() => SoundVolumeSettings.ChannelsChanged += ApplyVolume;
+
+        private void OnDisable()
+        {
+            SoundVolumeSettings.ChannelsChanged -= ApplyVolume;
+            _activeClip = null;
         }
 
         public void PlaySound(SoundClipSO clipData)
@@ -33,7 +42,8 @@ namespace DevLib.SoundSystem.Runtime
                 _audioSource.outputAudioMixerGroup = musicGroup;
             }
 
-            _audioSource.volume = clipData.volume;
+            _activeClip = clipData;
+            ApplyVolume();
             _audioSource.pitch = clipData.pitch;
             if (clipData.randomizePitch)
             {
@@ -53,6 +63,12 @@ namespace DevLib.SoundSystem.Runtime
                 float duration = (endTime - startTime) / Mathf.Abs(_audioSource.pitch);
                 _ = DisableSoundTimer(duration + 0.2f);
             }
+        }
+
+        private void ApplyVolume()
+        {
+            if (_activeClip != null)
+                _audioSource.volume = _activeClip.volume * SoundVolumeSettings.GetChannelVolume(_activeClip.audioType);
         }
         private async Task DisableSoundTimer(float time)
         {

@@ -1,0 +1,204 @@
+{
+  "themes": 4,
+  "difficultyLevelsPerTheme": 2,
+  "variantsPerDifficulty": 3,
+  "authoredMaps": 24,
+  "newPrefabs": 8,
+  "registeredMaps": 24,
+  "mapHeight": 50,
+  "themeHeight": 100,
+  "maps": [
+    {
+      "theme": "Spring",
+      "difficulty": "Easy",
+      "variant": "A",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Easy_A.prefab",
+      "spawnLocal": "(1.4326, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Spring",
+      "difficulty": "Easy",
+      "variant": "B",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Easy_B.prefab",
+      "spawnLocal": "(-1.4006, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Spring",
+      "difficulty": "Easy",
+      "variant": "C",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Easy_C.prefab",
+      "spawnLocal": "(-1.2315, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Spring",
+      "difficulty": "Normal",
+      "variant": "A",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Normal_A.prefab",
+      "spawnLocal": "(1.7920, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Spring",
+      "difficulty": "Normal",
+      "variant": "B",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Normal_B.prefab",
+      "spawnLocal": "(-1.8692, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Spring",
+      "difficulty": "Normal",
+      "variant": "C",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Spring/Stages50m/Spring_50m_Normal_C.prefab",
+      "spawnLocal": "(-1.8845, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Summer",
+      "difficulty": "Easy",
+      "variant": "A",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Easy_A.prefab",
+      "spawnLocal": "(1.4326, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Summer",
+      "difficulty": "Easy",
+      "variant": "B",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Easy_B.prefab",
+      "spawnLocal": "(-1.4006, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Summer",
+      "difficulty": "Easy",
+      "variant": "C",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Easy_C.prefab",
+      "spawnLocal": "(-1.2315, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Summer",
+      "difficulty": "Normal",
+      "variant": "A",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Normal_A.prefab",
+      "spawnLocal": "(1.7920, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Summer",
+      "difficulty": "Normal",
+      "variant": "B",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Normal_B.prefab",
+      "spawnLocal": "(-1.8692, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Summer",
+      "difficulty": "Normal",
+      "variant": "C",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Summer/Stages50m/Summer_50m_Normal_C.prefab",
+      "spawnLocal": "(-1.8845, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Fall",
+      "difficulty": "Easy",
+      "variant": "A",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Fall/Stages50m/Fall_50m_Easy_A.prefab",
+      "spawnLocal": "(1.4326, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Fall",
+      "difficulty": "Easy",
+      "variant": "B",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Fall/Stages50m/Fall_50m_Easy_B.prefab",
+      "spawnLocal": "(-1.4006, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Fall",
+      "difficulty": "Easy",
+      "variant": "C",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Fall/Stages50m/Fall_50m_Easy_C.prefab",
+      "spawnLocal": "(-1.2315, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Fall",
+      "difficulty": "Normal",
+      "variant": "A",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Fall/Stages50m/Fall_50m_Normal_A.prefab",
+      "spawnLocal": "(1.7920, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Fall",
+      "difficulty": "Normal",
+      "variant": "B",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Fall/Stages50m/Fall_50m_Normal_B.prefab",
+      "spawnLocal": "(-1.8692, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Fall",
+      "difficulty": "Normal",
+      "variant": "C",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Fall/Stages50m/Fall_50m_Normal_C.prefab",
+      "spawnLocal": "(-1.8845, 3.0600, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Winter",
+      "difficulty": "Easy",
+      "variant": "A",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Winter/Stages50m/Winter_50m_Easy_A.prefab",
+      "spawnLocal": "(1.4326, 3.1000, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Winter",
+      "difficulty": "Easy",
+      "variant": "B",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Winter/Stages50m/Winter_50m_Easy_B.prefab",
+      "spawnLocal": "(-1.4006, 3.1000, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Winter",
+      "difficulty": "Easy",
+      "variant": "C",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Winter/Stages50m/Winter_50m_Easy_C.prefab",
+      "spawnLocal": "(-1.2315, 3.1000, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Winter",
+      "difficulty": "Normal",
+      "variant": "A",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Winter/Stages50m/Winter_50m_Normal_A.prefab",
+      "spawnLocal": "(1.7920, 3.1000, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Winter",
+      "difficulty": "Normal",
+      "variant": "B",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Winter/Stages50m/Winter_50m_Normal_B.prefab",
+      "spawnLocal": "(-1.8692, 3.1000, -4.4300)",
+      "support": "Platform_F2_01"
+    },
+    {
+      "theme": "Winter",
+      "difficulty": "Normal",
+      "variant": "C",
+      "prefabPath": "Assets/_Project/_Prefabs/EarthTower/Winter/Stages50m/Winter_50m_Normal_C.prefab",
+      "spawnLocal": "(-1.8845, 3.1000, -4.4300)",
+      "support": "Platform_F2_01"
+    }
+  ]
+}

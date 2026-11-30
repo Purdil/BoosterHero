@@ -1,0 +1,45 @@
+{
+  "source": "Character_Female_2.fbx",
+  "fps": 30,
+  "frames": [
+    1,
+    41
+  ],
+  "loop_seconds": 1.3333333333333333,
+  "actions": [
+    "Idle",
+    "Move",
+    "Fall",
+    "Landing"
+  ],
+  "hair_weighted_vertices": {
+    "Hair.L": 352,
+    "Hair.R": 352,
+    "Hair.Fringe": 368
+  },
+  "root_motion": false,
+  "scene_modified": false,
+  "runtime_scripts_modified": false,
+  "landing": {
+    "frames": [
+      1,
+      10
+    ],
+    "seconds": 0.3,
+    "loop": false,
+    "peak_impact_frame": 3,
+    "idle_endpoint": "vendor Idle frame 1",
+    "maximum_ankle_error": 0.00400326859082239,
+    "compression_m": 0.055,
+    "recovery": "single quintic ease with gradual IK release"
+  },
+  "idle": {
+    "frames": [
+      1,
+      51
+    ],
+    "seconds": 1.6666666666666667,
+    "source": "vendor Idle",
+    "loop": true
+  }
+}

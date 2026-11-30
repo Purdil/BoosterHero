@@ -1,0 +1,23 @@
+{
+  "environment_elements": 95,
+  "triangles": 10436,
+  "actual_object_materials": 1,
+  "material_datablocks": 1,
+  "all_same_material": true,
+  "texture_nodes": 2,
+  "images_packed": true,
+  "normal_nodes": 1,
+  "normal_variation": [
+    0.047123659402132034,
+    0.051864299923181534,
+    0.022644726559519768
+  ],
+  "all_meshes_have_uv": true,
+  "all_export_metadata": true,
+  "body_nonmanifold_edges": 0,
+  "highest_decoration_z": 25.923397064208984,
+  "body_top_z": 30.0,
+  "fbx_exported": false,
+  "unity_modified": false,
+  "material_slots_checked": 95
+}

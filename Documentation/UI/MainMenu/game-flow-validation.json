@@ -1,0 +1,30 @@
+{
+  "passed": 23,
+  "checks": [
+    "Initial state remains Ready",
+    "Main freezes time and rejects player control",
+    "Presenter shows only the ready menu",
+    "Main player/physics/game clock stay frozen over real time",
+    "Main enemies remain frozen",
+    "Main fuel and score do not advance",
+    "Real UI submit enters Starting without starting gameplay",
+    "Duplicate start submit is ignored",
+    "LitMotion animates menu at timeScale zero",
+    "Disabling view cancels start back to frozen Ready",
+    "Cancelled animation cannot trigger a delayed game start",
+    "View re-enable restores the click subscription",
+    "Presenter disposal rolls back an in-flight transition",
+    "A held main-menu touch cannot start boost",
+    "Animation completion starts the same live player",
+    "Presenter switches from menu to HUD exactly once",
+    "Player controls are active after the transition",
+    "Start-button touch is not reused as a gameplay boost",
+    "Existing pause still gates gameplay",
+    "Score model events update both HUD and menu through MVP",
+    "New record indicator is driven by the score model",
+    "Existing resume restores gameplay",
+    "Fuel model updates HUD through the presenter"
+  ],
+  "enemiesChecked": 3,
+  "state": "Playing"
+}

@@ -1,0 +1,66 @@
+{
+  "Spring": {
+    "folder": "BlockStyle_v5",
+    "blend": "Spring_EarthTower_BlockStyle_v5.blend",
+    "atlas": "SpringBlockKit_Albedo_1024",
+    "soil": [
+      0.78,
+      0.64,
+      0.58
+    ],
+    "accent": [
+      0.87,
+      0.73,
+      0.67
+    ],
+    "accent_index": 11
+  },
+  "Summer": {
+    "folder": "BlockStyle_v2",
+    "blend": "Summer_EarthTower_BlockStyle_v2.blend",
+    "atlas": "SummerBlockKit_Albedo_1024",
+    "soil": [
+      0.73,
+      0.57,
+      0.35
+    ],
+    "accent": [
+      0.8,
+      0.64,
+      0.42
+    ],
+    "accent_index": 12
+  },
+  "Fall": {
+    "folder": "BlockStyle_v1",
+    "blend": "Fall_EarthTower_BlockStyle_v1.blend",
+    "atlas": "FallBlockKit_Albedo_1024",
+    "soil": [
+      0.43,
+      0.225,
+      0.14
+    ],
+    "accent": [
+      0.53,
+      0.29,
+      0.18
+    ],
+    "accent_index": 12
+  },
+  "Winter": {
+    "folder": "BlockStyle_v1",
+    "blend": "Winter_EarthTower_BlockStyle_v1.blend",
+    "atlas": "WinterBlockKit_Albedo_1024",
+    "soil": [
+      0.3,
+      0.34,
+      0.38
+    ],
+    "accent": [
+      0.39,
+      0.44,
+      0.49
+    ],
+    "accent_index": 12
+  }
+}

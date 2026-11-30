@@ -2,13 +2,13 @@
     flex-direction: row;
     flex-basis: 35px;
     justify-content: space-between;
+    align-items: center;
     padding-left: 10px;
     padding-right: 10px;
-    align-items: center;
-    border-left-color: rgb(147, 147, 147);
-    border-right-color: rgb(147, 147, 147);
-    border-top-color: rgb(147, 147, 147);
-    border-bottom-color: rgb(147, 147, 147);
+    border-left-color: rgb(159, 159, 159);
+    border-right-color: rgb(159, 159, 159);
+    border-top-color: rgb(159, 159, 159);
+    border-bottom-color: rgb(159, 159, 159);
     border-top-width: 1px;
     border-right-width: 1px;
     border-bottom-width: 1px;
@@ -18,20 +18,14 @@
     border-bottom-right-radius: 5px;
     border-bottom-left-radius: 5px;
     margin-bottom: 5px;
-    transition-duration: 0.3s;
 }
 
 .del-btn {
-    background-color: rgb(183, 0, 0);
-    border-left-color: rgb(128, 19, 19);
-    border-right-color: rgb(128, 19, 19);
-    border-top-color: rgb(128, 19, 19);
-    border-bottom-color: rgb(89, 17, 17);
-    transition-duration: 0.3s;
+    background-color: rgb(147, 18, 18);
 }
 
 .del-btn:hover {
-    background-color: rgb(221, 30, 30);
+    background-color: rgb(203, 29, 29);
 }
 
 .pool-item.active {
@@ -39,7 +33,19 @@
     border-right-color: rgb(255, 255, 255);
     border-top-color: rgb(255, 255, 255);
     border-bottom-color: rgb(255, 255, 255);
-    background-color: rgba(75, 75, 75, 0.73);
+    border-top-width: 1px;
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+    border-left-width: 1px;
+}
+
+.name-label {
+    font-size: 14px;
+    -unity-font-style: bold;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    flex-basis: 10px;
+    flex-grow: 1;
 }
 
 .warning-label {

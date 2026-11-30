@@ -1,0 +1,14 @@
+{
+  "tree_triangles": 336,
+  "props_triangles": 120,
+  "base_environment_triangles": 11156,
+  "elements": 91,
+  "shared_materials": 1,
+  "atlas_resolution": [
+    1024,
+    1024
+  ],
+  "albedo_atlases": 1,
+  "normal_atlases": 1,
+  "bare_dirt_top": true
+}

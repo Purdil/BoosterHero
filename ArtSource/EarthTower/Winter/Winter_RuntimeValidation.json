@@ -1,0 +1,270 @@
+{
+  "playMode": true,
+  "allLoadsSucceeded": true,
+  "season100m": true,
+  "difficulty50m": true,
+  "nonRepeatOnNextVisit": true,
+  "uniqueWithin100m": true,
+  "cacheStable": true,
+  "bodySeamZero": true,
+  "winterPlatformHits": 76,
+  "winterPlatformTotal": 76,
+  "entries": [
+    {
+      "index": 0,
+      "startY": 0,
+      "type": "Spring",
+      "level": 0,
+      "map": "Spring_50m_Easy_A",
+      "loaded": true
+    },
+    {
+      "index": 1,
+      "startY": 50,
+      "type": "Spring",
+      "level": 1,
+      "map": "Spring_50m_Normal_A",
+      "loaded": true
+    },
+    {
+      "index": 2,
+      "startY": 100,
+      "type": "Summer",
+      "level": 0,
+      "map": "Summer_50m_Easy_B",
+      "loaded": true
+    },
+    {
+      "index": 3,
+      "startY": 150,
+      "type": "Summer",
+      "level": 1,
+      "map": "Summer_50m_Normal_B",
+      "loaded": true
+    },
+    {
+      "index": 4,
+      "startY": 200,
+      "type": "Fall",
+      "level": 0,
+      "map": "Fall_50m_Easy_A",
+      "loaded": true
+    },
+    {
+      "index": 5,
+      "startY": 250,
+      "type": "Fall",
+      "level": 1,
+      "map": "Fall_50m_Normal_B",
+      "loaded": true
+    },
+    {
+      "index": 6,
+      "startY": 300,
+      "type": "Winter",
+      "level": 0,
+      "map": "Winter_50m_Easy_A",
+      "loaded": true
+    },
+    {
+      "index": 7,
+      "startY": 350,
+      "type": "Winter",
+      "level": 1,
+      "map": "Winter_50m_Normal_A",
+      "loaded": true
+    },
+    {
+      "index": 8,
+      "startY": 400,
+      "type": "Spring",
+      "level": 0,
+      "map": "Spring_50m_Easy_B",
+      "loaded": true
+    },
+    {
+      "index": 9,
+      "startY": 450,
+      "type": "Spring",
+      "level": 1,
+      "map": "Spring_50m_Normal_B",
+      "loaded": true
+    },
+    {
+      "index": 10,
+      "startY": 500,
+      "type": "Summer",
+      "level": 0,
+      "map": "Summer_50m_Easy_A",
+      "loaded": true
+    },
+    {
+      "index": 11,
+      "startY": 550,
+      "type": "Summer",
+      "level": 1,
+      "map": "Summer_50m_Normal_A",
+      "loaded": true
+    },
+    {
+      "index": 12,
+      "startY": 600,
+      "type": "Fall",
+      "level": 0,
+      "map": "Fall_50m_Easy_B",
+      "loaded": true
+    },
+    {
+      "index": 13,
+      "startY": 650,
+      "type": "Fall",
+      "level": 1,
+      "map": "Fall_50m_Normal_A",
+      "loaded": true
+    },
+    {
+      "index": 14,
+      "startY": 700,
+      "type": "Winter",
+      "level": 0,
+      "map": "Winter_50m_Easy_B",
+      "loaded": true
+    },
+    {
+      "index": 15,
+      "startY": 750,
+      "type": "Winter",
+      "level": 1,
+      "map": "Winter_50m_Normal_B",
+      "loaded": true
+    },
+    {
+      "index": 16,
+      "startY": 800,
+      "type": "Spring",
+      "level": 0,
+      "map": "Spring_50m_Easy_A",
+      "loaded": true
+    },
+    {
+      "index": 17,
+      "startY": 850,
+      "type": "Spring",
+      "level": 1,
+      "map": "Spring_50m_Normal_A",
+      "loaded": true
+    },
+    {
+      "index": 18,
+      "startY": 900,
+      "type": "Summer",
+      "level": 0,
+      "map": "Summer_50m_Easy_B",
+      "loaded": true
+    },
+    {
+      "index": 19,
+      "startY": 950,
+      "type": "Summer",
+      "level": 1,
+      "map": "Summer_50m_Normal_B",
+      "loaded": true
+    },
+    {
+      "index": 20,
+      "startY": 1000,
+      "type": "Fall",
+      "level": 0,
+      "map": "Fall_50m_Easy_A",
+      "loaded": true
+    },
+    {
+      "index": 21,
+      "startY": 1050,
+      "type": "Fall",
+      "level": 1,
+      "map": "Fall_50m_Normal_B",
+      "loaded": true
+    },
+    {
+      "index": 22,
+      "startY": 1100,
+      "type": "Winter",
+      "level": 0,
+      "map": "Winter_50m_Easy_A",
+      "loaded": true
+    },
+    {
+      "index": 23,
+      "startY": 1150,
+      "type": "Winter",
+      "level": 1,
+      "map": "Winter_50m_Normal_A",
+      "loaded": true
+    },
+    {
+      "index": 24,
+      "startY": 1200,
+      "type": "Spring",
+      "level": 0,
+      "map": "Spring_50m_Easy_B",
+      "loaded": true
+    },
+    {
+      "index": 25,
+      "startY": 1250,
+      "type": "Spring",
+      "level": 1,
+      "map": "Spring_50m_Normal_B",
+      "loaded": true
+    },
+    {
+      "index": 26,
+      "startY": 1300,
+      "type": "Summer",
+      "level": 0,
+      "map": "Summer_50m_Easy_A",
+      "loaded": true
+    },
+    {
+      "index": 27,
+      "startY": 1350,
+      "type": "Summer",
+      "level": 1,
+      "map": "Summer_50m_Normal_A",
+      "loaded": true
+    },
+    {
+      "index": 28,
+      "startY": 1400,
+      "type": "Fall",
+      "level": 0,
+      "map": "Fall_50m_Easy_B",
+      "loaded": true
+    },
+    {
+      "index": 29,
+      "startY": 1450,
+      "type": "Fall",
+      "level": 1,
+      "map": "Fall_50m_Normal_A",
+      "loaded": true
+    },
+    {
+      "index": 30,
+      "startY": 1500,
+      "type": "Winter",
+      "level": 0,
+      "map": "Winter_50m_Easy_B",
+      "loaded": true
+    },
+    {
+      "index": 31,
+      "startY": 1550,
+      "type": "Winter",
+      "level": 1,
+      "map": "Winter_50m_Normal_B",
+      "loaded": true
+    }
+  ]
+}

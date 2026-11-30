@@ -1,18 +1,53 @@
-<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
-    <Style src="project://database/Assets/_Project/_UI/Toolkit/_Uss/InGame.uss?fileID=7433441132597879392&amp;guid=5922154032e139245aa8219485f78663&amp;type=3#InGame"/>
-    <ui:VisualElement name="mian-container">
-        <ui:VisualElement name="score-container" class="score-container">
-            <ui:Label text="Label" name="score-cur" data-source="project://database/Assets/_Project/_Data/_SO/ScoreViewModel.asset?fileID=11400000&amp;guid=d19df4920b54bd2419e7eded80740949&amp;type=2#ScoreViewModel" data-source-path="" class="score score_cur">
-                <Bindings>
-                    <ui:DataBinding property="text" data-source-path="CurrentScore" data-source="project://database/Assets/_Project/_Data/_SO/ScoreViewModel.asset?fileID=11400000&amp;guid=d19df4920b54bd2419e7eded80740949&amp;type=2#ScoreViewModel" binding-mode="ToTarget"/>
-                </Bindings>
-            </ui:Label>
-            <ui:Label text="Label" name="score-max" data-source="project://database/Assets/_Project/_Data/_SO/ScoreViewModel.asset?fileID=11400000&amp;guid=d19df4920b54bd2419e7eded80740949&amp;type=2#ScoreViewModel" data-source-path="MaxScore" class="score score_max">
-                <Bindings>
-                    <ui:DataBinding property="text" data-source-path="MaxScore" data-source="project://database/Assets/_Project/_Data/_SO/ScoreViewModel.asset?fileID=11400000&amp;guid=d19df4920b54bd2419e7eded80740949&amp;type=2#ScoreViewModel" binding-mode="ToTarget"/>
-                </Bindings>
-            </ui:Label>
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Template name="audio-settings" src="AudioSettings.uxml" />
+    <Style src="_Uss/MainMenuTokens.uss" />
+    <Style src="_Uss/MainMenu.uss" />
+    <Style src="_Uss/GameOver.uss" />
+    <Style src="_Uss/Settings.uss" />
+    <Style src="_Uss/InGame.uss" />
+    <ui:VisualElement name="mian-container" class="in-game" picking-mode="Ignore">
+        <ui:VisualElement name="score-container" class="in-game__score-container" picking-mode="Ignore">
+            <ui:Label text="0m" name="score-cur" class="in-game__score-current" picking-mode="Ignore" />
+            <ui:Label text="최고 기록 0m" name="score-max" class="in-game__score-best" picking-mode="Ignore" />
+            <ui:VisualElement name="score-new" class="in-game__new-record" picking-mode="Ignore" />
         </ui:VisualElement>
-        <ui:VisualElement name="info-container"/>
+        <ui:VisualElement name="info-container" picking-mode="Ignore" />
+        <ui:VisualElement name="fuel-container" class="in-game__fuel-container" picking-mode="Ignore">
+            <ui:VisualElement name="fuel-gauge" class="in-game__fuel-gauge" picking-mode="Ignore">
+                <ui:VisualElement class="in-game__fuel-track" picking-mode="Ignore">
+                    <ui:VisualElement name="fuel-fill" class="in-game__fuel-fill" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Label text="0" name="fuel-cur" class="in-game__fuel-text" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:Button name="in-game-settings" class="main-menu__settings in-game__settings-button" tooltip="설정">
+            <ui:VisualElement class="main-menu__settings-icon in-game__settings-icon" picking-mode="Ignore" />
+        </ui:Button>
+        <ui:VisualElement name="settings-overlay" class="game-over">
+            <ui:VisualElement name="settings-safe-area" class="modal-safe-area">
+                <ui:VisualElement name="settings-card" class="modal-card settings-card">
+                    <ui:VisualElement class="modal-header" picking-mode="Ignore">
+                        <ui:Label text="설정" class="modal-title" />
+                    </ui:VisualElement>
+                    <ui:ScrollView class="modal-scroll" vertical-scroller-visibility="Auto" horizontal-scroller-visibility="Hidden">
+                        <ui:Instance template="audio-settings" />
+                    </ui:ScrollView>
+                    <ui:VisualElement class="modal-actions">
+                        <ui:Button name="settings-return" text="로비로 돌아가기" class="game-over__button game-over__button--return settings-button" />
+                        <ui:Button name="settings-resume" text="계속하기" class="game-over__button game-over__button--ad settings-button" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="settings-return-confirmation" class="modal-card settings-card in-game__return-confirmation">
+                    <ui:VisualElement class="modal-header" picking-mode="Ignore">
+                        <ui:Label text="로비로 돌아가기" class="modal-title" />
+                    </ui:VisualElement>
+                    <ui:Label text="정말 돌아가시겠습니까?&#10;기록이 저장되지 않습니다." class="in-game__return-warning" />
+                    <ui:VisualElement class="modal-actions">
+                        <ui:Button name="settings-cancel-return" text="취소" class="game-over__button game-over__button--return settings-button" />
+                        <ui:Button name="settings-confirm-return" text="확인" class="game-over__button game-over__button--ad settings-button" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>
